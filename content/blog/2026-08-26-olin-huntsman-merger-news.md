@@ -6,7 +6,8 @@ author: "Bioplastics Portal News Desk"
 description: "Shareholders of Olin Corporation and Huntsman Corporation have overwhelmingly approved the all-stock merger of equals, creating OlinHuntsman Corporation — a $12.5 billion North American chemicals leader with full vertical integration from chlor-alkali to polyurethane systems."
 tags: ["M&A", "chemical industry", "Olin", "Huntsman", "merger of equals", "vertical integration", "chlor-alkali", "polyurethane", "sustainability"]
 categories: ["News", "Industry Analysis"]
-image: "/images/blog/olin-huntsman-merger-hero.png"
+featured_image: "/images/blog/olin-huntsman-merger-hero.png"
+image_type: "hero"
 ---
 
 **CLAYTON, Mo. & THE WOODLANDS, Texas** — In a major step toward reshaping the North American industrial landscape, shareholders of Olin Corporation and Huntsman Corporation have overwhelmingly approved an all-stock merger of equals. The transaction, valued at approximately $12.5 billion, received approval from 97% of votes cast at Olin and 99% at Huntsman during special meetings held on August 25, 2026. The approval clears a critical threshold to establish OlinHuntsman Corporation, creating a highly integrated chemicals platform spanning 55 production sites across 25 countries.
