@@ -14,7 +14,7 @@
     h2, h3, h4, h5, h6 { margin-top: 2.5rem; }
   </style>
 </head>
-<body style="font-family: 'Lora', serif; padding-top: 80px;">
+<body style="font-family: 'Lora', Georgia, serif; padding-top: 80px;">
   {{ partial "site-header.html" . }}
 
   <main>
@@ -40,7 +40,7 @@
         {{ end }}
 
         <div style="font-size: 1.125rem; line-height: 1.8; color: #1f2937;">
-          {{ .Content }}
+          {{ partial "auto-link-content.html" (dict "Content" .Content "Self" .RelPermalink) }}
         </div>
 
         {{ $related := .Site.RegularPages.Related . | first 3 }}
