@@ -58,15 +58,15 @@
     <div style="margin-bottom: 1.25rem;">
       <input type="text" id="news-search" placeholder="Search news..."
              oninput="onSearchInput()"
-             style="width: 100%; max-width: 400px; padding: 0.55rem 0.9rem 0.55rem 2.2rem; border: 1px solid #c0d0cc; border-radius: 8px; font-size: 0.85rem; color: #2d5a4f; background: white url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 16 16'%3E%3Cpath fill='%236b7f7d' d='M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z'/%3E%3C/svg%3E&quot;) no-repeat left 0.8rem center;">
+             style="width: 100%; max-width: 400px; padding: 0.55rem 0.9rem 0.55rem 2.2rem; border: 1px solid var(--color-border); border-radius: 8px; font-size: 0.85rem; color: var(--color-ink); background: var(--color-cream) url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 16 16'%3E%3Cpath fill='%236b7f7d' d='M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z'/%3E%3C/svg%3E&quot;) no-repeat left 0.8rem center;">
     </div>
 
     <!-- Category Filter Section -->
-    <div id="category-filter-section" style="margin-bottom: 1rem; padding: 1rem 1.25rem; background: #f7f9f8; border-radius: 8px; border: 1px solid #e0e8e6;">
-      <span style="font-size: 0.8rem; font-weight: 600; color: #2d5a4f; margin-right: 0.5rem;">Category:</span>
+    <div id="category-filter-section" style="margin-bottom: 1rem; padding: 1rem 1.25rem; background: transparent; border-radius: 8px; border: 1px solid #e0e8e6;">
+      <span style="font-size: 0.8rem; font-weight: 600; color: var(--color-ink); margin-right: 0.5rem;">Category:</span>
       <div id="category-buttons" style="display: inline-flex; flex-wrap: wrap; gap: 0.35rem;">
         <button onclick="setFilter('category', 'all')" class="category-filter active" data-category="all"
-                style="padding: 0.3rem 0.7rem; border: 1px solid #3d7a6f; background: #3d7a6f; color: white; border-radius: 14px; cursor: pointer; font-size: 0.75rem; transition: all 0.2s; font-weight: 500;">
+                style="padding: 7px 10px; border: 1px solid var(--color-button); background: var(--color-button); color: white; border-radius: 3px; cursor: pointer; font-size: 0.72rem; transition: all 0.2s; font-weight: 700;">
           All
         </button>
         {{ $allCategories := slice }}
@@ -80,7 +80,7 @@
 
         {{ range $uniqueCategories }}
         <button onclick="setFilter('category', '{{ . }}')" class="category-filter" data-category="{{ . }}"
-                style="padding: 0.3rem 0.7rem; border: 1px solid #3d7a6f; background: white; color: #3d7a6f; border-radius: 14px; cursor: pointer; font-size: 0.75rem; transition: all 0.2s; font-weight: 500;">
+                style="padding: 7px 10px; border: 1px solid var(--color-border-light); background: var(--color-cream); color: var(--color-text-green); border-radius: 3px; cursor: pointer; font-size: 0.72rem; transition: all 0.2s; font-weight: 700;">
           {{ . }}{{ with $cnt := index $catCounts . }}{{ if gt $cnt 0 }} <span style="opacity: 0.7;">({{ $cnt }})</span>{{ end }}{{ end }}
         </button>
         {{ end }}
@@ -88,11 +88,11 @@
     </div>
 
     <!-- Company Type Filter Section -->
-    <div id="company-type-filter-section" style="margin-bottom: 1rem; padding: 1rem 1.25rem; background: #f7f9f8; border-radius: 8px; border: 1px solid #e0e8e6;">
-      <span style="font-size: 0.8rem; font-weight: 600; color: #2d5a4f; margin-right: 0.5rem;">Type:</span>
+    <div id="company-type-filter-section" style="margin-bottom: 1rem; padding: 1rem 1.25rem; background: transparent; border-radius: 8px; border: 1px solid #e0e8e6;">
+      <span style="font-size: 0.8rem; font-weight: 600; color: var(--color-ink); margin-right: 0.5rem;">Type:</span>
       <div id="company-type-buttons" style="display: inline-flex; flex-wrap: wrap; gap: 0.35rem;">
         <button onclick="setFilter('company_type', 'all')" class="company-type-filter active" data-company_type="all"
-                style="padding: 0.3rem 0.7rem; border: 1px solid #d4a574; background: #d4a574; color: white; border-radius: 14px; cursor: pointer; font-size: 0.75rem; transition: all 0.2s; font-weight: 500;">
+                style="padding: 7px 10px; border: 1px solid var(--color-button); background: var(--color-button); color: white; border-radius: 3px; cursor: pointer; font-size: 0.72rem; transition: all 0.2s; font-weight: 700;">
           All
         </button>
         {{ $allCompanyTypes := slice }}
@@ -109,7 +109,7 @@
         {{ $uniqueCompanyTypes := $allCompanyTypes | uniq | sort }}
         {{ range $uniqueCompanyTypes }}
         <button onclick="setFilter('company_type', '{{ . }}')" class="company-type-filter" data-company_type="{{ . }}"
-                style="padding: 0.3rem 0.7rem; border: 1px solid #d4a574; background: white; color: #d4a574; border-radius: 14px; cursor: pointer; font-size: 0.75rem; transition: all 0.2s; font-weight: 500;">
+                style="padding: 7px 10px; border: 1px solid var(--color-border-light); background: var(--color-cream); color: var(--color-text-green); border-radius: 3px; cursor: pointer; font-size: 0.72rem; transition: all 0.2s; font-weight: 700;">
           {{ . }}
         </button>
         {{ end }}
@@ -117,8 +117,8 @@
     </div>
 
     <!-- Posts Counter -->
-    <div id="posts-counter" style="margin-bottom: 1.5rem; padding: 0.25rem 0; color: #6b7f7d; font-size: 0.9rem;">
-      <span id="visible-count" style="font-weight: 600; color: #2d5a4f;">{{ len $regular }}</span> of <span id="total-count" style="font-weight: 600; color: #2d5a4f;">{{ len $regular }}</span> posts
+    <div id="posts-counter" style="margin-bottom: 1.5rem; padding: 0.25rem 0; color: var(--color-text-muted); font-size: 0.9rem;">
+      <span id="visible-count" style="font-weight: 600; color: var(--color-ink);">{{ len $regular }}</span> of <span id="total-count" style="font-weight: 600; color: var(--color-ink);">{{ len $regular }}</span> posts
     </div>
 
     <!-- News List Grid — ALL posts rendered up-front, cards carry their full text for client-side search -->
@@ -160,16 +160,16 @@
     </div>
 
     <!-- No Results Message -->
-    <div id="no-results" style="display: none; text-align: center; padding: 3rem 0; color: #6b7f7d; font-style: italic;">
-      <h3 style="margin-bottom: 1rem; color: #2d5a4f; font-weight: 600;">No posts found</h3>
+    <div id="no-results" style="display: none; text-align: center; padding: 3rem 0; color: var(--color-text-muted); font-style: italic;">
+      <h3 style="margin-bottom: 1rem; color: var(--color-ink); font-weight: 600;">No posts found</h3>
       <p>Try selecting different filters or view all posts.</p>
     </div>
 
     <!-- Client-side pagination -->
     <nav id="pagination" style="display: none; justify-content: center; align-items: center; gap: 1rem; margin-top: 2rem;">
-      <button id="prev-btn" onclick="prevPage()" style="padding: 0.5rem 1rem; background: #3d7a6f; color: white; border-radius: 4px; border: none; cursor: pointer; font-weight: 500;">Previous</button>
-      <span id="page-info" style="padding: 0.5rem 1rem; color: #2d5a4f; font-weight: 500;">Page 1 of 1</span>
-      <button id="next-btn" onclick="nextPage()" style="padding: 0.5rem 1rem; background: #3d7a6f; color: white; border-radius: 4px; border: none; cursor: pointer; font-weight: 500;">Next</button>
+      <button id="prev-btn" onclick="prevPage()" style="padding: 0.5rem 1rem; background: var(--color-button); color: white; border-radius: 3px; border: none; cursor: pointer; font-weight: 700; font-family: var(--font-ui); font-size: 0.75rem;">Previous</button>
+      <span id="page-info" style="padding: 0.5rem 1rem; color: var(--color-ink); font-weight: 500;">Page 1 of 1</span>
+      <button id="next-btn" onclick="nextPage()" style="padding: 0.5rem 1rem; background: var(--color-button); color: white; border-radius: 3px; border: none; cursor: pointer; font-weight: 700; font-family: var(--font-ui); font-size: 0.75rem;">Next</button>
     </nav>
 
   </section>
@@ -379,19 +379,19 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .news-card {
-  background: white;
-  border: 1px solid #dde7e4;
-  border-radius: 14px;
+  background: var(--color-cream);
+  border: 1px solid var(--color-border);
+  border-radius: 0;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  transition: border-color 0.2s ease;
 }
 
 .news-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 28px rgba(45, 90, 79, 0.13);
-  border-color: #3d7a6f;
+  transform: none;
+  box-shadow: none;
+  border-color: var(--color-primary-light);
 }
 
 .news-card-link {
@@ -405,7 +405,7 @@ document.addEventListener('DOMContentLoaded', function() {
 .news-card-media {
   height: 180px;
   overflow: hidden;
-  background: #eef4f2;
+  background: var(--color-cream);
 }
 
 .news-card-media img {
@@ -417,7 +417,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .news-card:hover .news-card-media img {
-  transform: scale(1.04);
+  transform: none;
 }
 
 .news-card-body {
@@ -433,29 +433,34 @@ document.addEventListener('DOMContentLoaded', function() {
   align-items: center;
   gap: 0.35rem 0.55rem;
   margin-bottom: 0.65rem;
-  font-size: 0.8rem;
-  color: #6b7f7d;
+  font-family: var(--font-ui);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-muted);
 }
 
 .news-card-cat {
-  background: #e8f2f0;
-  color: #2d5a4f;
-  padding: 0.18rem 0.55rem;
-  border-radius: 999px;
+  background: transparent;
+  color: var(--color-text-green);
+  padding: 0;
+  border-radius: 0;
   font-size: 0.66rem;
-  font-weight: 600;
-  letter-spacing: 0.4px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   white-space: nowrap;
 }
 
 .news-card-title {
+  font-family: var(--font-display);
   font-size: 1.1rem;
   line-height: 1.35;
-  color: #1f4a3f;
+  color: var(--color-ink);
   margin-bottom: 0.6rem;
   font-weight: 700;
-  letter-spacing: -0.2px;
+  letter-spacing: -0.01em;
 }
 
 .news-tags {
@@ -466,16 +471,18 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .news-tags span {
-  background: #eef6f4;
-  color: #3d7a6f;
-  padding: 0.2rem 0.5rem;
-  border-radius: 6px;
+  background: transparent;
+  color: var(--color-text-green);
+  padding: 0 0.4rem 0 0;
+  border-radius: 0;
   font-size: 0.7rem;
-  font-weight: 500;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 
 .news-card-summary {
-  color: #6b7f7d;
+  color: var(--color-text-muted);
   font-size: 0.87rem;
   line-height: 1.6;
   margin-bottom: 1rem;
@@ -491,19 +498,71 @@ document.addEventListener('DOMContentLoaded', function() {
   align-items: center;
   gap: 0.4rem;
   padding-top: 0.75rem;
-  border-top: 1px solid #d0dedd;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: #3d7a6f;
+  border-top: 1px solid var(--color-border);
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-green);
 }
 
 .news-card:hover .news-card-footer { text-decoration: underline; }
 
-/* compact category buttons in the header strip */
-.news-cat-chip { font-weight: 600; color: #2d5a4f; }
-.news-cat-chip:hover { border-color: #3d7a6f; background: #f3faf8; }
-.news-cat-chip.active { background: #3d7a6f; border-color: #3d7a6f; color: white; }
-.news-cat-chip.active span { background: rgba(255,255,255,0.2); }
+/* ===== BPN pill buttons (news header chips + category filters) ===== */
+.news-cat-chip,
+.category-filter,
+.company-type-filter {
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  color: var(--color-text-green);
+  background: var(--color-cream);
+  border: 1px solid var(--color-border-light);
+  border-radius: 3px;
+  padding: 7px 10px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.news-cat-chip:hover,
+.category-filter:hover,
+.company-type-filter:hover {
+  background: var(--color-sage);
+  color: var(--color-ink);
+}
+
+.news-cat-chip.active,
+.category-filter.active,
+.company-type-filter.active {
+  background: var(--color-button);
+  border-color: var(--color-button);
+  color: white;
+}
+
+.news-cat-chip.active span {
+  background: rgba(255,255,255,0.2);
+}
+
+/* flat filter boxes: no gray panel, hairline top only */
+#category-filter-section,
+#company-type-filter-section {
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--color-border);
+  border-radius: 0;
+  padding: 1rem 0 0.75rem 0;
+}
+
+/* flat search input */
+#news-search,
+#company-search {
+  border: 1px solid var(--color-border);
+  border-radius: 0;
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+}
 
 @media (max-width: 900px) {
   .news-list { grid-template-columns: repeat(2, 1fr); }
