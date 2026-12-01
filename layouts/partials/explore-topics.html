@@ -1,0 +1,40 @@
+<!-- Explore topics panel (BPN pattern): news categories as sage-tile rows. Self-contained. -->
+{{ $newsSection := site.GetPage "section" "news" }}
+{{ $regular := where $newsSection.Pages "Kind" "page" }}
+{{ $catCounts := dict }}
+{{ range $grp := $regular.GroupByParam "category" }}
+  {{ if $grp.Key }}
+    {{ $catCounts = merge $catCounts (dict $grp.Key (len $grp.Pages)) }}
+  {{ end }}
+{{ end }}
+{{ $rows := slice }}
+{{ range $name, $cnt := $catCounts }}
+  {{ if $name }}
+    {{ $rows = $rows | append (dict "name" $name "count" $cnt) }}
+  {{ end }}
+{{ end }}
+<aside class="bpp-explore" id="bpp-explore">
+  <h2 class="bpp-explore-title">Explore · Topics</h2>
+  <ul class="bpp-explore-list">
+    {{ range sort $rows "count" "desc" | first 9 }}
+    <li>
+      <a href="/news/?category={{ .name }}" class="bpp-explore-row" title="Show the {{ .count }} {{ .name }} stories">
+        <span class="bpp-explore-tile">{{ strings.FirstUpper (substr .name 0 1) }}</span>
+        <span class="bpp-explore-text">
+          <span class="bpp-explore-name">{{ strings.FirstUpper .name }}</span>
+          <span class="bpp-explore-sub">{{ .count }} stories</span>
+        </span>
+      </a>
+    </li>
+    {{ end }}
+    <li>
+      <a href="/companies/" class="bpp-explore-row" title="Browse all company profiles">
+        <span class="bpp-explore-tile">C</span>
+        <span class="bpp-explore-text">
+          <span class="bpp-explore-name">Companies</span>
+          <span class="bpp-explore-sub">Company profiles</span>
+        </span>
+      </a>
+    </li>
+  </ul>
+</aside>

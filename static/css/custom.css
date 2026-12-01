@@ -711,3 +711,26 @@ article img.news-featured-image {
   border-color: var(--color-button);
   color: #ffffff;
 }
+
+/* ===== Homepage lower zone: More News grid + Explore sidebar (BPN two-zone) ===== */
+.bpp-home-lower {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.bpp-archive-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .bpp-home-lower { grid-template-columns: 1fr; }
+  .bpp-archive-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .bpp-archive-grid { grid-template-columns: 1fr; }
+}

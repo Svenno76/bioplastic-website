@@ -20,7 +20,7 @@
   {{ partial "site-header.html" . }}
 
   <main>
-    <div style="max-width: 70rem; margin: 0 auto; padding: 2rem;">
+    <div style="max-width: 1350px; margin: 0 auto; padding: 2rem;">
 
       <!-- ===== 1. LATEST NEWS (BPN front grid: mini columns 1fr, feature center 2fr) ===== -->
       {{ $newsSection := .Site.GetPage "section" "news" }}
@@ -140,7 +140,34 @@
       </section>
       {{ end }}
 
-      <!-- ===== 3. CTA / GO DEEPER ===== -->
+      <!-- ===== 3. MORE NEWS + EXPLORE (BPN two-zone lower homepage) ===== -->
+      {{ $newsAll := $newsSection.Pages.ByDate.Reverse }}
+      {{ if gt (len $newsAll) 5 }}
+      <section>
+        <div class="section-heading">
+          <h2>More News</h2>
+          <a href="/news/">View All News →</a>
+        </div>
+        <div class="bpp-home-lower">
+          <div>
+            <div class="bpp-archive-grid">
+              {{ range first 9 (after 5 $newsAll) }}
+              <a class="bpp-mini" href="{{ .Permalink }}">
+                {{ if .Params.featured_image }}
+                <img class="bpp-mini-img" src="{{ .Params.featured_image }}" alt="{{ .Title }}">
+                {{ end }}
+                <div class="bpp-mini-title">{{ .Title }}</div>
+                <span class="bpp-mini-date">{{ .Date.Format "Jan 2, 2006" }}</span>
+              </a>
+              {{ end }}
+            </div>
+          </div>
+          {{ partial "explore-topics.html" . }}
+        </div>
+      </section>
+      {{ end }}
+
+      <!-- ===== 4. CTA / GO DEEPER ===== -->
       {{ $companiesSection := .Site.GetPage "section" "companies" }}
       <section class="cta-section">
         <h2>Go Deeper</h2>

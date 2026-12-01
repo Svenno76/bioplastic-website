@@ -15,7 +15,7 @@
   {{ partial "site-header.html" . }}
 
   <main>
-<div style="max-width: 72rem; margin: 0 auto; padding: 2rem 1rem;">
+<div style="max-width: 1350px; margin: 0 auto; padding: 2rem 1rem;">
   <section style="padding: 0;">
 
     <!-- Category counts (computed once; used by the overview chips and the filter buttons) -->
@@ -175,34 +175,7 @@
     </nav>
       </div><!-- /bpp-news-main -->
 
-      <!-- Explore sidebar (BPN pattern: topic rows with sage tiles) -->
-      <aside class="bpp-explore" id="bpp-explore">
-        <h2 class="bpp-explore-title">Explore · Topics</h2>
-        <ul class="bpp-explore-list">
-          {{ range sort $chips "count" "desc" }}
-          {{ if ne .name "all" }}
-          <li>
-            <a href="/news/?category={{ .name }}" class="bpp-explore-row" title="Show the {{ .count }} {{ .name }} stories">
-              <span class="bpp-explore-tile">{{ strings.FirstUpper (substr .name 0 1) }}</span>
-              <span class="bpp-explore-text">
-                <span class="bpp-explore-name">{{ strings.FirstUpper .name }}</span>
-                <span class="bpp-explore-sub">{{ .count }} stories</span>
-              </span>
-            </a>
-          </li>
-          {{ end }}
-          {{ end }}
-          <li>
-            <a href="/companies/" class="bpp-explore-row" title="Browse all company profiles">
-              <span class="bpp-explore-tile">C</span>
-              <span class="bpp-explore-text">
-                <span class="bpp-explore-name">Companies</span>
-                <span class="bpp-explore-sub">Company profiles</span>
-              </span>
-            </a>
-          </li>
-        </ul>
-      </aside>
+      {{ partial "explore-topics.html" . }}
     </div><!-- /bpp-news-layout -->
 
   </section>
