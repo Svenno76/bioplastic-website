@@ -4,11 +4,64 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   {{ partial "head-seo.html" . }}
-  {{ range .Site.Params.custom_css }}
-  <link rel="stylesheet" href="/{{ . }}">
-  {{ end }}
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+    .bpp-blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .bpp-blog-card {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--color-border);
+      background: var(--color-cream);
+    }
+    .bpp-blog-card-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-bottom: 1px solid var(--color-border);
+    }
+    .bpp-blog-card-body {
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .bpp-blog-card-title {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      line-height: 1.35;
+      color: var(--color-ink);
+      margin: 0 0 0.5rem 0;
+    }
+    .bpp-blog-card-title a { color: inherit; text-decoration: none; }
+    .bpp-blog-card-title a:hover { text-decoration: underline; }
+    .bpp-blog-card-date {
+      font-family: var(--font-ui);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-text-muted);
+      margin-bottom: 0.5rem;
+    }
+    .bpp-blog-card-summary {
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: var(--color-text-muted);
+    }
+    .bpp-blog-card-link {
+      font-family: var(--font-ui);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--color-primary);
+      text-decoration: none;
+    }
+    .bpp-blog-card-link:hover { text-decoration: underline; }
+    @media (max-width: 900px) { .bpp-blog-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .bpp-blog-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body style="font-family: 'Lora', Georgia, serif; padding-top: 80px;">
@@ -25,42 +78,24 @@
           </div>
           <span id="posts-counter" style="font-family: var(--font-ui); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-text-muted); white-space: nowrap; padding-bottom: 0.5rem;"><span id="visible-count">{{ len .Pages }}</span> {{ if eq (len .Pages) 1 }}post{{ else }}posts{{ end }}</span>
         </div>
-        <!-- Blog List -->
-        <div class="blog-list" id="blog-list">
+
+        <div class="bpp-blog-grid" id="blog-list">
           {{ range .Pages.ByDate.Reverse }}
-          <article class="blog-post" style="border-bottom: 1px solid #eee; padding-bottom: 2rem; margin-bottom: 2rem; transition: all 0.3s; overflow: auto;">
-            <header style="margin-bottom: 1rem;">
-              <h2 style="font-size: 1.75rem; color: #333; line-height: 1.3; margin-bottom: 0.5rem;">
-                <a href="{{ .RelPermalink }}" style="color: #2d5a4f; text-decoration: none;">{{ .Title }}</a>
-              </h2>
-              <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
-                <time datetime="{{ .Date.Format "2006-01-02" }}" style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; color: #666;">
-                  {{ .Date.Format "January 2, 2006" }}
-                </time>
-              </div>
-            </header>
-
+          <article class="bpp-blog-card">
             {{ if .Params.featured_image }}
-              {{ if eq .Params.image_type "logo" }}
-                {{ partial "picture.html" (dict "src" .Params.featured_image "alt" .Title "width" 300 "height" 200) }}
-              {{ else }}
-                <div style="margin-bottom: 1rem;">
-                  {{ partial "picture.html" (dict "src" .Params.featured_image "alt" .Title "width" 600 "height" 300) }}
-                </div>
-              {{ end }}
+              <img class="bpp-blog-card-img" src="{{ .Params.featured_image }}" alt="{{ .Title }}">
             {{ end }}
-
-            <div style="font-size: 1.125rem; line-height: 1.6; margin-bottom: 1rem; max-width: 48rem;">
-              {{ .Summary }}
+            <div class="bpp-blog-card-body">
+              <time datetime="{{ .Date.Format "2006-01-02" }}" class="bpp-blog-card-date">{{ .Date.Format "January 2, 2006" }}</time>
+              <h2 class="bpp-blog-card-title" style="margin-bottom: 0.5rem;">
+                <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+              </h2>
+              <div class="bpp-blog-card-summary">{{ .Summary }}</div>
+              <a href="{{ .RelPermalink }}" class="bpp-blog-card-link" style="margin-top: auto; padding-top: 0.75rem;">Read more &rarr;</a>
             </div>
-
-            <a href="{{ .RelPermalink }}" style="border: 1px solid #3d7a6f; background-color: #f7f9f8; border-radius: 6px; color: #2d5a4f; display: inline-block; font-size: 0.875rem; text-decoration: none; margin-top: 0.5rem; padding: 0.5rem 1rem; font-weight: 500; transition: all 0.2s;">
-              Read more →
-            </a>
           </article>
           {{ end }}
         </div>
-
 
       </section>
     </div>
