@@ -594,6 +594,92 @@ article img.news-featured-image {
   .news-content img { width: 100%; margin: 1rem 0; }
 }
 
+/* ===== Explore sidebar (BPN pattern) ===== */
+.bpp-explore-title {
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-ink);
+  border-bottom: 2px solid var(--color-primary-light);
+  padding-bottom: 0.6rem;
+  margin-bottom: 0.9rem;
+}
+
+.bpp-explore-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bpp-explore-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--color-border);
+  text-decoration: none;
+}
+
+.bpp-explore-row:last-child {
+  border-bottom: none;
+}
+
+.bpp-explore-tile {
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-sage);
+  color: var(--color-ink);
+  font-family: var(--font-ui);
+  font-weight: 800;
+  font-size: 1rem;
+  border-radius: 3px;
+}
+
+.bpp-explore-name {
+  display: block;
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: var(--color-ink);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.bpp-explore-sub {
+  display: block;
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+.bpp-explore-row:hover .bpp-explore-name {
+  color: var(--color-accent-red);
+}
+
+/* News layout: main column + explore sidebar; collapses on mobile */
+.bpp-news-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .bpp-news-layout {
+    grid-template-columns: 1fr;
+  }
+  .bpp-explore {
+    order: 2;
+  }
+}
+
 /* ===== BPN pill style for ALL filter buttons (companies/events JS-generated included) ===== */
 .filter-btn,
 .filter-btn-type,
