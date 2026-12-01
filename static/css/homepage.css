@@ -2,46 +2,9 @@
    BPP HOMEPAGE STYLES — BPN editorial look (Step 1)
    Flat print aesthetic: cream panels, hairlines, square corners,
    no shadows, no gradients. Palette lives in custom.css tokens.
+   Note: no hero — homepage opens with standfirst + BPN front grid
+   (Option A, 2026-12-01). Hero CSS removed; .bpp-front-grid below.
    ============================================================ */
-
-/* ===== HERO SECTION: cream panel + red top rule (BPN hero) ===== */
-.hero-section {
-  background: var(--color-cream);
-  color: var(--color-text-dark);
-  padding: 3rem 2rem;
-  border-radius: 0;
-  margin-bottom: 3rem;
-  box-shadow: none;
-  border-top: 4px solid var(--color-accent-red);
-  border-bottom: 1px solid var(--color-border);
-}
-
-.hero-content {
-  max-width: 800px;
-  margin: 0 auto;
-  text-align: center;
-}
-
-.hero-title {
-  font-family: var(--font-display);
-  font-size: 2.8rem;
-  font-weight: 500;
-  margin-bottom: 1.25rem;
-  line-height: 1.2;
-  color: var(--color-ink) !important;
-  letter-spacing: -0.02em;
-}
-
-.hero-subtitle {
-  font-size: 1.25rem;
-  opacity: 1;
-  line-height: 1.7;
-  color: var(--color-text-muted) !important;
-  font-weight: 400;
-  font-family: var(--font-body);
-  max-width: 600px;
-  margin: 0 auto;
-}
 
 /* ===== FEATURES GRID: flat cream cards ===== */
 .features-grid {
