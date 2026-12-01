@@ -22,52 +22,87 @@
   <main>
     <div style="max-width: 70rem; margin: 0 auto; padding: 2rem;">
 
-      
-
-      <!-- ===== 2. LATEST NEWS (3 CARDS) ===== -->
+      <!-- ===== 1. LATEST NEWS (BPN front grid: mini columns 1fr, feature center 2fr) ===== -->
       {{ $newsSection := .Site.GetPage "section" "news" }}
+      {{ $newsTop5 := first 5 $newsSection.Pages.ByDate.Reverse }}
+      {{ $newsLeft := slice }}{{ $newsRight := slice }}{{ $newsFeature := dict }}
+      {{ range $i, $n := $newsTop5 }}
+        {{ if lt $i 2 }}
+          {{ $newsLeft = $newsLeft | append $n }}
+        {{ else if eq $i 2 }}
+          {{ $newsFeature = $n }}
+        {{ else }}
+          {{ $newsRight = $newsRight | append $n }}
+        {{ end }}
+      {{ end }}
+
       <section>
         <div class="section-heading">
           <h2>Latest News</h2>
           <a href="/news/">View All News →</a>
         </div>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 3rem;">
-          {{ range first 3 $newsSection.Pages.ByDate.Reverse }}
-          <article class="news-card">
-            {{ if .Params.featured_image }}
-            <div class="news-card-image">
-              <img src="{{ .Params.featured_image }}" alt="{{ .Title }}" style="width: 100%; height: auto; max-width: 100%; display: block; border-radius: 8px;">
-            </div>
+        {{ if ge (len $newsTop5) 3 }}
+        <div class="bpp-front-grid">
+          <!-- Left minis: stories 2-3 -->
+          <div class="bpp-front-side">
+            {{ range $newsLeft }}
+            <a class="bpp-mini" href="{{ .Permalink }}">
+              {{ if .Params.featured_image }}
+              <img class="bpp-mini-img" src="{{ .Params.featured_image }}" alt="{{ .Title }}">
+              {{ end }}
+              <div class="bpp-mini-title">{{ .Title }}</div>
+              <span class="bpp-mini-date">{{ .Date.Format "Jan 2, 2006" }}</span>
+            </a>
             {{ end }}
+          </div>
+
+          <!-- Center feature: newest story -->
+          <div class="bpp-front-center">
+            <article class="bpp-feature">
+              {{ if $newsFeature.Params.featured_image }}
+              <img class="bpp-feature-img" src="{{ $newsFeature.Params.featured_image }}" alt="{{ $newsFeature.Title }}">
+              {{ end }}
+              {{ with $newsFeature.Params.category }}<span class="bpp-feature-kicker">{{ . }}</span>{{ end }}
+              <h3 class="bpp-feature-title"><a href="{{ $newsFeature.Permalink }}">{{ $newsFeature.Title }}</a></h3>
+              <span class="bpp-feature-date">{{ $newsFeature.Date.Format "Jan 2, 2006" }}</span>
+              <a href="/news/" class="cta-button">View All News →</a>
+            </article>
+          </div>
+
+          <!-- Right minis: stories 4-5 -->
+          <div class="bpp-front-side">
+            {{ range $newsRight }}
+            <a class="bpp-mini" href="{{ .Permalink }}">
+              {{ if .Params.featured_image }}
+              <img class="bpp-mini-img" src="{{ .Params.featured_image }}" alt="{{ .Title }}">
+              {{ end }}
+              <div class="bpp-mini-title">{{ .Title }}</div>
+              <span class="bpp-mini-date">{{ .Date.Format "Jan 2, 2006" }}</span>
+            </a>
+            {{ end }}
+          </div>
+        </div>
+        {{ else }}
+        <!-- Fallback: fewer than 3 stories, plain grid -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 3rem;">
+          {{ range $newsTop5 }}
+          <article class="news-card">
             <div class="news-card-content">
               <div class="news-card-meta">
                 <span class="news-card-date">{{ .Date.Format "Jan 2, 2006" }}</span>
-                {{ if .Params.category }}
-                <span class="news-card-badge">{{ .Params.category }}</span>
-                {{ end }}
+                {{ if .Params.category }}<span class="news-card-badge">{{ .Params.category }}</span>{{ end }}
               </div>
-              <h3 class="news-card-title">
-                <a href="{{ .Permalink }}">{{ .Title }}</a>
-              </h3>
+              <h3 class="news-card-title"><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
               <p class="news-card-summary">{{ .Summary }}</p>
-              <div class="news-card-footer">
-                {{ if .Params.company }}
-                  {{ if reflect.IsSlice .Params.company }}
-                    <span class="news-card-company">{{ index .Params.company 0 }}</span>
-                  {{ else }}
-                    <span class="news-card-company">{{ .Params.company }}</span>
-                  {{ end }}
-                {{ end }}
-                <a href="{{ .Permalink }}" class="news-card-link">Read more →</a>
-              </div>
             </div>
           </article>
           {{ end }}
         </div>
+        {{ end }}
       </section>
 
-      <!-- ===== 3. LATEST FROM THE BLOG (3 CARDS) ===== -->
+      <!-- ===== 2. LATEST FROM THE BLOG (3 CARDS) ===== -->
       {{ $blogSection := .Site.GetPage "section" "blog" }}
       {{ if $blogSection.Pages }}
       <section>
@@ -81,7 +116,7 @@
           <article class="news-card">
             {{ if .Params.featured_image }}
             <div class="news-card-image">
-              <img src="{{ .Params.featured_image }}" alt="{{ .Title }}" style="width: 100%; height: auto; max-width: 100%; display: block; border-radius: 8px;">
+              <img src="{{ .Params.featured_image }}" alt="{{ .Title }}" style="width: 100%; height: auto; max-width: 100%; display: block;">
             </div>
             {{ end }}
             <div class="news-card-content">
@@ -105,30 +140,30 @@
       </section>
       {{ end }}
 
-      <!-- ===== 4. CTA / GO DEEPER ===== -->
+      <!-- ===== 3. CTA / GO DEEPER ===== -->
       {{ $companiesSection := .Site.GetPage "section" "companies" }}
       <section class="cta-section">
         <h2>Go Deeper</h2>
 
         <div class="cta-grid">
           <div class="cta-card">
-            <h3>📚 Bioplastics Guide</h3>
+            <h3>Bioplastics Guide</h3>
             <p>Comprehensive overview of bioplastics types, properties, applications, and environmental benefits.</p>
             <a href="/bioplastics/" class="cta-button">Start Learning →</a>
           </div>
 
           <div class="cta-card">
-            <h3>🔬 Technical Resources</h3>
+            <h3>Technical Resources</h3>
             <p>Deep-dive into material science, processing technologies, and performance specifications for professionals.</p>
             <a href="/glossary/" class="cta-button">Explore Resources →</a>
           </div>
 
           <div class="cta-card">
-            <h3>🤝 Industry Network</h3>
+            <h3>Industry Network</h3>
             <p>Connect with {{ len $companiesSection.Pages }} companies, attend events, and stay informed on industry developments and partnerships.</p>
             <a href="/companies/" class="cta-button">Browse Companies →</a>
           </div>
-
+        </div>
       </section>
 
     </div>
