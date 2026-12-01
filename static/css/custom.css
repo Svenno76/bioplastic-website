@@ -680,16 +680,6 @@ article img.news-featured-image {
   }
 }
 
-/* ===== Standfirst (BPN: one-line page intro, no hero) ===== */
-.bpp-standfirst {
-  font-family: var(--font-ui);
-  font-size: 0.92rem;
-  color: var(--color-text-muted);
-  max-width: 42rem;
-  margin: 0 0 2rem 0;
-  line-height: 1.6;
-}
-
 /* ===== BPN pill style for ALL filter buttons (companies/events JS-generated included) ===== */
 .filter-btn,
 .filter-btn-type,

@@ -22,9 +22,6 @@
   <main>
     <div style="max-width: 70rem; margin: 0 auto; padding: 2rem;">
 
-      <!-- Standfirst (BPN: one-line page intro, no hero panel) -->
-      <p class="bpp-standfirst">{{ .Site.Params.description }}</p>
-
       <!-- ===== 1. LATEST NEWS (BPN front grid: mini columns 1fr, feature center 2fr) ===== -->
       {{ $newsSection := .Site.GetPage "section" "news" }}
       {{ $newsTop5 := first 5 $newsSection.Pages.ByDate.Reverse }}
