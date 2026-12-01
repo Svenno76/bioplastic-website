@@ -593,3 +593,35 @@ article img.news-featured-image {
   h4 { font-size: 1rem; }
   .news-content img { width: 100%; margin: 1rem 0; }
 }
+
+/* ===== BPN pill style for ALL filter buttons (companies/events JS-generated included) ===== */
+.filter-btn,
+.filter-btn-type,
+.filter-btn-region {
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--color-text-green);
+  background: var(--color-cream);
+  border: 1px solid var(--color-border-light);
+  border-radius: 3px;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.filter-btn:hover,
+.filter-btn-type:hover,
+.filter-btn-region:hover {
+  background: var(--color-sage);
+  color: var(--color-ink);
+}
+
+.filter-btn.active,
+.filter-btn-type.active,
+.filter-btn-region.active {
+  background: var(--color-button);
+  border-color: var(--color-button);
+  color: #ffffff;
+}

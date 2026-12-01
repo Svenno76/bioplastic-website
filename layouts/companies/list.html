@@ -34,10 +34,10 @@
   </div>
 
   <!-- Filter Controls -->
-  <div style="margin-bottom: 2rem; padding: 1.5rem; background: #f8fafc; border-radius: 8px; border: 1px solid #e2e8f0;">
+  <div style="margin-bottom: 2rem; padding: 1.25rem 0; background: transparent; border-top: 1px solid var(--color-border); border-radius: 0;">
     <p style="font-size: 0.9rem; color: #64748b; font-weight: 500; margin-bottom: 1rem;">Filter by Company Type:</p>
     <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;" id="filter-buttons">
-      <button onclick="filterByType('all')" class="filter-btn active" style="padding: 0.5rem 1rem; border: 2px solid #3d7a6f; background: #3d7a6f; color: white; border-radius: 6px; cursor: pointer; font-size: 0.9rem; font-weight: 500; transition: all 0.2s;">
+      <button onclick="filterByType('all')" class="filter-btn active">
         All Companies
       </button>
     </div>
@@ -182,7 +182,6 @@
         button.className = 'filter-btn';
         button.onclick = function() { filterByType(type); };
         button.textContent = type;
-        button.style.cssText = 'padding: 0.5rem 1rem; border: 2px solid #e0e8e6; background: white; color: #3d7a6f; border-radius: 6px; cursor: pointer; font-size: 0.9rem; font-weight: 500; transition: all 0.2s;';
         buttonContainer.appendChild(button);
       });
 
@@ -206,19 +205,11 @@
       // Update URL params (preserve search)
       updateURL();
 
-      // Update button styles
+      // Update button styles via classes (BPN pill look lives in custom.css)
       document.querySelectorAll('.filter-btn').forEach(btn => {
-        btn.style.background = 'white';
-        btn.style.color = '#3d7a6f';
-        btn.style.borderColor = '#e0e8e6';
-      });
-      document.querySelectorAll('.filter-btn').forEach(btn => {
-        if ((type === 'all' && btn.textContent === 'All Companies') ||
-            (type !== 'all' && btn.textContent === type)) {
-          btn.style.background = '#3d7a6f';
-          btn.style.color = 'white';
-          btn.style.borderColor = '#3d7a6f';
-        }
+        const isActive = (type === 'all' && btn.textContent.trim() === 'All Companies') ||
+                         (type !== 'all' && btn.textContent.trim() === type);
+        btn.classList.toggle('active', isActive);
       });
 
       applyFilters();

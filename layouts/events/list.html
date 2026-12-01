@@ -25,11 +25,11 @@
   </div>
 
   <!-- Filter Controls -->
-  <div style="margin-bottom: 2rem; padding: 1.5rem; background: #f0f8f7; border-radius: 8px; border: 1px solid #c2e5e1;">
+  <div style="margin-bottom: 2rem; padding: 1.25rem 0; background: transparent; border-top: 1px solid var(--color-border); border-radius: 0;">
     <!-- Event Type Filter -->
     <p style="font-size: 0.9rem; color: #2d5a4f; font-weight: 500; margin-bottom: 0.75rem;">Filter by Event Type:</p>
     <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem;" id="filter-buttons-type">
-      <button onclick="filterEvents()" class="filter-btn-type active" style="padding: 0.5rem 1rem; border: 2px solid #3d7a6f; background: #3d7a6f; color: white; border-radius: 6px; cursor: pointer; font-size: 0.9rem; font-weight: 500; transition: all 0.2s;">
+      <button onclick="filterEvents()" class="filter-btn-type active">
         All Types
       </button>
     </div>
@@ -37,7 +37,7 @@
     <!-- Region Filter -->
     <p style="font-size: 0.9rem; color: #2d5a4f; font-weight: 500; margin-bottom: 0.75rem;">Filter by Region:</p>
     <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem;" id="filter-buttons-region">
-      <button onclick="filterEvents()" class="filter-btn-region active" style="padding: 0.5rem 1rem; border: 2px solid #3d7a6f; background: #3d7a6f; color: white; border-radius: 6px; cursor: pointer; font-size: 0.9rem; font-weight: 500; transition: all 0.2s;">
+      <button onclick="filterEvents()" class="filter-btn-region active">
         All Regions
       </button>
     </div>
@@ -169,17 +169,6 @@
           filterEvents();
         };
         button.textContent = type;
-        button.style.cssText = `
-          padding: 0.5rem 1rem;
-          border: 2px solid #c2e5e1;
-          background: white;
-          color: #2d5a4f;
-          border-radius: 6px;
-          cursor: pointer;
-          font-size: 0.9rem;
-          font-weight: 500;
-          transition: all 0.2s;
-        `;
         typeButtonContainer.appendChild(button);
       });
 
@@ -212,38 +201,18 @@
     });
 
     function filterEvents() {
-      // Update type button styles
+      // Update type button styles via classes (BPN pill look lives in custom.css)
       document.querySelectorAll('.filter-btn-type').forEach(btn => {
-        btn.style.background = 'white';
-        btn.style.color = '#2d5a4f';
-        btn.style.borderColor = '#c2e5e1';
+        const isActive = (currentTypeFilter === 'all' && btn.textContent.trim() === 'All Types') ||
+                         (currentTypeFilter !== 'all' && btn.textContent.trim() === currentTypeFilter);
+        btn.classList.toggle('active', isActive);
       });
 
-      // Find and highlight the active type button
-      document.querySelectorAll('.filter-btn-type').forEach(btn => {
-        if ((currentTypeFilter === 'all' && btn.textContent === 'All Types') ||
-            (currentTypeFilter !== 'all' && btn.textContent === currentTypeFilter)) {
-          btn.style.background = '#3d7a6f';
-          btn.style.color = 'white';
-          btn.style.borderColor = '#3d7a6f';
-        }
-      });
-
-      // Update region button styles
+      // Update region button styles via classes
       document.querySelectorAll('.filter-btn-region').forEach(btn => {
-        btn.style.background = 'white';
-        btn.style.color = '#2d5a4f';
-        btn.style.borderColor = '#c2e5e1';
-      });
-
-      // Find and highlight the active region button
-      document.querySelectorAll('.filter-btn-region').forEach(btn => {
-        if ((currentRegionFilter === 'all' && btn.textContent === 'All Regions') ||
-            (currentRegionFilter !== 'all' && btn.textContent === currentRegionFilter)) {
-          btn.style.background = '#3d7a6f';
-          btn.style.color = 'white';
-          btn.style.borderColor = '#3d7a6f';
-        }
+        const isActive = (currentRegionFilter === 'all' && btn.textContent.trim() === 'All Regions') ||
+                         (currentRegionFilter !== 'all' && btn.textContent.trim() === currentRegionFilter);
+        btn.classList.toggle('active', isActive);
       });
 
       // Filter events based on both type and region
