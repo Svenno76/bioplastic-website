@@ -18,14 +18,13 @@
     <div style="max-width: 64rem; margin: 0 auto; padding: 1rem;">
       <section style="padding: 0 1rem;">
 
-        <h1 style="font-size: 2rem; color: #2d5a4f; margin-bottom: 0.5rem;">Blog</h1>
-        <p style="color: #64748b; margin-bottom: 2rem;">Insights and perspectives on bioplastics innovation and industry trends.</p>
-
-        <!-- Posts Counter -->
-        <div id="posts-counter" style="margin-bottom: 1.5rem; padding: 0.5rem 0; color: #666; font-size: 0.95rem; border-bottom: 1px solid #eee;">
-          <span id="visible-count">{{ len .Pages }}</span> {{ if eq (len .Pages) 1 }}post{{ else }}posts{{ end }}
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5rem; margin-bottom: 0.5rem; padding-bottom: 1.25rem; border-bottom: 2px solid var(--color-primary-light);">
+          <div>
+            <h1 style="font-size: 2rem; color: var(--color-ink); margin-bottom: 0.25rem; font-family: Georgia, serif;">Blog</h1>
+            <p style="color: var(--color-text-muted);">Insights and perspectives on bioplastics innovation and industry trends.</p>
+          </div>
+          <span id="posts-counter" style="font-family: var(--font-ui); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-text-muted); white-space: nowrap; padding-bottom: 0.5rem;"><span id="visible-count">{{ len .Pages }}</span> {{ if eq (len .Pages) 1 }}post{{ else }}posts{{ end }}</span>
         </div>
-
         <!-- Blog List -->
         <div class="blog-list" id="blog-list">
           {{ range .Pages.ByDate.Reverse }}

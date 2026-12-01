@@ -17,12 +17,15 @@
   <main>
     <div style="max-width: 70rem; margin: 0 auto; padding: 2rem;">
 
-      <!-- Page Header -->
-      <div style="margin-bottom: 3rem;">
-        <h1 style="font-size: 2.5rem; color: #2d5a4f; margin-bottom: 0.5rem; font-weight: 700; letter-spacing: -0.5px;">{{ .Title }}</h1>
-        {{ with .Params.description }}
-        <p style="font-size: 1.1rem; color: #6b7f7d; line-height: 1.6;">{{ . }}</p>
-        {{ end }}
+      <!-- Page Header (BPN section-head: title + status slot on 2px green rule) -->
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5rem; margin-bottom: 2.5rem; padding-bottom: 1.25rem; border-bottom: 2px solid var(--color-primary-light);">
+        <div>
+          <h1 style="font-size: 2.5rem; color: var(--color-ink); margin-bottom: 0.5rem; font-weight: 700; letter-spacing: -0.02em; font-family: Georgia, serif;">{{ .Title }}</h1>
+          {{ with .Params.description }}
+          <p style="font-size: 1.1rem; color: var(--color-text-muted); line-height: 1.6;">{{ . }}</p>
+          {{ end }}
+        </div>
+        <span style="font-family: var(--font-ui); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-text-muted); white-space: nowrap; padding-bottom: 0.5rem;">{{ len .Pages }} studies · internal &amp; external</span>
       </div>
 
       <!-- Studies Grid -->
