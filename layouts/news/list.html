@@ -61,62 +61,9 @@
              style="width: 100%; max-width: 400px; padding: 0.55rem 0.9rem 0.55rem 2.2rem; border: 1px solid var(--color-border); border-radius: 8px; font-size: 0.85rem; color: var(--color-ink); background: var(--color-cream) url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 16 16'%3E%3Cpath fill='%236b7f7d' d='M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z'/%3E%3C/svg%3E&quot;) no-repeat left 0.8rem center;">
     </div>
 
-    <!-- Category Filter Section -->
+    <!-- (Lower Category/Type filter sections removed per Sven 2026-12-01 — top chips carry category filtering) -->
     <div class="bpp-news-layout">
       <div class="bpp-news-main">
-        <div id="category-filter-section" style="margin-bottom: 1rem; padding: 1rem 0; background: transparent; border: none; border-top: 1px solid var(--color-border);">
-          <span style="font-size: 0.8rem; font-weight: 600; color: var(--color-text-green); margin-right: 0.5rem;">Category:</span>
-      <div id="category-buttons" style="display: inline-flex; flex-wrap: wrap; gap: 0.35rem;">
-        <button onclick="setFilter('category', 'all')" class="category-filter active" data-category="all"
-                style="padding: 7px 10px; border: 1px solid var(--color-button); background: var(--color-button); color: white; border-radius: 3px; cursor: pointer; font-size: 0.72rem; transition: all 0.2s; font-weight: 700;">
-          All
-        </button>
-        {{ $allCategories := slice }}
-        {{ range $regular }}
-          {{ $cat := .Params.category }}
-          {{ if $cat }}
-            {{ $allCategories = $allCategories | append $cat }}
-          {{ end }}
-        {{ end }}
-        {{ $uniqueCategories := $allCategories | uniq | sort }}
-
-        {{ range $uniqueCategories }}
-        <button onclick="setFilter('category', '{{ . }}')" class="category-filter" data-category="{{ . }}"
-                style="padding: 7px 10px; border: 1px solid var(--color-border-light); background: var(--color-cream); color: var(--color-text-green); border-radius: 3px; cursor: pointer; font-size: 0.72rem; transition: all 0.2s; font-weight: 700;">
-          {{ . }}{{ with $cnt := index $catCounts . }}{{ if gt $cnt 0 }} <span style="opacity: 0.7;">({{ $cnt }})</span>{{ end }}{{ end }}
-        </button>
-        {{ end }}
-      </div>
-    </div>
-
-    <!-- Company Type Filter Section -->
-    <div id="company-type-filter-section" style="margin-bottom: 1rem; padding: 1rem 1.25rem; background: transparent; border-radius: 8px; border: 1px solid #e0e8e6;">
-      <span style="font-size: 0.8rem; font-weight: 600; color: var(--color-ink); margin-right: 0.5rem;">Type:</span>
-      <div id="company-type-buttons" style="display: inline-flex; flex-wrap: wrap; gap: 0.35rem;">
-        <button onclick="setFilter('company_type', 'all')" class="company-type-filter active" data-company_type="all"
-                style="padding: 7px 10px; border: 1px solid var(--color-button); background: var(--color-button); color: white; border-radius: 3px; cursor: pointer; font-size: 0.72rem; transition: all 0.2s; font-weight: 700;">
-          All
-        </button>
-        {{ $allCompanyTypes := slice }}
-        {{ range $regular }}
-          {{ if .Params.company_type }}
-            {{ $companyType := .Params.company_type }}
-            {{ if eq (printf "%T" $companyType) "string" }}
-              {{ if ne $companyType "Bioplastic Producer, Technology Company" }}
-                {{ $allCompanyTypes = $allCompanyTypes | append $companyType }}
-              {{ end }}
-            {{ end }}
-          {{ end }}
-        {{ end }}
-        {{ $uniqueCompanyTypes := $allCompanyTypes | uniq | sort }}
-        {{ range $uniqueCompanyTypes }}
-        <button onclick="setFilter('company_type', '{{ . }}')" class="company-type-filter" data-company_type="{{ . }}"
-                style="padding: 7px 10px; border: 1px solid var(--color-border-light); background: var(--color-cream); color: var(--color-text-green); border-radius: 3px; cursor: pointer; font-size: 0.72rem; transition: all 0.2s; font-weight: 700;">
-          {{ . }}
-        </button>
-        {{ end }}
-      </div>
-    </div>
 
     <!-- Posts Counter -->
     <div id="posts-counter" style="margin-bottom: 1.5rem; padding: 0.25rem 0; color: var(--color-text-muted); font-size: 0.9rem;">
