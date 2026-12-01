@@ -12,7 +12,7 @@ sitemap:
 
 A bioplastic blend (also called a biopolymer compound or mixture) is a material produced by physically mixing two or more polymers — typically using melt-blending in an extruder — to create a material with properties that none of the individual components possess alone.
 
-Blending is the most widely used strategy in the bioplastics industry to overcome the inherent limitations of individual biopolymers. PLA is stiff but brittle; PBAT is flexible but expensive; starch is cheap but water-sensitive. By blending them in controlled ratios, manufacturers can engineer materials with precisely tuned mechanical, thermal, and barrier properties.
+Blending is the most widely used strategy in the [bioplastics](/glossary/bioplastics/) industry to overcome the inherent limitations of individual biopolymers. [PLA](/glossary/pla/) is stiff but brittle; [PBAT](/glossary/pbat/) is flexible but expensive; starch is cheap but water-sensitive. By blending them in controlled ratios, manufacturers can engineer materials with precisely tuned mechanical, thermal, and barrier properties.
 
 ## Why Blend Bioplastics?
 
@@ -21,13 +21,13 @@ Individual biopolymers rarely offer the complete property profile required for a
 | Bioplastic | Strengths | Weaknesses |
 |-----------|-----------|------------|
 | PLA | High stiffness, good clarity, low cost (for a bioplastic), processable | Brittle (low impact resistance), low heat deflection temperature (55–60°C), limited flexibility |
-| PBAT | Excellent flexibility and elongation, good tear strength, biodegradable | Expensive, low stiffness, poor dimensional stability |
-| PHA | Fully biodegradable (soil, marine, compost), good barrier properties | Expensive, narrow processing window, brittle for some grades |
+| PBAT | Excellent flexibility and elongation, good tear strength, [biodegradable](/glossary/biodegradable/) | Expensive, low stiffness, poor dimensional stability |
+| [PHA](/glossary/pha/) | Fully biodegradable (soil, marine, compost), good barrier properties | Expensive, narrow processing window, brittle for some grades |
 | Starch | Very low cost, abundant, fully biodegradable | Water-sensitive, poor mechanical properties, difficult to process alone |
-| PBS | Good processability, reasonable mechanical properties, biodegradable | Moderate cost, limited flexibility |
+| [PBS](/glossary/pbs/) | Good processability, reasonable mechanical properties, biodegradable | Moderate cost, limited flexibility |
 
 Blending allows manufacturers to combine strengths and mitigate weaknesses:
-- **PLA + PBAT** = stiff yet flexible, good processability, fully compostable
+- **PLA + PBAT** = stiff yet flexible, good processability, fully [compostable](/glossary/compostable/)
 - **Starch + PBAT** = low-cost, fully compostable, adequate mechanical properties for bags and films
 - **PLA + PHA** = improved heat resistance and barrier properties, fully biodegradable
 - **PLA + PBS** = balanced stiffness and flexibility, improved impact resistance
@@ -113,9 +113,9 @@ The resulting pellets can then be processed on standard equipment: injection mou
 
 ## End-of-Life Considerations
 
-Blends of compostable polymers (PLA+PBAT, starch+PBAT, PLA+PHA) are **fully compostable** and can be certified to EN 13432 / ASTM D6400, provided each component individually meets the standard and the blend formulation does not introduce non-compostable additives above permitted thresholds.
+Blends of compostable polymers (PLA+PBAT, starch+PBAT, PLA+PHA) are **fully compostable** and can be certified to [EN 13432](/glossary/en-13432/) / ASTM D6400, provided each component individually meets the standard and the blend formulation does not introduce non-compostable additives above permitted thresholds.
 
-**Important caveat:** Not all bioplastic blends are compostable. A blend containing non-biodegradable components (e.g. bio-PE + PLA) is not compostable, even if one component is. The entire formulation must be biodegradable.
+**Important caveat:** Not all bioplastic blends are compostable. A blend containing non-biodegradable components (e.g. [bio-PE](/glossary/bio-pe/) + PLA) is not compostable, even if one component is. The entire formulation must be biodegradable.
 
 **Recycling of blends:** Blends are generally **not suitable for mechanical recycling** in conventional streams because the mixed polymer composition produces inconsistent recyclate quality. Dedicated recycling streams for specific blend formulations are technically possible but not yet commercially established at scale.
 

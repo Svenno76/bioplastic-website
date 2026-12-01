@@ -14,7 +14,7 @@ sitemap:
 
 ## Overview
 
-**Bio-based aniline** (also called bio-aniline or renewable aniline) is an aromatic amine with the chemical formula C₆H₅NH₂, identical to fossil-derived aniline in molecular structure and properties. The difference lies solely in the feedstock: traditional aniline is produced from benzene (a petroleum derivative), while bio-based aniline is synthesized from plant-derived sugars — typically from hardwood biomass, corn sugar, or lignocellulosic feedstocks.
+**[Bio-based](/glossary/bio-based/) aniline** (also called bio-aniline or renewable aniline) is an aromatic amine with the chemical formula C₆H₅NH₂, identical to fossil-derived aniline in molecular structure and properties. The difference lies solely in the [feedstock](/glossary/feedstock/): traditional aniline is produced from benzene (a petroleum derivative), while bio-based aniline is synthesized from plant-derived sugars — typically from hardwood biomass, corn sugar, or lignocellulosic feedstocks.
 
 The molecule serves as a critical building block for **MDI (methylene diphenyl diisocyanate)**, the most important raw material for polyurethane foam production. Polyurethanes are ubiquitous: they appear in car seats, mattresses, insulation panels, footwear, adhesives, and coatings. Making the aniline bio-based creates a renewable pathway into this massive polymer value chain.
 
@@ -26,7 +26,7 @@ The bio-based aniline production pathway differs from conventional petrochemical
 Benzene → Nitrobenzene → Aniline (via catalytic hydrogenation)
 
 ### Bio-Based Route
-Plant sugars → Microbial fermentation → Catechol or aminophenol → Aniline (via catalytic deamination or hydrogenolysis)
+Plant sugars → Microbial [fermentation](/glossary/fermentation/) → Catechol or aminophenol → Aniline (via catalytic deamination or hydrogenolysis)
 
 **Key innovation (2026):** The EU-funded **Bio4PURConti** project, coordinated by Covestro, targets replacing the traditional **fed-batch fermentation** (where raw materials are added and product harvested in stages) with **continuous fermentation technology**. This represents a major process intensification, offering:
 
@@ -80,17 +80,17 @@ The single largest application — approximately 90% of all aniline produced glo
 Bio-based MDI derived from bio-aniline enables automotive OEMs to meet sustainability targets for interior components: seat foams, dashboards, door panels, headliners, and sound insulation.
 
 ### Furniture and Bedding
-Flexible polyurethane foam for mattresses, sofas, and office chairs can be produced with lower carbon footprint when bio-based aniline is used as feedstock.
+Flexible polyurethane foam for mattresses, sofas, and office chairs can be produced with lower [carbon footprint](/glossary/carbon-footprint/) when bio-based aniline is used as feedstock.
 
 ### Insulation
-Rigid polyurethane foam for building insulation (walls, roofs, refrigerators) benefits from bio-based content to meet green building certifications (LEED, BREEAM).
+Rigid polyurethane foam for building insulation (walls, roofs, refrigerators) benefits from [bio-based content](/glossary/biobased-content/) to meet green building certifications (LEED, BREEAM).
 
 ## Market Outlook
 
 The bio-based aniline market is at a **pre-commercial inflection point** (2026). While lab-scale and pilot-scale production has existed since 2015, no commercial-scale continuous production facility exists. Bio4PURConti aims to change this, with potential first commercial output by 2028-2030.
 
 Key drivers:
-- **EU regulations**: PPWR (Packaging and Packaging Waste Regulation) and potential carbon border taxes (CBAM) make bio-based content economically advantageous
+- **EU regulations**: [PPWR](/glossary/ppwr-packaging-waste-regulation/) (Packaging and Packaging Waste Regulation) and potential carbon border taxes (CBAM) make bio-based content economically advantageous
 - **Customer demand**: Automotive (BMW, Mercedes, VW), furniture, and footwear brands have committed to renewable material sourcing
 - **Market size**: Global aniline market is ~18 million tonnes/year; even 5% bio-based substitution represents ~900,000 tonnes of demand
 

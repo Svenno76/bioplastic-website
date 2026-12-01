@@ -40,7 +40,7 @@ standards:
 ---
 ## Overview
 
-Primary feedstock for PLA production via corn starch → glucose → lactic acid fermentation. US is dominant producer. Concerns: food vs fuel, land use, fertilizer runoff, GMO. Alternative: wheat, cassava, potato starch. 2G pathways use corn stover (residue) to avoid food competition.
+Primary [feedstock](/glossary/feedstock/) for [PLA](/glossary/pla/) production via corn starch → glucose → lactic acid [fermentation](/glossary/fermentation/). US is dominant producer. Concerns: food vs fuel, land use, fertilizer runoff, GMO. Alternative: wheat, cassava, potato starch. 2G pathways use corn stover (residue) to avoid food competition.
 
 ## Key Concepts
 
@@ -62,10 +62,10 @@ RSB, ISCC, ProTerra, Non-GMO Project
 
 ## Related Terms
 
-pla, starch-based-bioplastic, fermentation, bio-based, lignocellulosic-biomass, food-vs-fuel
+pla, starch-based-bioplastic, fermentation, [bio-based](/glossary/bio-based/), lignocellulosic-biomass, food-vs-fuel
 
 ## Further Reading
 
-- Industry reports from Nova-Institute, European Bioplastics, ISCC
+- Industry reports from Nova-Institute, European [Bioplastics](/glossary/bioplastics/), ISCC
 - Peer-reviewed literature in Green Chemistry, ACS Sustainable Chemistry & Engineering
 - Regulatory updates from EU Commission, USDA BioPreferred, FDA

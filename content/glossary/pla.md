@@ -14,7 +14,7 @@ standards: ["EN 13432 (Industrial Compostable)", "ASTM D6400", "ISO 14855"]
 
 ## Overview
 
-Polylactic Acid (PLA) represents one of the most significant advances in sustainable materials science. As a biodegradable thermoplastic polyester, PLA is synthesized from renewable biomass sources including corn starch, cassava roots, sugarcane, and other carbohydrate-rich crops. This bioplastic has emerged as a leading alternative to petroleum-based plastics, combining environmental benefits with practical performance characteristics that make it suitable for a wide range of applications.
+Polylactic Acid (PLA) represents one of the most significant advances in sustainable materials science. As a [biodegradable](/glossary/biodegradable/) thermoplastic polyester, PLA is synthesized from renewable biomass sources including corn starch, cassava roots, sugarcane, and other carbohydrate-rich crops. This bioplastic has emerged as a leading alternative to petroleum-based plastics, combining environmental benefits with practical performance characteristics that make it suitable for a wide range of applications.
 
 PLA's popularity stems from its unique combination of renewability, biodegradability under specific conditions, and processing compatibility with existing plastic manufacturing infrastructure. The global PLA market has experienced substantial growth, with production capacity exceeding 500,000 tonnes annually as of 2025, driven by increasing consumer demand for sustainable packaging solutions and regulatory pressures to reduce plastic pollution.
 
@@ -22,7 +22,7 @@ PLA's popularity stems from its unique combination of renewability, biodegradabi
 
 The manufacturing of PLA involves several key stages:
 
-**Fermentation:** Carbohydrate feedstocks (primarily corn starch or sugarcane) are converted into glucose through enzymatic hydrolysis. The glucose is then fermented by bacteria to produce lactic acid, the fundamental building block of PLA.
+**[Fermentation](/glossary/fermentation/):** Carbohydrate feedstocks (primarily corn starch or sugarcane) are converted into glucose through enzymatic hydrolysis. The glucose is then fermented by bacteria to produce lactic acid, the fundamental building block of PLA.
 
 **Polymerization:** Lactic acid molecules are polymerized through two main routes:
 - Direct condensation polymerization (less common due to difficulty achieving high molecular weight)
@@ -35,7 +35,7 @@ In the lactide route, lactic acid is first converted into a cyclic dimer called 
 ## Key Properties and Characteristics
 
 **Mechanical Properties:**
-- Tensile strength: 50-70 MPa (comparable to PET)
+- Tensile strength: 50-70 MPa (comparable to [PET](/glossary/pet/))
 - Elastic modulus: 3-4 GPa (relatively stiff and rigid)
 - Limited flexibility and impact resistance compared to traditional plastics
 - Glass transition temperature: 55-65°C
@@ -52,7 +52,7 @@ PLA biodegrades under industrial composting conditions (temperatures above 55°C
 
 **Environmental Benefits:**
 - Reduces dependence on fossil fuels
-- Lower carbon footprint (approximately 50-70% reduction compared to petroleum-based plastics)
+- Lower [carbon footprint](/glossary/carbon-footprint/) (approximately 50-70% reduction compared to petroleum-based plastics)
 - Produced from annually renewable crops
 - Potential for closed-loop recycling
 
@@ -78,9 +78,9 @@ Despite its advantages, PLA faces several constraints:
 
 **Limited Heat Resistance:** PLA's low glass transition temperature (around 60°C) means it can deform or soften when exposed to hot liquids or high temperatures, limiting applications in hot food packaging or automotive uses.
 
-**Brittleness:** Pure PLA exhibits limited flexibility and impact resistance, making it unsuitable for applications requiring durability or toughness. Blending with PBAT or other flexible polymers can address this limitation.
+**Brittleness:** Pure PLA exhibits limited flexibility and impact resistance, making it unsuitable for applications requiring durability or toughness. Blending with [PBAT](/glossary/pbat/) or other flexible polymers can address this limitation.
 
-**Composting Infrastructure Requirements:** While technically biodegradable, PLA requires industrial composting facilities that operate at specific temperatures. Many regions lack adequate composting infrastructure, leading to PLA products ending up in landfills where they degrade very slowly.
+**[Composting Infrastructure](/glossary/composting-infrastructure/) Requirements:** While technically biodegradable, PLA requires industrial composting facilities that operate at specific temperatures. Many regions lack adequate composting infrastructure, leading to PLA products ending up in landfills where they degrade very slowly.
 
 **Moisture Sensitivity During Processing:** PLA absorbs moisture, which can cause degradation during high-temperature processing. Proper drying before manufacturing is essential.
 
@@ -92,13 +92,13 @@ The PLA industry continues to evolve with several important developments:
 
 **High-Heat PLA Grades:** New formulations and stereocomplex PLA variants offer improved heat resistance, expanding potential applications.
 
-**PLA Blends:** Combining PLA with PBAT, PCL, or other polymers creates materials with enhanced flexibility, impact resistance, and compostability while maintaining biodegradability.
+**PLA Blends:** Combining PLA with PBAT, [PCL](/glossary/pcl/), or other polymers creates materials with enhanced flexibility, impact resistance, and compostability while maintaining biodegradability.
 
 **Advanced Feedstocks:** Research into producing PLA from agricultural waste, algae, and second-generation feedstocks aims to reduce competition with food crops and improve sustainability.
 
-**Recycling Technologies:** Development of chemical recycling methods that can depolymerize PLA back to lactic acid or lactide, enabling true circular economy approaches.
+**Recycling Technologies:** Development of [chemical recycling](/glossary/chemical-recycling/) methods that can depolymerize PLA back to lactic acid or lactide, enabling true [circular economy](/glossary/circular-economy/) approaches.
 
-The global PLA market is projected to grow significantly, with estimates suggesting capacity could reach 1 million tonnes by 2030. As production scales, costs are expected to decrease, making PLA increasingly competitive with petroleum-based alternatives. Continued innovation in material properties, feedstock diversification, and end-of-life solutions will be critical to PLA's long-term success as a sustainable materials platform.
+The global PLA market is projected to grow significantly, with estimates suggesting capacity could reach 1 million tonnes by 2030. As production scales, costs are expected to decrease, making PLA increasingly competitive with petroleum-based alternatives. Continued innovation in material properties, [feedstock](/glossary/feedstock/) diversification, and end-of-life solutions will be critical to PLA's long-term success as a sustainable materials platform.
 
 ## Frequently Asked Questions
 
@@ -106,7 +106,7 @@ The global PLA market is projected to grow significantly, with estimates suggest
 
 Yes, but only under specific conditions. PLA biodegrades under industrial composting conditions (temperatures above 55°C with controlled humidity and microbial activity) within 90-180 days. It does **not** readily biodegrade in home compost, marine environments, or landfills at ambient temperatures.
 
-### Is PLA home-compostable?
+### Is PLA home-[compostable](/glossary/compostable/)?
 
 No. PLA requires industrial composting facilities that operate at temperatures above 55°C. Most home compost bins do not reach these temperatures, so PLA will persist in home compost just like conventional plastic.
 

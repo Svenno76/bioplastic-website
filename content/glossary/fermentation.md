@@ -39,7 +39,7 @@ standards:
 ---
 ## Overview
 
-Microbial conversion of sugars or other feedstocks into chemical building blocks (lactic acid for PLA, 1,3-propanediol, succinic acid, PHA). Core bioprocess for producing bio-based monomers and biopolymers at industrial scale.
+Microbial conversion of sugars or other feedstocks into chemical building blocks (lactic acid for [PLA](/glossary/pla/), 1,3-propanediol, succinic acid, [PHA](/glossary/pha/)). Core bioprocess for producing [bio-based](/glossary/bio-based/) monomers and biopolymers at industrial scale.
 
 ## Key Concepts
 
@@ -57,14 +57,14 @@ PLA production, PHA production, Bio-based chemicals, Organic acids, 1,3-Propaned
 
 ## Standards & Certifications
 
-ISO 14855, ASTM D6400, EN 13432
+ISO 14855, ASTM D6400, [EN 13432](/glossary/en-13432/)
 
 ## Related Terms
 
-pla, pha, bio-based-aniline, continuous-fermentation, synthetic-biology, feedstock
+pla, pha, bio-based-aniline, continuous-fermentation, synthetic-biology, [feedstock](/glossary/feedstock/)
 
 ## Further Reading
 
-- Industry reports from Nova-Institute, European Bioplastics, ISCC
+- Industry reports from Nova-Institute, European [Bioplastics](/glossary/bioplastics/), ISCC
 - Peer-reviewed literature in Green Chemistry, ACS Sustainable Chemistry & Engineering
 - Regulatory updates from EU Commission, USDA BioPreferred, FDA

@@ -16,17 +16,17 @@ category: "Materials"
 ## Key Points
 
 - **Origin**: Biomass carbon (¹⁴C detectable via ASTM D6866 / EN 16640)
-- **Not the same as biodegradable** — bio-based ≠ biodegradable
-- **Drop-in examples**: bio-PE, bio-PP, bio-PET (chemically identical to fossil counterparts)
-- **Novel polymers**: PLA, PHA, PEF, bio-PA, bio-PUR
-- **Certification**: USDA BioPreferred, TÜV OK biobased, DIN CERTCO, ISCC PLUS
+- **Not the same as [biodegradable](/glossary/biodegradable/)** — bio-based ≠ biodegradable
+- **Drop-in examples**: [bio-PE](/glossary/bio-pe/), [bio-PP](/glossary/bio-pp/), [bio-[PET](/glossary/pet/)](/glossary/bio-pet/) (chemically identical to fossil counterparts)
+- **Novel polymers**: [PLA](/glossary/pla/), [PHA](/glossary/pha/), [PEF](/glossary/pef/), bio-PA, bio-PUR
+- **Certification**: USDA BioPreferred, TÜV OK biobased, DIN CERTCO, [ISCC PLUS](/glossary/iscc-plus/)
 
 ## See Also
 
 - [Biobased Content](/glossary/biobased-content/) — Full technical entry
 - [Bio-based PE](/glossary/bio-pe/) / [Bio-based PP](/glossary/bio-pp/) / [Bio-based PET](/glossary/bio-pet/)
 - [Biodegradable](/glossary/biodegradable/) — End-of-life property (different from bio-based)
-- [Mass Balance Approach](/glossary/mass-balance-approach/) — Chain-of-custody model for bio-based allocation
+- [[Mass Balance Approach](/glossary/mass-balance-approach/)](/glossary/mass-balance-approach/) — Chain-of-custody model for bio-based allocation
 
 ---
 

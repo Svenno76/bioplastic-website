@@ -13,13 +13,13 @@ sitemap:
 
 ## What is FDCA?
 
-FDCA (2,5-furandicarboxylic acid) is an organic compound with the formula C6H4O5. It is produced by the catalytic oxidation of HMF (hydroxymethylfurfural), which itself is derived from plant-based sugars (fructose). FDCA belongs to the family of furan derivatives and serves as the dicarboxylic acid building block for PEF (polyethylene furanoate).
+FDCA (2,5-furandicarboxylic acid) is an organic compound with the formula C6H4O5. It is produced by the catalytic oxidation of HMF (hydroxymethylfurfural), which itself is derived from plant-based sugars (fructose). FDCA belongs to the family of furan derivatives and serves as the dicarboxylic acid building block for [PEF](/glossary/pef/) (polyethylene furanoate).
 
-## Role in Bioplastics
+## Role in [Bioplastics](/glossary/bioplastics/)
 
-FDCA's primary significance is as the **monomer for PEF production**. When polymerized with monoethylene glycol (MEG), it forms PEF — a 100% bio-based polyester with superior oxygen and CO2 barrier properties compared to conventional PET.
+FDCA's primary significance is as the **monomer for PEF production**. When polymerized with monoethylene glycol (MEG), it forms PEF — a 100% [bio-based](/glossary/bio-based/) polyester with superior oxygen and CO2 barrier properties compared to conventional [PET](/glossary/pet/).
 
-Avantium's proprietary **YXY technology** converts plant sugars efficiently into FDCA, enabling commercial-scale PEF production. The company opened the world's first dedicated FDCA factory in Delfzijl, Netherlands, in 2024.
+[Avantium](/glossary/avantium/)'s proprietary **YXY technology** converts plant sugars efficiently into FDCA, enabling commercial-scale PEF production. The company opened the world's first dedicated FDCA factory in Delfzijl, Netherlands, in 2024.
 
 ## Production Pathway
 

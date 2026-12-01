@@ -89,7 +89,7 @@
 
       <!-- Study Content -->
       <article style="background: white; border-radius: 12px; padding: 2rem; border: 1px solid #e5e7eb; line-height: 1.8; color: #374151;">
-        {{ .Content }}
+        {{ partial "auto-link-content.html" (dict "Content" .Content "Self" .RelPermalink) }}
       </article>
 
       <!-- Back to Studies Section -->

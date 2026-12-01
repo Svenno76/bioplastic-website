@@ -42,7 +42,7 @@ Licella, Genifuel, Steeper Energy, Aarhus University, PNNL are actively developi
 
 ## Applications
 
-Wet biomass, Algae, Sewage sludge, Food waste, Lignocellulosic biomass
+Wet biomass, Algae, Sewage sludge, Food waste, [Lignocellulosic biomass](/glossary/lignocellulosic-biomass/)
 
 ## Standards & Certifications
 
@@ -50,10 +50,10 @@ Wet biomass, Algae, Sewage sludge, Food waste, Lignocellulosic biomass
 
 ## Related Terms
 
-thermochemical-liquefaction, chemical-recycling, feedstock, lignocellulosic-biomass
+thermochemical-liquefaction, chemical-recycling, [feedstock](/glossary/feedstock/), lignocellulosic-biomass
 
 ## Further Reading
 
-- Industry reports from Nova-Institute, European Bioplastics, ISCC
+- Industry reports from Nova-Institute, European [Bioplastics](/glossary/bioplastics/), ISCC
 - Peer-reviewed literature in Green Chemistry, ACS Sustainable Chemistry & Engineering
 - Regulatory updates from EU Commission, USDA BioPreferred, FDA

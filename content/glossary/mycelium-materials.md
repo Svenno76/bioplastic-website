@@ -25,7 +25,7 @@ Mycelium is the root-like vegetative structure of fungi. When grown on agricultu
 
 ## Advantages
 
-- **100% bio-based and home compostable** — breaks down in garden soil within 45-90 days
+- **100% [bio-based](/glossary/bio-based/) and home [compostable](/glossary/compostable/)** — breaks down in garden soil within 45-90 days
 - **Fire resistant** (can achieve Class A fire rating)
 - **Thermally insulating** (comparable to EPS foam)
 - **Low energy production** — grows at ambient temperature

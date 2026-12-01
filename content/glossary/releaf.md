@@ -14,9 +14,9 @@ summary: "releaf® is Avantium's brand name for PEF (polyethylene furanoate) —
 
 ## Overview
 
-**releaf®** is the commercial brand for **PEF (polyethylene furanoate)** developed by **Avantium N.V.** — a 100% plant-based, recyclable polyester that serves as a high-performance, sustainable alternative to conventional PET (polyethylene terephthalate).
+**releaf®** is the commercial brand for **[PEF](/glossary/pef/) (polyethylene furanoate)** developed by **[Avantium](/glossary/avantium/) N.V.** — a 100% plant-based, recyclable polyester that serves as a high-performance, sustainable alternative to conventional [PET](/glossary/pet/) (polyethylene terephthalate).
 
-PEF is produced from **FDCA (2,5-furandicarboxylic acid)**, which Avantium manufactures from plant-based sugars (fructose) using its proprietary **YXY® Technology**.
+PEF is produced from **[FDCA](/glossary/fdca/) (2,5-furandicarboxylic acid)**, which Avantium manufactures from plant-based sugars (fructose) using its proprietary **[YXY® Technology](/glossary/yxy-technology/)**.
 
 ## Chemical Structure & Properties
 
@@ -35,16 +35,16 @@ PEF is produced from **FDCA (2,5-furandicarboxylic acid)**, which Avantium manuf
 ### Molecular Structure
 - **PET**: Terephthalic acid (benzene ring) + ethylene glycol
 - **PEF**: Furandicarboxylic acid (furan ring) + ethylene glycol
-- **Key difference**: Furan ring (bio-based, 5-membered) vs. benzene ring (fossil, 6-membered)
+- **Key difference**: Furan ring ([bio-based](/glossary/bio-based/), 5-membered) vs. benzene ring (fossil, 6-membered)
 
 ## Sustainability Profile
 
-### Bio-based Content
+### [Bio-based Content](/glossary/biobased-content/)
 - **100% plant-based** when using bio-based MEG (monoethylene glycol)
 - **FDCA** from renewable fructose (starch crops, agricultural residues)
 - **Future**: 2nd-gen feedstocks (lignocellulosic sugars, waste)
 
-### Carbon Footprint
+### [Carbon Footprint](/glossary/carbon-footprint/)
 - **~50–70% lower GHG** vs. fossil PET (cradle-to-gate)
 - **Biogenic carbon** — CO₂ absorbed during plant growth
 - **LCA validated** by independent third parties
@@ -52,7 +52,7 @@ PEF is produced from **FDCA (2,5-furandicarboxylic acid)**, which Avantium manuf
 ### End-of-Life
 - **Fully recyclable** in existing PET recycling streams (mechanical)
 - **RecyClass approved** — PEF/PET blends recyclable in PET stream
-- **Not biodegradable** — designed for circular recycling, not composting
+- **Not [biodegradable](/glossary/biodegradable/)** — designed for circular recycling, not composting
 - **No antimony catalyst** — cleaner recycling output
 
 ## Applications
@@ -75,12 +75,12 @@ Due to superior mechanical properties, PEF enables thinner walls and less materi
 - Technology licensing model
 
 ### Bottle Manufacturing Partners
-- **Gepack** (Portugal) — injection stretch blow molding
+- **[Gepack](/glossary/gepack/)** (Portugal) — injection stretch blow molding
 - **Amcor** — rigid packaging development
 - **Other converters** — evaluating PEF processing
 
 ### Brand Owners & Fillers
-- **Frubaça** (Portugal) — functional beverage shots
+- **[Frubaça](/glossary/fruba/)** (Portugal) — functional beverage shots
 - **Hoogesteger** — capacity reservation agreement
 - **Coca-Cola, Danone, others** — evaluation partnerships
 
@@ -107,8 +107,8 @@ Due to superior mechanical properties, PEF enables thinner walls and less materi
 
 ### End-of-Life
 - **Mechanical recycling**: Compatible with PET recycling (validated)
-- **Chemical recycling**: Depolymerization to monomers possible
-- **Biodegradation**: Not compostable (durable polymer), but recyclable
+- **[Chemical recycling](/glossary/chemical-recycling/)**: [Depolymerization](/glossary/depolymerization/) to monomers possible
+- **Biodegradation**: Not [compostable](/glossary/compostable/) (durable polymer), but recyclable
 - **No microplastic persistence**: Recyclable circular pathway
 
 ## Market Position
@@ -123,8 +123,8 @@ Due to superior mechanical properties, PEF enables thinner walls and less materi
 ### Target Markets
 - **Premium beverages**: Where barrier performance justifies premium
 - **Sustainability-driven brands**: Meeting recycled/bio-based content targets
-- **Regulatory compliance**: EU PPWR, SUPD requirements
-- **Circular economy leaders**: Closed-loop packaging systems
+- **Regulatory compliance**: EU [PPWR](/glossary/ppwr-packaging-waste-regulation/), SUPD requirements
+- **[Circular economy](/glossary/circular-economy/) leaders**: Closed-loop packaging systems
 
 ## Company Context
 

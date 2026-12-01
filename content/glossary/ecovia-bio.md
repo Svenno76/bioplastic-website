@@ -10,7 +10,7 @@ category: "Company"
 summary: "Ecovia Bio is a US biotechnology company producing bio-based, biodegradable gamma polyglutamic acid (gamma-PGA) biopolymers through microbial fermentation."
 ---
 
-**Ecovia Bio** is a United States-based biotechnology company that produces **gamma polyglutamic acid (γ-PGA)**, a naturally occurring, bio-based and biodegradable biopolymer, using microbial fermentation. The company aims to replace fossil-based polymers and difficult-to-recycle materials in applications such as agriculture, coatings, and consumer products.
+**Ecovia Bio** is a United States-based biotechnology company that produces **gamma polyglutamic acid (γ-PGA)**, a naturally occurring, [bio-based](/glossary/bio-based/) and [biodegradable](/glossary/biodegradable/) biopolymer, using microbial [fermentation](/glossary/fermentation/). The company aims to replace fossil-based polymers and difficult-to-recycle materials in applications such as agriculture, coatings, and consumer products.
 
 ## Technology
 
@@ -19,7 +19,7 @@ summary: "Ecovia Bio is a US biotechnology company producing bio-based, biodegra
 Properties that distinguish γ-PGA include:
 
 - **Biodegradability** — the polymer breaks down through microbial action rather than persisting in the environment.
-- **Water solubility and film-forming ability** — useful for coatings, seed treatments, and agricultural films.
+- **Water solubility and film-forming ability** — useful for coatings, seed treatments, and [agricultural films](/glossary/agriculture-films/).
 - **Renewable carbon content** — 100% bio-based when produced from plant-derived sugars.
 
 ## Applications
@@ -30,7 +30,7 @@ Properties that distinguish γ-PGA include:
 
 ## Market Context
 
-Ecovia Bio is part of a growing cohort of companies using precision fermentation to produce novel biopolymers — a category that includes PHA producers and protein-based materials — targeting applications where conventional bioplastics such as PLA or starch blends are not technically or economically suitable.
+Ecovia Bio is part of a growing cohort of companies using precision fermentation to produce novel biopolymers — a category that includes [PHA](/glossary/pha/) producers and protein-based materials — targeting applications where conventional [bioplastics](/glossary/bioplastics/) such as [PLA](/glossary/pla/) or starch blends are not technically or economically suitable.
 
 ## Related Terms
 

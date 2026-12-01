@@ -36,7 +36,7 @@ standards:
 ---
 ## Overview
 
-Advanced recycling technologies that break down polymers into monomers or feedstocks through chemical processes (pyrolysis, depolymerization, solvolysis, gasification), enabling infinite recycling loops unlike mechanical recycling.
+Advanced recycling technologies that break down polymers into monomers or feedstocks through chemical processes ([pyrolysis](/glossary/pyrolysis/), [depolymerization](/glossary/depolymerization/), solvolysis, gasification), enabling infinite recycling loops unlike mechanical recycling.
 
 ## Key Concepts
 
@@ -50,11 +50,11 @@ Alterra Energy, Neste, TotalEnergies, BASF, SABIC, LyondellBasell, Covestro, Tec
 
 ## Applications
 
-Mixed plastic waste, Contaminated plastics, Multi-layer packaging, Food-grade recycled content
+Mixed plastic waste, Contaminated plastics, Multi-layer packaging, Food-grade [recycled content](/glossary/recycled-content/)
 
 ## Standards & Certifications
 
-ISCC PLUS, RSB, ISO 15270
+[ISCC PLUS](/glossary/iscc-plus/), RSB, ISO 15270
 
 ## Related Terms
 
@@ -62,6 +62,6 @@ mechanical-recycling, pyrolysis, depolymerization, circular-economy, mass-balanc
 
 ## Further Reading
 
-- Industry reports from Nova-Institute, European Bioplastics, ISCC
+- Industry reports from Nova-Institute, European [Bioplastics](/glossary/bioplastics/), ISCC
 - Peer-reviewed literature in Green Chemistry, ACS Sustainable Chemistry & Engineering
 - Regulatory updates from EU Commission, USDA BioPreferred, FDA

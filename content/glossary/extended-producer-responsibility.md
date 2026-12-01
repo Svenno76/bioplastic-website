@@ -36,7 +36,7 @@ standards:
 ---
 ## Overview
 
-Policy principle making producers financially/physically responsible for end-of-life management of their products. Drives design for recycling, collection infrastructure, and recycled content incorporation. EU Packaging Directive and national EPR schemes are key implementations.
+Policy principle making producers financially/physically responsible for end-of-life management of their products. Drives design for recycling, collection infrastructure, and [recycled content](/glossary/recycled-content/) incorporation. EU Packaging Directive and national EPR schemes are key implementations.
 
 ## Key Concepts
 
@@ -54,7 +54,7 @@ Packaging, WEEE, Batteries, Vehicles, Textiles
 
 ## Standards & Certifications
 
-EU Packaging Directive 94/62/EC, WEEE Directive, Battery Directive, PPWR
+EU Packaging Directive 94/62/EC, WEEE Directive, Battery Directive, [PPWR](/glossary/ppwr-packaging-waste-regulation/)
 
 ## Related Terms
 
@@ -62,6 +62,6 @@ ppwr-packaging-waste-regulation, circular-economy, recycling-infrastructure, com
 
 ## Further Reading
 
-- Industry reports from Nova-Institute, European Bioplastics, ISCC
+- Industry reports from Nova-Institute, European [Bioplastics](/glossary/bioplastics/), ISCC
 - Peer-reviewed literature in Green Chemistry, ACS Sustainable Chemistry & Engineering
 - Regulatory updates from EU Commission, USDA BioPreferred, FDA

@@ -41,7 +41,7 @@ standards:
 ---
 ## Overview
 
-Primary feedstock for bio-ethanol (→ Bio-PE, Bio-PET) and lactic acid (→ PLA). Brazil is dominant producer. Bagasse (fibrous residue) used for energy and 2G feedstocks. Sustainability concerns: land use, water, labor, biodiversity. Bonsucro certification addresses social/environmental criteria.
+Primary [feedstock](/glossary/feedstock/) for bio-ethanol (→ [Bio-PE](/glossary/bio-pe/), [Bio-[PET](/glossary/pet/)](/glossary/bio-pet/)) and lactic acid (→ [PLA](/glossary/pla/)). Brazil is dominant producer. Bagasse (fibrous residue) used for energy and 2G feedstocks. Sustainability concerns: land use, water, labor, biodiversity. Bonsucro certification addresses social/environmental criteria.
 
 ## Key Concepts
 
@@ -55,7 +55,7 @@ Raízen, Cosan, São Martinho, Tereos, Braskem, Dow, NatureWorks, Total Corbion,
 
 ## Applications
 
-Bio-ethanol (→ Bio-PE), Sugar (→ Lactic acid → PLA), Bagasse (→ Energy, 2G feedstock), Bioplastics feedstock
+Bio-ethanol (→ Bio-PE), Sugar (→ Lactic acid → PLA), Bagasse (→ Energy, 2G feedstock), [Bioplastics](/glossary/bioplastics/) feedstock
 
 ## Standards & Certifications
 
@@ -63,7 +63,7 @@ Bonsucro, RSB, ISCC, ProTerra
 
 ## Related Terms
 
-bio-pe, bio-pet, pla, fermentation, bio-based, lignocellulosic-biomass, bagasse
+bio-pe, bio-pet, pla, [fermentation](/glossary/fermentation/), [bio-based](/glossary/bio-based/), lignocellulosic-biomass, bagasse
 
 ## Further Reading
 

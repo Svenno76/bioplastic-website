@@ -44,7 +44,7 @@ standards:
 ---
 ## Overview
 
-Materials approved for direct contact with food. Bioplastics widely used: PLA (FDA 21 CFR, EU 10/2011), Bio-PE, Bio-PET, PBS. Must meet migration limits, compositional requirements, and GMP. Certification varies by region (FDA GRAS, EU positive lists, China GB).
+Materials approved for direct contact with food. [Bioplastics](/glossary/bioplastics/) widely used: [PLA](/glossary/pla/) (FDA 21 CFR, EU 10/2011), [Bio-PE](/glossary/bio-pe/), [Bio-[PET](/glossary/pet/)](/glossary/bio-pet/), [PBS](/glossary/pbs/). Must meet migration limits, compositional requirements, and GMP. Certification varies by region (FDA GRAS, EU positive lists, China GB).
 
 ## Key Concepts
 
@@ -62,11 +62,11 @@ Food packaging, Beverage bottles, Food service ware, Disposable tableware, Produ
 
 ## Standards & Certifications
 
-EU 10/2011, FDA 21 CFR 177, China GB 4806, ISO 18602, EN 13432
+EU 10/2011, FDA 21 CFR 177, China GB 4806, ISO 18602, [EN 13432](/glossary/en-13432/)
 
 ## Related Terms
 
-pla, bio-pe, bio-pet, pbs, compostable, packaging, packaging-waste-regulation
+pla, bio-pe, bio-pet, pbs, [compostable](/glossary/compostable/), packaging, packaging-waste-regulation
 
 ## Further Reading
 

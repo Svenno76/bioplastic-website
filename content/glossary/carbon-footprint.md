@@ -39,7 +39,7 @@ standards:
 ---
 ## Overview
 
-Total greenhouse gas emissions caused directly/indirectly by a product, organization, or activity, expressed as CO₂ equivalent. For bioplastics, includes biogenic carbon uptake, land use change, processing emissions, and end-of-life. LCA methodology (ISO 14040/44) required for credible claims.
+Total greenhouse gas emissions caused directly/indirectly by a product, organization, or activity, expressed as CO₂ equivalent. For [bioplastics](/glossary/bioplastics/), includes biogenic carbon uptake, land use change, processing emissions, and end-of-life. LCA methodology (ISO 14040/44) required for credible claims.
 
 ## Key Concepts
 
@@ -57,11 +57,11 @@ Product carbon footprinting, Scope 3 emissions, Carbon labeling, Green claims su
 
 ## Standards & Certifications
 
-ISO 14040/44 (LCA), ISO 14067 (PCF), GHG Protocol, PEF, ENVISAT
+ISO 14040/44 (LCA), ISO 14067 (PCF), GHG Protocol, [PEF](/glossary/pef/), ENVISAT
 
 ## Related Terms
 
-life-cycle-assessment, bio-based, co2-feedstock, circular-economy, mass-balance-approach
+life-cycle-assessment, [bio-based](/glossary/bio-based/), co2-[feedstock](/glossary/feedstock/), circular-economy, mass-balance-approach
 
 ## Further Reading
 

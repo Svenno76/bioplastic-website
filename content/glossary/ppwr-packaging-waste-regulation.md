@@ -14,8 +14,8 @@ The **Packaging and Packaging Waste Regulation (PPWR)** is the EU's landmark leg
 
 ## Key Requirements
 
-### Recycled Content Mandates
-- **30% recycled content** in contact-sensitive PET packaging by 2030
+### [Recycled Content](/glossary/recycled-content/) Mandates
+- **30% recycled content** in contact-sensitive [PET](/glossary/pet/) packaging by 2030
 - **10% recycled content** in other contact-sensitive packaging by 2030
 - **35% recycled content** in all plastic packaging by 2040
 
@@ -28,12 +28,12 @@ The **Packaging and Packaging Waste Regulation (PPWR)** is the EU's landmark leg
 - Ban on single-use plastic packaging for fruit <1.5kg, hotel miniatures, shrink-wrap for suitcases, and other formats
 - Reuse targets for beverage packaging (20% reusable by 2030)
 
-## Impact on Bioplastics
+## Impact on [Bioplastics](/glossary/bioplastics/)
 
 The PPWR creates significant indirect demand for bioplastics through:
-- Recycled content mandates achievable via chemical recycling of mixed plastic waste
+- Recycled content mandates achievable via [chemical recycling](/glossary/chemical-recycling/) of mixed plastic waste
 - Sustainability requirements favoring lower-carbon packaging materials
-- Design-for-recyclability criteria that compostable packaging must meet
+- Design-for-recyclability criteria that [compostable](/glossary/compostable/) packaging must meet
 - EU labeling requirements distinguishing home-compostable, industrially compostable, and conventional plastics
 
-The regulation specifies that **compostable packaging** is permitted only for specific applications (tea bags, coffee pods, sticky labels, ultralight bags) and must be certified to EN 13432.
+The regulation specifies that **compostable packaging** is permitted only for specific applications (tea bags, coffee pods, sticky labels, ultralight bags) and must be certified to [EN 13432](/glossary/en-13432/).

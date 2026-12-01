@@ -31,7 +31,7 @@ standards:
 ---
 ## Overview
 
-Thermal decomposition of plastics in the absence of oxygen (400-800°C) to produce pyrolysis oil, gas, and char. The oil can be used as feedstock for new plastics production, enabling chemical recycling of mixed or contaminated plastic waste.
+Thermal decomposition of plastics in the absence of oxygen (400-800°C) to produce [pyrolysis oil](/glossary/pyrolysis-oil/), gas, and char. The oil can be used as [feedstock](/glossary/feedstock/) for new plastics production, enabling [chemical recycling](/glossary/chemical-recycling/) of mixed or contaminated plastic waste.
 
 ## Key Concepts
 
@@ -45,11 +45,11 @@ Alterra Energy, Brightmark, Plastic Energy, Agilyx, Nexus Circular, OMV, Shell a
 
 ## Applications
 
-Polyolefins (PE, PP, PS), Mixed plastic waste, Food-contact recycled content via mass balance
+Polyolefins (PE, PP, PS), Mixed plastic waste, Food-contact [recycled content](/glossary/recycled-content/) via mass balance
 
 ## Standards & Certifications
 
-ISCC PLUS, RSB
+[ISCC PLUS](/glossary/iscc-plus/), RSB
 
 ## Related Terms
 
@@ -57,6 +57,6 @@ chemical-recycling, thermochemical-liquefaction, mass-balance-approach, circular
 
 ## Further Reading
 
-- Industry reports from Nova-Institute, European Bioplastics, ISCC
+- Industry reports from Nova-Institute, European [Bioplastics](/glossary/bioplastics/), ISCC
 - Peer-reviewed literature in Green Chemistry, ACS Sustainable Chemistry & Engineering
 - Regulatory updates from EU Commission, USDA BioPreferred, FDA

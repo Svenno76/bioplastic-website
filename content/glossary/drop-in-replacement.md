@@ -10,13 +10,13 @@ sitemap:
 
 ## What Is a Drop-in Replacement?
 
-A drop-in replacement is a material that can directly substitute for an existing material **without requiring any changes** to manufacturing equipment, product designs, processing parameters, or recycling infrastructure. In the bioplastics context, drop-in replacements are bio-based versions of conventional plastics that are **chemically and physically identical** to their fossil counterparts.
+A drop-in replacement is a material that can directly substitute for an existing material **without requiring any changes** to manufacturing equipment, product designs, processing parameters, or recycling infrastructure. In the [bioplastics](/glossary/bioplastics/) context, drop-in replacements are [bio-based](/glossary/bio-based/) versions of conventional plastics that are **chemically and physically identical** to their fossil counterparts.
 
 The concept is strategically important because it eliminates the adoption barrier that new materials typically face: the cost and risk of retooling manufacturing lines, requalifying products, and building new recycling streams.
 
 ## Drop-in vs. Novel Bioplastics
 
-| Criterion | Drop-in Replacements | Novel Bioplastics (PLA, PHA, etc.) |
+| Criterion | Drop-in Replacements | Novel Bioplastics ([PLA](/glossary/pla/), [PHA](/glossary/pha/), etc.) |
 |-----------|---------------------|-----------------------------------|
 | Chemical structure | Identical to fossil plastic | New polymer |
 | Manufacturing equipment | Existing | May require modification |
@@ -28,20 +28,20 @@ The concept is strategically important because it eliminates the adoption barrie
 
 ## Examples
 
-### [Bio-PE](/glossary/bio-pe/) — Drop-in for PE
+### [[Bio-PE](/glossary/bio-pe/)](/glossary/bio-pe/) — Drop-in for PE
 - Chemically identical to conventional polyethylene
 - Produced from sugarcane ethanol instead of petroleum
 - Fully recyclable in existing PE streams
-- **Not biodegradable**
+- **Not [biodegradable](/glossary/biodegradable/)**
 
-### [Bio-PET](/glossary/bio-pet/) — Drop-in for PET
+### [[Bio-[PET](/glossary/pet/)](/glossary/bio-pet/)](/glossary/bio-pet/) — Drop-in for PET
 - Chemically identical to conventional PET
 - 30% bio-based from bio-ethylene glycol (fully bio-based approaching commercial)
 - Fully recyclable in existing PET streams
 - **Not biodegradable**
 
-### [Bio-PP](/glossary/bio-pp/) — Drop-in for PP
-- Chemically identical to conventional polypropylene
+### [[Bio-PP](/glossary/bio-pp/)](/glossary/bio-pp/) — Drop-in for PP
+- Chemically identical to conventional [polypropylene](/glossary/polypropylene/)
 - Produced from bio-based propylene
 - Recyclable in existing PP streams
 - Smaller production scale than Bio-PE
@@ -57,8 +57,8 @@ The concept is strategically important because it eliminates the adoption barrie
 ## Limitations
 
 - **Not biodegradable:** Drop-in bioplastics persist like their fossil counterparts
-- **Sustainability benefit limited to carbon footprint:** Renewable sourcing reduces GHG emissions but does not address plastic pollution
-- **Feedstock concerns:** Still depend on agricultural feedstocks (1G or 2G)
+- **Sustainability benefit limited to [carbon footprint](/glossary/carbon-footprint/):** Renewable sourcing reduces GHG emissions but does not address plastic pollution
+- **[Feedstock](/glossary/feedstock/) concerns:** Still depend on agricultural feedstocks (1G or 2G)
 - **Cost premium:** More expensive than fossil equivalents, though narrowing
 
 ## Frequently Asked Questions
@@ -77,9 +77,9 @@ Typically 20–80% over fossil equivalents, depending on the material and oil pr
 
 ## Related Terms
 
-- [Bio-PE](/glossary/bio-pe/) — The most commercially successful drop-in bioplastic
+- [Bio-PE](/glossary/bio-pe/) — The most commercially successful [drop-in bioplastic](/glossary/drop-in-bioplastic/)
 - [Bio-PET](/glossary/bio-pet/) — Drop-in PET for beverage bottles
 - [Bio-PP](/glossary/bio-pp/) — Drop-in polypropylene
 - [Drop-in Bioplastic](/glossary/drop-in-bioplastic/) — The category of drop-in bio-based plastics
 - [Bioplastics](/glossary/bioplastics/) — The overarching term
-- [Circular Economy](/glossary/circular-economy/) — The recycling framework for non-biodegradable bioplastics
+- [[Circular Economy](/glossary/circular-economy/)](/glossary/circular-economy/) — The recycling framework for non-biodegradable bioplastics

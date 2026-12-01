@@ -67,7 +67,11 @@
 
         <!-- Main Content -->
         <div style="font-size: 1.125rem; line-height: 1.8; color: #1f2937;">
-          {{ .Content }}
+          {{ $content := .Content }}
+          {{ $content = partial "auto-link-content.html" (dict "Content" $content) }}
+          {{/* strip self-links: the entry never links its own term (ISS-28) */}}
+          {{ $selfURL := printf "/glossary/%%s/" (.File.ContentBaseName) }}
+          {{ $content = $content | replaceRE (printf "(?is)<a[^>]*href=\"%%s\"[^>]*>(.*?)</a>" $selfURL) "$1" | safeHTML }}
         </div>
 
         <!-- Additional Info Boxes -->

@@ -13,28 +13,28 @@ standards: ["EN 13432 (Industrial Compostable)", "ASTM D6400", "ASTM D6691 (Mari
 
 ## What Is PHB?
 
-Polyhydroxybutyrate (PHB) is the simplest and most studied member of the [PHA](/glossary/pha/) family of biopolymers. Produced naturally by bacteria as an intracellular energy storage compound, PHB is a fully bio-based and fully biodegradable polyester that degrades in virtually every natural environment — soil, freshwater, and marine.
+Polyhydroxybutyrate (PHB) is the simplest and most studied member of the [[PHA](/glossary/pha/)](/glossary/pha/) family of biopolymers. Produced naturally by bacteria as an intracellular energy storage compound, PHB is a fully [bio-based](/glossary/bio-based/) and fully [biodegradable](/glossary/biodegradable/) polyester that degrades in virtually every natural environment — soil, freshwater, and marine.
 
 PHB's standout property is its **marine biodegradability**, certified under ASTM D6691. This makes it uniquely valuable for applications where plastic leakage into aquatic environments is likely.
 
 ## Properties
 
-| Property | PHB | PLA | PHA (copolymer) |
+| Property | PHB | [PLA](/glossary/pla/) | PHA (copolymer) |
 |----------|-----|-----|-----------------|
-| Bio-based content | 100% | 100% | 100% |
+| [Bio-based content](/glossary/biobased-content/) | 100% | 100% | 100% |
 | Tensile strength | 30–40 MPa | 50–70 MPa | 20–40 MPa |
 | Elongation at break | 3–8% | 3–8% | 5–50% |
 | Stiffness | High (brittle) | High (brittle) | Variable |
 | Marine biodegradable | Yes | No | Yes (most grades) |
 | Soil biodegradable | Yes (6–12 months) | Very slow | Yes |
-| Compostable | Yes (EN 13432) | With PBAT | Yes |
+| [Compostable](/glossary/compostable/) | Yes ([EN 13432](/glossary/en-13432/)) | With [PBAT](/glossary/pbat/) | Yes |
 
 ## Advantages
 
 - **Universal biodegradability:** Degrades in soil, marine, freshwater, and compost
-- **100% bio-based:** Produced entirely from renewable feedstocks via bacterial fermentation
-- **Carbon neutral:** CO₂ absorbed during feedstock growth offsets production emissions
-- **UV resistant:** Better UV stability than many other bioplastics
+- **100% bio-based:** Produced entirely from renewable feedstocks via bacterial [fermentation](/glossary/fermentation/)
+- **Carbon neutral:** CO₂ absorbed during [feedstock](/glossary/feedstock/) growth offsets production emissions
+- **UV resistant:** Better UV stability than many other [bioplastics](/glossary/bioplastics/)
 
 ## Challenges
 
@@ -71,4 +71,4 @@ PHB degrades in home compost over a longer timeframe (6–12+ months) compared t
 - [PLA](/glossary/pla/) — The most widely used bioplastic; does NOT biodegrade in marine environments
 - [Biodegradable](/glossary/biodegradable/) — The environmental property PHB is certified for
 - [Compostable](/glossary/compostable/) — PHB meets EN 13432 industrial composting standards
-- [Microbial Degradation](/glossary/microbial-degradation/) — The mechanism behind PHB's environmental breakdown
+- [[Microbial Degradation](/glossary/microbial-degradation/)](/glossary/microbial-degradation/) — The mechanism behind PHB's environmental breakdown

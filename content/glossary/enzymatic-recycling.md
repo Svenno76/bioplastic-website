@@ -28,11 +28,11 @@ applications:
 ---
 ## Overview
 
-Biological depolymerization using engineered enzymes (e.g., PETase, MHETase) to break down plastics into monomers under mild conditions. Emerging technology with potential for low-energy, selective recycling of specific polymers.
+Biological [depolymerization](/glossary/depolymerization/) using engineered enzymes (e.g., PETase, MHETase) to break down plastics into monomers under mild conditions. Emerging technology with potential for low-energy, selective recycling of specific polymers.
 
 ## Key Concepts
 
-Engineered enzymes selectively depolymerize target plastics at low temperature and pressure — a bio-based recycling route.
+Engineered enzymes selectively depolymerize target plastics at low temperature and pressure — a [bio-based](/glossary/bio-based/) recycling route.
 
 ## Industry Landscape
 
@@ -42,7 +42,7 @@ Carbios, Samsara Eco, Protein Evolution, AIMPLAS, University of Portsmouth, CNRS
 
 ## Applications
 
-PET, PLA, Polyurethanes, Polyamides
+[PET](/glossary/pet/), [PLA](/glossary/pla/), Polyurethanes, Polyamides
 
 ## Standards & Certifications
 
@@ -50,10 +50,10 @@ PET, PLA, Polyurethanes, Polyamides
 
 ## Related Terms
 
-depolymerization, chemical-recycling, fermentation, synthetic-biology
+depolymerization, chemical-recycling, [fermentation](/glossary/fermentation/), synthetic-biology
 
 ## Further Reading
 
-- Industry reports from Nova-Institute, European Bioplastics, ISCC
+- Industry reports from Nova-Institute, European [Bioplastics](/glossary/bioplastics/), ISCC
 - Peer-reviewed literature in Green Chemistry, ACS Sustainable Chemistry & Engineering
 - Regulatory updates from EU Commission, USDA BioPreferred, FDA

@@ -42,7 +42,7 @@ standards:
 ---
 ## Overview
 
-Biodegradable mulch films, silage films, and controlled-release fertilizer coatings that can be tilled into soil after use. Eliminates plastic retrieval and disposal. Key materials: PBAT blends, PLA, starch-based, PHA. Certified to EN 17033 / ISO 23517 for soil biodegradability.
+[Biodegradable](/glossary/biodegradable/) mulch films, silage films, and controlled-release fertilizer coatings that can be tilled into soil after use. Eliminates plastic retrieval and disposal. Key materials: [PBAT](/glossary/pbat/) blends, [PLA](/glossary/pla/), starch-based, [PHA](/glossary/pha/). Certified to EN 17033 / ISO 23517 for soil biodegradability.
 
 ## Key Concepts
 
@@ -64,10 +64,10 @@ EN 17033, ISO 23517, DIN EN 17033, OK Biodegradable SOIL
 
 ## Related Terms
 
-pbat, pla, starch-based-bioplastic, biodegradable, compostable, soil-biodegradable
+pbat, pla, starch-based-bioplastic, biodegradable, [compostable](/glossary/compostable/), soil-biodegradable
 
 ## Further Reading
 
-- Industry reports from Nova-Institute, European Bioplastics, ISCC
+- Industry reports from Nova-Institute, European [Bioplastics](/glossary/bioplastics/), ISCC
 - Peer-reviewed literature in Green Chemistry, ACS Sustainable Chemistry & Engineering
 - Regulatory updates from EU Commission, USDA BioPreferred, FDA

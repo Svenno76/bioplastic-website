@@ -14,17 +14,17 @@ summary: "BioBTX B.V. is a Dutch technology company producing renewable BTX arom
 
 ## Why BTX Matters
 
-BTX aromatics are fundamental building blocks of the chemical industry: benzene leads to styrene (polystyrene), toluene to polyurethanes and solvents, and paraxylene to **terephthalic acid (PTA)**, the monomer of PET polyester. Today virtually all BTX is produced from fossil naphtha in catalytic reformers. A renewable BTX source therefore de-fossilizes a whole family of downstream plastics, including PET — one of the largest polymer markets in the world.
+BTX aromatics are fundamental building blocks of the chemical industry: benzene leads to styrene (polystyrene), toluene to polyurethanes and solvents, and paraxylene to **terephthalic acid (PTA)**, the monomer of [PET](/glossary/pet/) polyester. Today virtually all BTX is produced from fossil naphtha in catalytic reformers. A renewable BTX source therefore de-fossilizes a whole family of downstream plastics, including PET — one of the largest polymer markets in the world.
 
 ## Technology
 
-BioBTX's core process is **catalytic pyrolysis / pyrolysis-based aromatization**:
+BioBTX's core process is **catalytic [pyrolysis](/glossary/pyrolysis/) / pyrolysis-based aromatization**:
 
-1. **Feedstock conversion** — mixed plastic waste, biomass, or a mixture of both is pyrolyzed at high temperature.
+1. **[Feedstock](/glossary/feedstock/) conversion** — mixed plastic waste, biomass, or a mixture of both is pyrolyzed at high temperature.
 2. **Catalytic aromatization** — the pyrolysis vapors pass over proprietary zeolite-based catalysts that restructure the hydrocarbon fragments into aromatic rings.
 3. **Separation** — benzene, toluene, and xylenes are recovered as refinery-grade products.
 
-A distinctive feature is the ability to co-process plastic waste with lignocellulosic biomass, which helps manage the oxygen and chlorine content of the feed and lowers the carbon intensity of the aromatics produced.
+A distinctive feature is the ability to co-process plastic waste with [lignocellulosic biomass](/glossary/lignocellulosic-biomass/), which helps manage the oxygen and chlorine content of the feed and lowers the carbon intensity of the aromatics produced.
 
 ## Commercial Development
 
@@ -32,7 +32,7 @@ BioBTX operates a pilot facility in the Netherlands and has been scaling the tec
 
 ## Related Terms
 
-- [Chemical recycling](/glossary/chemical-recycling/) — the technology family BioBTX belongs to
+- [[Chemical recycling](/glossary/chemical-recycling/)](/glossary/chemical-recycling/) — the technology family BioBTX belongs to
 - [Pyrolysis](/glossary/pyrolysis/) — the underlying thermal step
 - [Lignocellulosic biomass](/glossary/lignocellulosic-biomass/) — a renewable co-feedstock
 - [Feedstock](/glossary/feedstock/) — the raw-material context

@@ -54,7 +54,7 @@ standards:
 ---
 ## Overview
 
-Bioplastics in everyday products: electronics casings, toys, cosmetics packaging, household goods, footwear, personal care. Brands adopt for sustainability marketing and regulation compliance. Materials: PLA, Bio-PE, Bio-PET, PHA, PBAT blends. Often combined with recycled content.
+[Bioplastics](/glossary/bioplastics/) in everyday products: electronics casings, toys, cosmetics packaging, household goods, footwear, personal care. Brands adopt for sustainability marketing and regulation compliance. Materials: [PLA](/glossary/pla/), [Bio-PE](/glossary/bio-pe/), [Bio-[PET](/glossary/pet/)](/glossary/bio-pet/), [PHA](/glossary/pha/), [PBAT](/glossary/pbat/) blends. Often combined with [recycled content](/glossary/recycled-content/).
 
 ## Key Concepts
 

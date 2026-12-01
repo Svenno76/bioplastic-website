@@ -10,9 +10,9 @@ sitemap:
 
 ## What Is Polypropylene?
 
-Polypropylene (PP) is one of the world's most widely used thermoplastics, with annual global production exceeding **70 million tonnes**. Its combination of low density, chemical resistance, high melting point, and good mechanical properties makes it indispensable across packaging, automotive, consumer goods, and textile applications.
+Polypropylene (PP) is one of the world's most widely used thermoplastics, with annual global production exceeding **70 million tonnes**. Its combination of low density, chemical resistance, high melting point, and good mechanical properties makes it indispensable across packaging, automotive, consumer goods, and [textile applications](/glossary/textiles/).
 
-While conventional PP is petroleum-derived, **[Bio-PP](/glossary/bio-pp/)** is the bio-based drop-in alternative offering identical chemistry and performance from renewable feedstocks.
+While conventional PP is petroleum-derived, **[[Bio-PP](/glossary/bio-pp/)](/glossary/bio-pp/)** is the [bio-based](/glossary/bio-based/) drop-in alternative offering identical chemistry and performance from renewable feedstocks.
 
 ## Key Properties
 
@@ -23,8 +23,8 @@ While conventional PP is petroleum-derived, **[Bio-PP](/glossary/bio-pp/)** is t
 | Tensile strength | 30–40 MPa | 30–40 MPa |
 | Chemical resistance | Excellent | Excellent |
 | Recyclable | Yes (stream 5) | Yes (stream 5) |
-| Bio-based content | 0% | Up to 100% |
-| Biodegradable | No | No |
+| [Bio-based content](/glossary/biobased-content/) | 0% | Up to 100% |
+| [Biodegradable](/glossary/biodegradable/) | No | No |
 
 ## Applications
 
@@ -39,7 +39,7 @@ While conventional PP is petroleum-derived, **[Bio-PP](/glossary/bio-pp/)** is t
 
 - **Not biodegradable:** PP persists in the environment; recycling is the appropriate end-of-life pathway
 - **Recyclable:** Resin code #5; mechanical recycling produces recyclate for many applications
-- **Bio-PP reduces carbon footprint:** Approximately 60–70% lower GHG emissions than fossil PP
+- **Bio-PP reduces [carbon footprint](/glossary/carbon-footprint/):** Approximately 60–70% lower GHG emissions than fossil PP
 - **Recycling rate:** Global PP recycling rate remains below 30%; significant room for improvement
 
 ## Frequently Asked Questions
@@ -61,7 +61,7 @@ No. PP and PE have different chemical structures and must be sorted into separat
 
 ## Related Terms
 
-- [Bio-PP](/glossary/bio-pp/) — The bio-based drop-in replacement for conventional PP
-- [Drop-in Bioplastic](/glossary/drop-in-bioplastic/) — Bio-PP as a drop-in alternative
-- [Bio-PE](/glossary/bio-pe/) — Bio-based polyethylene, similar drop-in concept
-- [Circular Economy](/glossary/circular-economy/) — Recycling-focused end-of-life framework for PP
+- [Bio-PP](/glossary/bio-pp/) — The bio-based [drop-in replacement](/glossary/drop-in-replacement/) for conventional PP
+- [[Drop-in Bioplastic](/glossary/drop-in-bioplastic/)](/glossary/drop-in-bioplastic/) — Bio-PP as a drop-in alternative
+- [[Bio-PE](/glossary/bio-pe/)](/glossary/bio-pe/) — Bio-based polyethylene, similar drop-in concept
+- [[Circular Economy](/glossary/circular-economy/)](/glossary/circular-economy/) — Recycling-focused end-of-life framework for PP

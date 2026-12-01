@@ -8,16 +8,16 @@ sitemap:
   priority: 0.6
 ---
 
-## What Is Life Cycle Assessment?
+## What Is [Life Cycle Assessment](/glossary/life-cycle-assessment-lca-[bioplastics](/glossary/bioplastics/)/)?
 
 Life Cycle Assessment (LCA) is a systematic method for evaluating the environmental impacts associated with all stages of a product's life, from raw material extraction (cradle) through materials processing, manufacture, distribution, use, repair and maintenance, and disposal or recycling (grave).
 
 LCA is governed by two international standards: **ISO 14040** (framework and principles) and **ISO 14044** (requirements and guidelines). These ensure that studies are robust, reproducible, and comparable.
 
 For bioplastics, LCA is the primary scientific tool used to answer questions like:
-- Does PLA have a lower carbon footprint than PET?
-- How does PHA from waste glycerol compare to PHA from corn sugar?
-- What is the environmental break-even point for compostable packaging vs. recyclable conventional packaging?
+- Does [PLA](/glossary/pla/) have a lower [carbon footprint](/glossary/carbon-footprint/) than [PET](/glossary/pet/)?
+- How does [PHA](/glossary/pha/) from waste glycerol compare to PHA from corn sugar?
+- What is the environmental break-even point for [compostable](/glossary/compostable/) packaging vs. recyclable conventional packaging?
 
 ## LCA Phases (per ISO 14040)
 
@@ -28,9 +28,9 @@ Defines the purpose of the study, the product system to be studied, the **functi
 Quantifies all energy inputs, raw material inputs, and environmental releases (emissions to air, water, soil) at every stage of the product's life. This is the most data-intensive phase.
 
 For bioplastics, the LCI typically includes:
-- Feedstock cultivation (fertiliser, pesticide, irrigation, land use, harvest)
+- [Feedstock](/glossary/feedstock/) cultivation (fertiliser, pesticide, irrigation, land use, harvest)
 - Feedstock transport and pre-treatment
-- Bioplastic production (fermentation, polymerisation, pelletising)
+- Bioplastic production ([fermentation](/glossary/fermentation/), polymerisation, pelletising)
 - Product manufacturing (injection moulding, extrusion, thermoforming)
 - Distribution and retail
 - Use phase (often minimal for single-use packaging)
@@ -44,7 +44,7 @@ Translates the inventory data into environmental impact categories using standar
 | **Climate Change (GWP)** | CO₂-equivalent greenhouse gas emissions | Bioplastics often show 30–80% lower GWP than fossil plastics |
 | **Acidification** | SO₂ and NOₓ emissions contributing to acid rain | Can be higher for bioplastics due to agricultural emissions |
 | **Eutrophication** | Nitrogen and phosphate releases to water bodies | Often higher for bioplastics due to fertiliser runoff in feedstock cultivation |
-| **Fossil Resource Depletion** | Consumption of non-renewable fossil resources | Significantly lower for bio-based bioplastics; zero for 100% bio-based materials |
+| **Fossil Resource Depletion** | Consumption of non-renewable fossil resources | Significantly lower for [bio-based](/glossary/bio-based/) bioplastics; zero for 100% bio-based materials |
 | **Land Use** | Area of land occupied for feedstock cultivation | A key differentiator: bioplastics require land, fossil plastics do not |
 | **Water Consumption** | Freshwater withdrawal across the supply chain | Often higher for bioplastics (irrigation, fermentation processes) |
 | **Ozone Depletion** | CFC and HCFC emissions | Typically similar between bioplastics and fossil plastics |
@@ -75,7 +75,7 @@ Consistently in favour of bio-based bioplastics. This is one of the clearest and
 
 LCA results for bioplastics vary enormously depending on methodological choices, making direct comparison between studies difficult:
 
-- **Carbon counting:** Does the absorbed CO₂ during feedstock growth count as a credit? ISO 14067 and the EU Product Environmental Footprint (PEF) give different answers to this question.
+- **Carbon counting:** Does the absorbed CO₂ during feedstock growth count as a credit? ISO 14067 and the EU Product Environmental Footprint ([PEF](/glossary/pef/)) give different answers to this question.
 - **End-of-life allocation:** Are composting emissions allocated to the bioplastic product, or to the composting system? Does the compost displace synthetic fertiliser (a credit)?
 - **Co-product allocation:** Many bioplastic feedstocks are co-products (e.g. corn starch from ethanol production, glycerol from biodiesel). How the environmental burden is split dramatically affects results.
 - **Energy grid assumptions:** Bioplastic production in a region with coal-heavy electricity may have a higher GWP than in a region with renewable electricity.
@@ -97,4 +97,4 @@ PEF introduces standardised rules:
 2. Bioplastics consistently win on **fossil resource depletion** and typically on **climate change**, but may lose on **land use**, **eutrophication**, and **water consumption** — especially for 1G feedstocks.
 2. The choice of feedstock (1G vs. 2G vs. 3G) is the single most important variable in bioplastics LCA results.
 3. End-of-life pathway matters enormously: a compostable bioplastic that ends up in landfill loses most of its environmental advantage.
-4. As EU regulation tightens (Green Claims Directive, PPWR), PEF-compliant LCA will become a commercial necessity for bioplastics producers.
+4. As EU regulation tightens (Green Claims Directive, [PPWR](/glossary/ppwr-packaging-waste-regulation/)), PEF-compliant LCA will become a commercial necessity for bioplastics producers.

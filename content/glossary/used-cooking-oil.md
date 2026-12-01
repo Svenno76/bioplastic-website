@@ -41,7 +41,7 @@ standards:
 ---
 ## Overview
 
-Waste lipid feedstock for HVO/HEFA renewable diesel, SAF, and bio-based chemicals (azelaic acid, sebacic acid, polymer precursors). Major circular feedstock — diverts waste from sewage, avoids land use. EU counts double toward renewable targets. Supply limited, fraud risk (virgin palm oil mislabeled as UCO).
+Waste lipid [feedstock](/glossary/feedstock/) for HVO/HEFA renewable diesel, SAF, and [bio-based](/glossary/bio-based/) chemicals (azelaic acid, sebacic acid, polymer precursors). Major circular feedstock — diverts waste from sewage, avoids land use. EU counts double toward renewable targets. Supply limited, fraud risk (virgin palm oil mislabeled as UCO).
 
 ## Key Concepts
 
@@ -55,7 +55,7 @@ Neste, Diamond Green Diesel, ENI, TotalEnergies, Preem, Renewable Energy Group, 
 
 ## Applications
 
-HVO/HEFA renewable diesel, Sustainable Aviation Fuel (SAF), Azelaic/sebacic acid (→ Polyamides), Bio-lubricants, Surfactants
+HVO/HEFA renewable diesel, [Sustainable Aviation Fuel](/glossary/sustainable-aviation-fuel/) (SAF), Azelaic/sebacic acid (→ Polyamides), Bio-lubricants, Surfactants
 
 ## Standards & Certifications
 
@@ -67,6 +67,6 @@ circular-economy, hydrothermal-liquefaction, bio-based, mass-balance-approach, i
 
 ## Further Reading
 
-- Industry reports from Nova-Institute, European Bioplastics, ISCC
+- Industry reports from Nova-Institute, European [Bioplastics](/glossary/bioplastics/), ISCC
 - Peer-reviewed literature in Green Chemistry, ACS Sustainable Chemistry & Engineering
 - Regulatory updates from EU Commission, USDA BioPreferred, FDA

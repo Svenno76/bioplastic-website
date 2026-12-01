@@ -11,11 +11,11 @@ applications: ["Packaging films and bags", "Agricultural mulch films", "Loose-fi
 standards: ["EN 13432 (Industrial Compostable)", "ASTM D6400", "OK Compost certification"]
 ---
 
-## What Are Starch-based Bioplastics?
+## What Are Starch-based [Bioplastics](/glossary/bioplastics/)?
 
-Starch-based bioplastics are produced from starch sourced from crops such as corn, potato, cassava, wheat, or rice. They represent the **most cost-effective bioplastic option** and are fully biodegradable in industrial composting, soil, and — for some grades — marine environments.
+Starch-based bioplastics are produced from starch sourced from crops such as corn, potato, cassava, wheat, or rice. They represent the **most cost-effective bioplastic option** and are fully [biodegradable](/glossary/biodegradable/) in industrial composting, soil, and — for some grades — marine environments.
 
-Pure starch alone cannot be processed like conventional plastic. It must be converted into **thermoplastic starch (TPS)** by adding plasticisers (glycerol, sorbitol) and blending with biodegradable polymers like [PBAT](/glossary/pbat/) or [PLA](/glossary/pla/).
+Pure starch alone cannot be processed like conventional plastic. It must be converted into **thermoplastic starch (TPS)** by adding plasticisers (glycerol, sorbitol) and blending with biodegradable polymers like [[PBAT](/glossary/pbat/)](/glossary/pbat/) or [[PLA](/glossary/pla/)](/glossary/pla/).
 
 ## Production Process
 
@@ -33,8 +33,8 @@ Pure starch alone cannot be processed like conventional plastic. It must be conv
 | Tensile strength | 10–20 MPa | 30–40 MPa |
 | Flexibility | High | Moderate |
 | Water resistance | Lower (starch is hydrophilic) | Higher |
-| Compostable | Yes (EN 13432) | Yes (EN 13432) |
-| Bio-based content | 40–60% | 70–80% |
+| [Compostable](/glossary/compostable/) | Yes ([EN 13432](/glossary/en-13432/)) | Yes (EN 13432) |
+| [[Bio-based](/glossary/bio-based/) content](/glossary/biobased-content/) | 40–60% | 70–80% |
 
 ## Key Applications
 
@@ -57,7 +57,7 @@ Pure starch alone cannot be processed like conventional plastic. It must be conv
 
 ## Environmental Benefits
 
-- **Lowest cost among bioplastics** — closest to fossil plastic pricing on a per-kg basis (carbon footprint included)
+- **Lowest cost among bioplastics** — closest to fossil plastic pricing on a per-kg basis ([carbon footprint](/glossary/carbon-footprint/) included)
 - **Bio-based from abundant, renewable feedstocks**
 - **Food-safe** for food-contact applications
 - **Compostable** — returns nutrients to soil
@@ -86,8 +86,8 @@ Many starch/PBAT grades degrade in home compost over 6–12 months, but degradat
 ## Related Terms
 
 - [PBAT](/glossary/pbat/) — The polymer most commonly blended with starch
-- [Bioplastic Blends](/glossary/bioplastic-blends/) — Starch/PBAT as a key blend system
+- [[Bioplastic Blends](/glossary/bioplastic-blends/)](/glossary/bioplastic-blends/) — Starch/PBAT as a key blend system
 - [Compostable](/glossary/compostable/) — Starch-based blends meet EN 13432 standards
 - [EN 13432](/glossary/en-13432/) — The relevant compostability standard
-- [Feedstock](/glossary/feedstock/) — Starch bioplastics use 1G and 2G feedstocks
+- [[Feedstock](/glossary/feedstock/)](/glossary/feedstock/) — Starch bioplastics use 1G and 2G feedstocks
 - [Biodegradable](/glossary/biodegradable/) — The fundamental end-of-life property

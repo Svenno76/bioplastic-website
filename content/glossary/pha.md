@@ -59,16 +59,16 @@ term_type: material
 
 ## Overview
 
-Polyhydroxyalkanoates (PHAs) represent a revolutionary class of bioplastics that are produced through natural biological processes. Unlike most plastics which are chemically synthesized, PHAs are naturally accumulated by numerous bacteria as intracellular carbon and energy storage compounds. This unique production method results in polymers that are truly biodegradable in virtually all environments, including soil, freshwater, marine systems, and industrial composting facilities.
+Polyhydroxyalkanoates (PHAs) represent a revolutionary class of [bioplastics](/glossary/bioplastics/) that are produced through natural biological processes. Unlike most plastics which are chemically synthesized, PHAs are naturally accumulated by numerous bacteria as intracellular carbon and energy storage compounds. This unique production method results in polymers that are truly [biodegradable](/glossary/biodegradable/) in virtually all environments, including soil, freshwater, marine systems, and industrial composting facilities.
 
 The PHA family encompasses over 150 different types of polymers, each with distinct material properties ranging from rigid and brittle to soft and elastic. This versatility, combined with complete biodegradability and the ability to use waste feedstocks for production, positions PHAs as one of the most promising solutions for sustainable plastic alternatives in the 21st century.
 
 ## Production and Biosynthesis
 
-**Bacterial Fermentation:**
+**Bacterial [Fermentation](/glossary/fermentation/):**
 PHA production relies on microbial biosynthesis. Bacteria such as Cupriavidus necator, recombinant E. coli, and various marine bacteria naturally produce PHAs as energy storage granules within their cells. The production process involves:
 
-1. **Feedstock Preparation:** Carbon-rich substrates (glucose, vegetable oils, methane, CO2, food waste, agricultural residues) are prepared for bacterial consumption
+1. **[Feedstock](/glossary/feedstock/) Preparation:** Carbon-rich substrates (glucose, vegetable oils, methane, CO2, food waste, agricultural residues) are prepared for bacterial consumption
 2. **Fermentation:** Bacteria are cultured under specific nutrient conditions that trigger PHA accumulation (typically nitrogen or phosphorus limitation)
 3. **PHA Accumulation:** Bacteria convert substrates into PHA, which accumulates inside bacterial cells as granules (can reach 80-90% of cell dry weight)
 4. **Harvesting:** Bacterial cells are lysed, and PHA granules are extracted and purified
@@ -80,15 +80,15 @@ Modern PHA production increasingly uses waste materials:
 - Agricultural residues
 - Methane emissions from landfills or agriculture
 - Carbon dioxide (using cyanobacteria or engineered microbes)
-- Used cooking oil and fats
+- [Used cooking oil](/glossary/used-cooking-oil/) and fats
 
-This ability to convert waste into valuable bioplastics creates a circular economy approach while reducing production costs and environmental impact.
+This ability to convert waste into valuable bioplastics creates a [circular economy](/glossary/circular-economy/) approach while reducing production costs and environmental impact.
 
 ## Types and Material Properties
 
 The PHA family includes numerous variants, each with distinct characteristics:
 
-**PHB (Polyhydroxybutyrate):**
+**[PHB](/glossary/phb/) (Polyhydroxybutyrate):**
 - The simplest and most studied PHA
 - Highly crystalline structure (60-80% crystallinity)
 - Stiff and brittle material
@@ -128,7 +128,7 @@ PHAs degrade in virtually all natural environments through enzymatic hydrolysis 
 - Industrial composting: Degrades in 90-180 days
 - Freshwater: Degrades within 1-2 years
 
-This universal biodegradability distinguishes PHAs from PLA and other bioplastics that require specific industrial composting conditions.
+This universal biodegradability distinguishes PHAs from [PLA](/glossary/pla/) and other bioplastics that require specific industrial composting conditions.
 
 **Biocompatibility:**
 PHAs are biocompatible and non-toxic, making them suitable for:
@@ -233,7 +233,7 @@ Yes. Certain PHA grades are certified marine biodegradable under ASTM D6691 and 
 PHA is produced through bacterial fermentation. Bacteria such as Cupriavidus necator are fed carbon-rich substrates (glucose, vegetable oils, methane, food waste) and accumulate PHA granules inside their cells. The PHA is then extracted and processed into pellets for manufacturing.
 
 **What are the main applications of PHA?**
-PHA is used in food service items, flexible packaging, marine-biodegradable products, medical implants, agricultural films, and personal care products. Its versatility comes from the wide range of PHA types — from rigid PHB to elastic PHBH.
+PHA is used in food service items, flexible packaging, marine-biodegradable products, medical implants, [agricultural films](/glossary/agriculture-films/), and personal care products. Its versatility comes from the wide range of PHA types — from rigid PHB to elastic PHBH.
 
 **How does PHA compare to PLA?**
 PLA requires industrial composting conditions (high heat) to biodegrade, while PHA biodegrades in ambient conditions including marine environments. PHA is also more flexible and has better barrier properties, but is currently more expensive to produce.
@@ -244,6 +244,6 @@ The PHA family includes PHB (rigid, brittle), PHBV (more flexible), and PHBH (ru
 ## Related Terms
 
 - [Biodegradable](/glossary/biodegradable/)
-- [Compostable](/glossary/compostable/)
+- [[Compostable](/glossary/compostable/)](/glossary/compostable/)
 - [PLA](/glossary/pla/)
 - [Bioplastics](/glossary/bioplastics/)

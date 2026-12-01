@@ -7,7 +7,7 @@ tags: ["chemical-recycling", "feedstock", "pyrolysis", "circular-economy"]
 category: "Technology"
 ---
 
-# Pyrolysis Oil
+# [Pyrolysis](/glossary/pyrolysis/) Oil
 
 **Pyrolysis oil** (also called **py-oil**, **pyrolysis liquid**, or **bio-oil** when from biomass) is the **liquid product** obtained from the **pyrolysis** of plastic waste — thermal decomposition in the absence of oxygen at 400–600°C.
 
@@ -43,17 +43,17 @@ category: "Technology"
 
 ## Applications
 
-- **Chemical recycling feedstock** → steam cracker → ethylene/propylene → new plastics
+- **[Chemical recycling](/glossary/chemical-recycling/) [feedstock](/glossary/feedstock/)** → steam cracker → ethylene/propylene → new plastics
 - **Fuel blending** — marine fuel, heating oil (lower value)
-- **Chemical intermediates** — BTX extraction (BioBTX route)
+- **Chemical intermediates** — BTX extraction ([BioBTX](/glossary/biobtx/) route)
 
 ## Related Technologies
 
 - [Pyrolysis](/glossary/pyrolysis/) — Full process description
 - [Chemical Recycling](/glossary/chemical-recycling/) — Recycling pathway
-- [Purocel](/glossary/purocel/) — Evonik's purification catalysts/adsorbents
-- [Mass Balance Approach](/glossary/mass-balance-approach/) — Allocation method
-- [Circular Economy](/glossary/circular-economy/) — System context
+- [Purocel](/glossary/purocel/) — [Evonik](/glossary/evonik/)'s purification catalysts/adsorbents
+- [[Mass Balance Approach](/glossary/mass-balance-approach/)](/glossary/mass-balance-approach/) — Allocation method
+- [[Circular Economy](/glossary/circular-economy/)](/glossary/circular-economy/) — System context
 
 ---
 

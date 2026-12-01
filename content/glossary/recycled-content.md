@@ -40,7 +40,7 @@ standards:
 ---
 ## Overview
 
-Proportion of post-consumer or post-industrial recycled material in a product. Key metric for circular economy compliance, mandated by EU PPWR (30% recycled content in plastic packaging by 2030). Verified through chain-of-custody certification (ISCC PLUS, RSB).
+Proportion of post-consumer or post-industrial recycled material in a product. Key metric for [circular economy](/glossary/circular-economy/) compliance, mandated by EU [PPWR](/glossary/ppwr-packaging-waste-regulation/) (30% recycled content in plastic packaging by 2030). Verified through chain-of-custody certification ([ISCC PLUS](/glossary/iscc-plus/), RSB).
 
 ## Key Concepts
 
@@ -66,6 +66,6 @@ ppwr-packaging-waste-regulation, iscc-plus, circular-economy, mass-balance-appro
 
 ## Further Reading
 
-- Industry reports from Nova-Institute, European Bioplastics, ISCC
+- Industry reports from Nova-Institute, European [Bioplastics](/glossary/bioplastics/), ISCC
 - Peer-reviewed literature in Green Chemistry, ACS Sustainable Chemistry & Engineering
 - Regulatory updates from EU Commission, USDA BioPreferred, FDA

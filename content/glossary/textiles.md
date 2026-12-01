@@ -43,11 +43,11 @@ standards:
 ---
 ## Overview
 
-Bioplastics in fibers for apparel, nonwovens, technical textiles. PLA fibers (moisture-wicking, UV resistance), PHA (marine-degradable fishing gear), Bio-PET (recyclable polyester). Addresses microplastic pollution and textile waste. Blends with natural fibers common.
+[Bioplastics](/glossary/bioplastics/) in fibers for apparel, nonwovens, technical textiles. [PLA](/glossary/pla/) fibers (moisture-wicking, UV resistance), [PHA](/glossary/pha/) (marine-degradable fishing gear), [Bio-[PET](/glossary/pet/)](/glossary/bio-pet/) (recyclable polyester). Addresses microplastic pollution and textile waste. Blends with natural fibers common.
 
 ## Key Concepts
 
-Textiles adopt bio-based fibers to reduce microplastic pollution and enable recyclable/compostable apparel — PLA and PHA leading.
+Textiles adopt [bio-based](/glossary/bio-based/) fibers to reduce microplastic pollution and enable recyclable/[compostable](/glossary/compostable/) apparel — PLA and PHA leading.
 
 ## Industry Landscape
 
@@ -65,7 +65,7 @@ GRS, RCS, OEKO-TEX, Bluesign, EU Textiles Strategy
 
 ## Related Terms
 
-pla, pha, bio-pet, synthetic-biology, fermentation, microplastic
+pla, pha, bio-pet, synthetic-biology, [fermentation](/glossary/fermentation/), microplastic
 
 ## Further Reading
 

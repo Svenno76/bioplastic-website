@@ -11,7 +11,7 @@ sitemap:
 
 ## What Does "Biodegradable" Mean?
 
-A material is **biodegradable** when microorganisms (bacteria, fungi, algae) can break it down into water, carbon dioxide, and biomass through natural metabolic processes. This definition says nothing about **how long** it takes or **under what conditions** — a critical nuance that distinguishes "biodegradable" from the more precise term "[compostable](/glossary/compostable/)."
+A material is **biodegradable** when microorganisms (bacteria, fungi, algae) can break it down into water, carbon dioxide, and biomass through natural metabolic processes. This definition says nothing about **how long** it takes or **under what conditions** — a critical nuance that distinguishes "biodegradable" from the more precise term "[[compostable](/glossary/compostable/)](/glossary/compostable/)."
 
 A piece of wood is biodegradable. So is a plastic bag — given enough time. The practical question is: how fast, and in what environment?
 
@@ -21,7 +21,7 @@ Biodegradation of polymers occurs in two stages:
 
 ### Stage 1: Enzymatic Hydrolysis
 Extracellular enzymes secreted by microorganisms attack the polymer backbone, cleaving chemical bonds and breaking long chains into oligomers and monomers. Key enzymes include:
-- **Lipases** — attack ester bonds in polyesters (PLA, PHA, PBAT)
+- **Lipases** — attack ester bonds in polyesters ([PLA](/glossary/pla/), [PHA](/glossary/pha/), [PBAT](/glossary/pbat/))
 - **Esterases** — hydrolyse shorter-chain ester links
 - **Depolymerases** — specialised enzymes targeting specific polymer structures
 
@@ -44,7 +44,7 @@ The small molecules produced by enzymatic hydrolysis are absorbed by microorgani
 ## Types of Biodegradation by Environment
 
 ### Industrial Composting
-Controlled facilities at 55–68°C with managed humidity and microbial populations. Fastest biodegradation pathway for most bioplastics. Governed by [EN 13432](/glossary/en-13432/) and ASTM D6400.
+Controlled facilities at 55–68°C with managed humidity and microbial populations. Fastest biodegradation pathway for most [bioplastics](/glossary/bioplastics/). Governed by [[EN 13432](/glossary/en-13432/)](/glossary/en-13432/) and ASTM D6400.
 
 ### Home Composting
 Lower temperatures (20–45°C), variable conditions. Only materials specifically certified for home composting ([OK Compost HOME](https://www.tuv-at.be/green-marks/ok-compost-home/)) reliably degrade. Most PLA does **not** degrade in home compost.
@@ -66,16 +66,16 @@ Oxygen-depleted environments (anaerobic digesters, deep landfill layers). Produc
 | Starch-based blends | 45–90 days | 2–6 months | Variable | 2–6 months |
 | [PLA](/glossary/pla/) | 90–180 days | 2–4 years | Does not degrade | Does not degrade |
 | [PBAT](/glossary/pbat/) | 90–180 days | 6–24 months | Does not degrade | 6–24 months |
-| [PBS](/glossary/pbs/) | 90–180 days | 6–24 months | Variable | 6–24 months |
-| [PCL](/glossary/pcl/) | 6–12 months | 1–2 years | Variable | 6–24 months |
-| [Bio-PE](/glossary/bio-pe/) | Does not degrade | Does not degrade | Does not degrade | Does not degrade |
+| [[PBS](/glossary/pbs/)](/glossary/pbs/) | 90–180 days | 6–24 months | Variable | 6–24 months |
+| [[PCL](/glossary/pcl/)](/glossary/pcl/) | 6–12 months | 1–2 years | Variable | 6–24 months |
+| [[Bio-PE](/glossary/bio-pe/)](/glossary/bio-pe/) | Does not degrade | Does not degrade | Does not degrade | Does not degrade |
 
 ## Critical Distinctions
 
 ### Biodegradable ≠ Compostable
 "[Compostable](/glossary/compostable/)" is a legally defined, standards-backed term requiring 90% biodegradation within 180 days under industrial composting conditions plus disintegration and ecotoxicity testing. "Biodegradable" has no such time boundary. All compostable materials are biodegradable, but not all biodegradable materials are compostable.
 
-### Biodegradable ≠ Bio-based
+### Biodegradable ≠ [Bio-based](/glossary/bio-based/)
 The origin of a material says nothing about its end-of-life behaviour. [Bio-PE](/glossary/bio-pe/) is made from sugarcane but persists in the environment identically to fossil PE. Conversely, [PBAT](/glossary/pbat/) is petroleum-derived but fully biodegradable.
 
 ### Biodegradable ≠ Litter-proof
@@ -105,7 +105,7 @@ The environmental benefit of biodegradable materials **entirely depends on appro
 ## Frequently Asked Questions
 
 **Is biodegradable plastic better for the environment?**
-Only if it reaches appropriate composting infrastructure. A biodegradable product in a landfill may offer no environmental advantage over conventional plastic. The benefit depends on the full life cycle, not just the material property.
+Only if it reaches appropriate [composting infrastructure](/glossary/composting-infrastructure/). A biodegradable product in a landfill may offer no environmental advantage over conventional plastic. The benefit depends on the full life cycle, not just the material property.
 
 **How long does it take for bioplastic to biodegrade?**
 From 45 days (starch in industrial compost) to 4+ years (PLA in ambient soil). The environment and material type determine the timeframe, not the word "biodegradable" itself.
@@ -125,7 +125,7 @@ Because separate collection and composting infrastructure is still developing. W
 ## Related Terms
 
 - [Compostable](/glossary/compostable/) — Standards-backed biodegradation within defined timeframes
-- [Microbial Degradation](/glossary/microbial-degradation/) — The biological process behind biodegradation
+- [[Microbial Degradation](/glossary/microbial-degradation/)](/glossary/microbial-degradation/) — The biological process behind biodegradation
 - [EN 13432](/glossary/en-13432/) — The key European standard for industrial compostability
 - [Composting Infrastructure](/glossary/composting-infrastructure/) — The facilities needed to process biodegradable materials
 - [PHA](/glossary/pha/) — A bioplastic that biodegrades in soil, marine, and composting environments

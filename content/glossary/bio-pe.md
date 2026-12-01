@@ -13,9 +13,9 @@ standards: ["ASTM D6866 (Bio-based Content)", "ISO 16620 (Bio-based Content)", "
 
 ## What Is Bio-PE?
 
-Bio-based Polyethylene (Bio-PE) is a renewable version of the world's most popular plastic that is **chemically and functionally identical** to conventional petroleum-based PE. It is produced from renewable biomass — primarily sugarcane ethanol — rather than fossil fuel feedstocks, while maintaining all the properties that make PE indispensable: flexibility, chemical resistance, durability, and processability.
+[Bio-based](/glossary/bio-based/) Polyethylene (Bio-PE) is a renewable version of the world's most popular plastic that is **chemically and functionally identical** to conventional petroleum-based PE. It is produced from renewable biomass — primarily sugarcane ethanol — rather than fossil fuel feedstocks, while maintaining all the properties that make PE indispensable: flexibility, chemical resistance, durability, and processability.
 
-Bio-PE is the world's most widely adopted drop-in bioplastic, with commercial production since 2010. It integrates seamlessly into existing polyethylene supply chains and recycling streams without requiring changes to manufacturing equipment.
+Bio-PE is the world's most widely adopted [drop-in bioplastic](/glossary/drop-in-bioplastic/), with commercial production since 2010. It integrates seamlessly into existing polyethylene supply chains and recycling streams without requiring changes to manufacturing equipment.
 
 ## How Is Bio-PE Made?
 
@@ -30,7 +30,7 @@ The final product is chemically indistinguishable from petroleum-based PE — sa
 
 ### Key Producers
 
-| Producer | Brand Name | Feedstock | Capacity (approx.) |
+| Producer | Brand Name | [Feedstock](/glossary/feedstock/) | Capacity (approx.) |
 |----------|-----------|-----------|-------------------|
 | Braskem | I'm Green™ PE | Sugarcane (Brazil) | 200,000 tonnes/year |
 | Dow | — | Various biomass | Various |
@@ -47,9 +47,9 @@ The final product is chemically indistinguishable from petroleum-based PE — sa
 | Density | 0.91–0.97 g/cm³ | 0.91–0.97 g/cm³ |
 | Melting point | 105–135°C | 105–135°C |
 | Recyclable | Yes (same streams) | Yes |
-| Bio-based content | Up to 100% | 0% |
-| Carbon footprint | 50–80% lower | Baseline |
-| Biodegradable | No | No |
+| [Bio-based content](/glossary/biobased-content/) | Up to 100% | 0% |
+| [Carbon footprint](/glossary/carbon-footprint/) | 50–80% lower | Baseline |
+| [Biodegradable](/glossary/biodegradable/) | No | No |
 
 ## Environmental Impact
 
@@ -73,7 +73,7 @@ Bio-PE can be used in **any application where conventional PE is used:**
 - **Packaging films** — shrink wrap, stretch wrap, food packaging
 - **Bottles and containers** — cosmetic, household, food containers
 - **Shopping bags** — reusable and carrier bags
-- **Agricultural films** — greenhouse films, mulch films
+- **[Agricultural films](/glossary/agriculture-films/)** — greenhouse films, mulch films
 - **Automotive components** — fuel tanks, interior parts
 - **Consumer goods** — toys, housewares, caps and closures
 - **Industrial products** — pipes, cables, geomembranes
@@ -84,7 +84,7 @@ Bio-PE can be recycled **in existing PE recycling streams** without contaminatio
 - LDPE recycling (film grades)
 - HDPE recycling (rigid grades)
 - Mechanical recycling produces recyclate of equivalent quality
-- Chemical recycling (pyrolysis) converts Bio-PE back to ethylene or fuels
+- [Chemical recycling](/glossary/chemical-recycling/) ([pyrolysis](/glossary/pyrolysis/)) converts Bio-PE back to ethylene or fuels
 - Bio-PE/PE blends are fully recyclable together
 
 ## Certifications and Standards
@@ -118,9 +118,9 @@ Braskem sources from Brazilian sugarcane certified under Bonsucro standards, wit
 
 ## Related Terms
 
-- [Bio-PET](/glossary/bio-pet/) — The bio-based equivalent of PET
-- [Bio-PP](/glossary/bio-pp/) — The bio-based equivalent of polypropylene
+- [[Bio-[PET](/glossary/pet/)](/glossary/bio-pet/)](/glossary/bio-pet/) — The bio-based equivalent of PET
+- [[Bio-PP](/glossary/bio-pp/)](/glossary/bio-pp/) — The bio-based equivalent of [polypropylene](/glossary/polypropylene/)
 - [Drop-in Bioplastic](/glossary/drop-in-bioplastic/) — Materials like Bio-PE that replace conventional plastics without process changes
-- [Drop-in Replacement](/glossary/drop-in-replacement/) — The concept of backward-compatible material substitution
-- [Feedstock](/glossary/feedstock/) — The raw biological materials used in bioplastics production
-- [Circular Economy](/glossary/circular-economy/) — The framework for keeping materials in use
+- [[Drop-in Replacement](/glossary/drop-in-replacement/)](/glossary/drop-in-replacement/) — The concept of backward-compatible material substitution
+- [Feedstock](/glossary/feedstock/) — The raw biological materials used in [bioplastics](/glossary/bioplastics/) production
+- [[Circular Economy](/glossary/circular-economy/)](/glossary/circular-economy/) — The framework for keeping materials in use

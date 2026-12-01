@@ -49,13 +49,13 @@ Carbon dioxide captured from industrial emissions or direct air capture (DAC) us
 
 ## Key Concepts
 
-CO₂ as feedstock turns waste carbon into valuable products — carbon-negative if renewable energy powers the conversion.
+CO₂ as [feedstock](/glossary/feedstock/) turns waste carbon into valuable products — carbon-negative if renewable energy powers the conversion.
 
 ## Industry Landscape
 
 ### Major Companies & Projects
 
-Avantium, LanzaTech, Carbon Clean, Climeworks, Carbon Engineering, Global Thermostat, Covestro, BASF, Asahi Kasei, Mitsubishi Chemical, OPX Biotechnologies are actively developing co₂ feedstock technologies and applications.
+[Avantium](/glossary/avantium/), LanzaTech, Carbon Clean, Climeworks, Carbon Engineering, Global Thermostat, Covestro, BASF, Asahi Kasei, Mitsubishi Chemical, OPX Biotechnologies are actively developing co₂ feedstock technologies and applications.
 
 ## Applications
 
@@ -71,6 +71,6 @@ circular-economy, carbon-footprint, mass-balance-approach, synthetic-biology, el
 
 ## Further Reading
 
-- Industry reports from Nova-Institute, European Bioplastics, ISCC
+- Industry reports from Nova-Institute, European [Bioplastics](/glossary/bioplastics/), ISCC
 - Peer-reviewed literature in Green Chemistry, ACS Sustainable Chemistry & Engineering
 - Regulatory updates from EU Commission, USDA BioPreferred, FDA

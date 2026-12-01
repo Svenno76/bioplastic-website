@@ -14,7 +14,7 @@ summary: "Evonik's portfolio of advanced catalysts and adsorbents for purifying 
 
 ## Overview
 
-**Purocel™** is a proprietary portfolio of **catalysts and adsorbents** developed by **Evonik Industries** for the purification of pyrolysis oil derived from mixed plastic waste. The technology addresses the critical bottleneck in chemical recycling: converting heterogeneous, contaminated pyrolysis oil into a consistent, high-quality feedstock suitable for steam crackers.
+**Purocel™** is a proprietary portfolio of **catalysts and adsorbents** developed by **[Evonik](/glossary/evonik/) Industries** for the purification of [[pyrolysis](/glossary/pyrolysis/) oil](/glossary/pyrolysis-oil/) derived from mixed plastic waste. The technology addresses the critical bottleneck in [chemical recycling](/glossary/chemical-recycling/): converting heterogeneous, contaminated pyrolysis oil into a consistent, high-quality [feedstock](/glossary/feedstock/) suitable for steam crackers.
 
 ## The Problem: Pyrolysis Oil Contamination
 
@@ -25,7 +25,7 @@ Pyrolysis oil from real-world plastic waste streams contains problematic impurit
 | **Chlorides (Cl)** | PVC, flame retardants | Corrosion, catalyst poisoning |
 | **Metals (Na, K, Ca, Fe, Zn)** | Additives, fillers | Fouling, catalyst deactivation |
 | **Nitrogen compounds** | Nylon, polyurethanes | Ammonia formation, NOx emissions |
-| **Oxygenates** | PET, polyesters | Instability, gum formation |
+| **Oxygenates** | [PET](/glossary/pet/), polyesters | Instability, gum formation |
 | **Silicon** | Fillers, adhesives | Refractory deposits |
 | **Dienes/olefins** | Thermal cracking products | Gum formation, fouling |
 
@@ -72,17 +72,17 @@ Pyrolysis Oil
 
 1. **Synergistic Design** – Catalysts and adsorbents co-developed to work in sequence; catalysts convert reactive contaminants into forms adsorbents can capture.
 2. **Regenerability** – Purocel 505 and 510 designed for thermal regeneration *in situ*, enabling cyclic operation without continuous consumable replacement.
-3. **Feedstock Flexibility** – Modular design accommodates varying waste compositions (packaging, automotive shredder residue, WEEE, agricultural films).
+3. **[Feedstock](/glossary/feedstock/) Flexibility** – Modular design accommodates varying waste compositions (packaging, automotive shredder residue, WEEE, [agricultural films](/glossary/agriculture-films/)).
 4. **Drop-in Compatibility** – Fits standard fixed-bed hydrotreating reactors and adsorption vessels; no proprietary reactor technology required.
 
 ## Market Context
 
-- **EU PPWR** mandates recycled content in plastic packaging from 2030
-- **Chemical recycling capacity targets**: Europe targeting 1.2+ Mt/yr by 2030
-- **Major cracker operators** (BASF, Dow, SABIC, TotalEnergies, LyondellBasell) actively qualifying pyrolysis oil feedstocks
+- **EU [PPWR](/glossary/ppwr-packaging-waste-regulation/)** mandates [recycled content](/glossary/recycled-content/) in plastic packaging from 2030
+- **[Chemical recycling](/glossary/chemical-recycling/) capacity targets**: Europe targeting 1.2+ Mt/yr by 2030
+- **Major cracker operators** (BASF, Dow, SABIC, TotalEnergies, LyondellBasell) actively qualifying [[pyrolysis](/glossary/pyrolysis/) oil](/glossary/pyrolysis-oil/) feedstocks
 - **€8+ billion** announced in European chemical recycling projects (2024–2028)
 
-## Evonik's Circular Portfolio
+## [Evonik](/glossary/evonik/)'s Circular Portfolio
 
 | Product Line | Application |
 |--------------|-------------|
@@ -95,7 +95,7 @@ Pyrolysis Oil
 
 - [Evonik Purocel™ Product Brochure](https://www.evonik.com/en/products/purocel)
 - [Technical Whitepaper: Pyrolysis Oil Purification for Steam Cracker Feed](https://www.evonik.com/en/media/pyrolysis-oil-purification-whitepaper)
-- [Evonik Catalysts for Circular Economy](https://catalysts.evonik.com/circular-economy)
+- [Evonik Catalysts for [Circular Economy](/glossary/circular-economy/)](https://catalysts.evonik.com/circular-economy)
 
 ---
 

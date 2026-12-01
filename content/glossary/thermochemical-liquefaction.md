@@ -51,7 +51,7 @@ term_type: technology
 
 ## What Is Thermochemical Liquefaction?
 
-**Thermochemical liquefaction** is a family of thermochemical conversion processes that transform solid plastic waste into liquid hydrocarbon products — primarily **pyrolysis oil** (also called **liquefied waste plastic** or **LWP**). It is a cornerstone technology for **chemical recycling** (also called advanced recycling), enabling the conversion of mixed, contaminated, and hard-to-recycle plastic streams back into virgin-quality feedstocks for new plastic production.
+**Thermochemical liquefaction** is a family of thermochemical conversion processes that transform solid plastic waste into liquid hydrocarbon products — primarily **[[pyrolysis](/glossary/pyrolysis/) oil](/glossary/pyrolysis-oil/)** (also called **[liquefied waste plastic](/glossary/liquefied-waste-plastic/)** or **LWP**). It is a cornerstone technology for **[chemical recycling](/glossary/chemical-recycling/)** (also called advanced recycling), enabling the conversion of mixed, contaminated, and hard-to-recycle plastic streams back into virgin-quality feedstocks for new plastic production.
 
 Unlike mechanical recycling, which physically melts and reprocesses plastics (requiring clean, sorted streams and suffering quality degradation), thermochemical liquefaction breaks polymer chains down to the molecular level — producing hydrocarbons that can be processed in existing petrochemical infrastructure (steam crackers, refineries) to make **new plastics indistinguishable from virgin materials**.
 
@@ -60,8 +60,8 @@ Unlike mechanical recycling, which physically melts and reprocesses plastics (re
 | Type | Temperature | Pressure | Key Characteristics | Best For |
 |------|-------------|----------|---------------------|----------|
 | **Pyrolysis** | 300–500°C | Near atmospheric | Most mature for plastics; inert atmosphere; produces oil, gas, char | Mixed polyolefins (PE, PP, PS), films, contaminated streams |
-| **Hydrothermal Liquefaction (HTL)** | 250–350°C | 5–20 MPa (supercritical water) | Processes wet feedstocks without drying; water acts as solvent/reactant | Wet biomass, mixed waste with moisture, some plastics |
-| **Solvent Liquefaction** | 200–350°C | Moderate | Uses solvents to dissolve/depolymerize; lower energy potential | Specific polymers (PET, PU), selective depolymerization |
+| **[Hydrothermal Liquefaction](/glossary/hydrothermal-liquefaction/) (HTL)** | 250–350°C | 5–20 MPa (supercritical water) | Processes wet feedstocks without drying; water acts as solvent/reactant | Wet biomass, mixed waste with moisture, some plastics |
+| **Solvent Liquefaction** | 200–350°C | Moderate | Uses solvents to dissolve/depolymerize; lower energy potential | Specific polymers ([PET](/glossary/pet/), PU), selective [depolymerization](/glossary/depolymerization/) |
 | **Catalytic Pyrolysis** | 300–450°C | Near atmospheric | Catalysts (zeolites, etc.) improve yield, selectivity, quality | Higher-value products, lighter fractions |
 
 **Direct Thermochemical Liquefaction (DTL)** is an umbrella term covering pyrolysis and solvent liquefaction — technologies that directly convert solid feedstocks to liquids without gasification intermediate.
@@ -89,7 +89,7 @@ Mixed Plastic Waste → Pre-processing (sorting, shredding, drying)
 
 ## Key Technical Parameters
 
-| Parameter | Typical Range (Pyrolysis) |
+| Parameter | Typical Range ([Pyrolysis](/glossary/pyrolysis/)) |
 |-----------|---------------------------|
 | Reactor temperature | 400–500°C |
 | Residence time | Seconds to minutes |
@@ -98,7 +98,7 @@ Mixed Plastic Waste → Pre-processing (sorting, shredding, drying)
 | Plastic-to-oil yield | 70–85% (polyolefins) |
 | Gas yield | 10–20% (process fuel) |
 | Char/solids | 5–15% |
-| Feedstock moisture | <5% (pre-dried) |
+| [Feedstock](/glossary/feedstock/) moisture | <5% (pre-dried) |
 
 ## Commercial Landscape
 
@@ -114,7 +114,7 @@ Mixed Plastic Waste → Pre-processing (sorting, shredding, drying)
 - **Partners**: TotalEnergies, SABIC, ExxonMobil, LyondellBasell
 
 ### Agilyx (USA)
-- **Technology**: Pyrolysis for polystyrene (depolymerization to styrene) and mixed plastics
+- **Technology**: Pyrolysis for polystyrene ([depolymerization](/glossary/depolymerization/) to styrene) and mixed plastics
 - **Facility**: Tigard, Oregon + licensing globally
 
 ### Brightmark (USA)
@@ -131,19 +131,19 @@ Mixed Plastic Waste → Pre-processing (sorting, shredding, drying)
 | PE (HDPE, LDPE) | ✅ Excellent | ✅ Good | ⚠️ Limited | Primary feedstock |
 | PP | ✅ Excellent | ✅ Good | ⚠️ Limited | Primary feedstock |
 | PS | ✅ Excellent | ✅ Good | ✅ Good | High monomer yield |
-| PET | ⚠️ Challenging | ⚠️ Limited | ✅ Excellent | Better: methanolysis/glycolysis |
+| [PET](/glossary/pet/) | ⚠️ Challenging | ⚠️ Limited | ✅ Excellent | Better: methanolysis/glycolysis |
 | PVC | ❌ Avoid (HCl corrosion) | ❌ Avoid | ❌ Avoid | Must be removed pre-process |
 | Multilayer films | ✅ Good | ✅ Good | ⚠️ Limited | Key advantage vs. mechanical |
 | Contaminated waste | ✅ Good | ✅ Good | ⚠️ Limited | Pre-treatment needed |
 
-## Upgrading: From Pyrolysis Oil to Circular Feedstock
+## Upgrading: From [Pyrolysis Oil](/glossary/pyrolysis-oil/) to Circular Feedstock
 
 Raw pyrolysis oil contains impurities (heteroatoms, olefins, metals) requiring **upgrading/hydroprocessing** in a refinery before steam cracker use:
 
 1. **Hydrotreating** — removes S, N, O, Cl; saturates olefins
 2. **Distillation** — separates naphtha, diesel, heavy fractions
 3. **Naphtha fraction** → steam cracker feedstock
-4. **Mass balance allocation** (ISCC PLUS) → certified circular polymers
+4. **Mass balance allocation** ([ISCC PLUS](/glossary/iscc-plus/)) → certified circular polymers
 
 **Neste's Porvoo facility** (commissioned March 2026, €111M) is the world's largest dedicated LWP upgrading unit, designed specifically for this hydroprocessing step.
 
@@ -165,17 +165,17 @@ Raw pyrolysis oil contains impurities (heteroatoms, olefins, metals) requiring *
 
 ## Regulatory & Policy Context
 
-- **EU**: Counts toward recycled content targets under PPWR (Packaging & Packaging Waste Regulation) if mass-balance certified
+- **EU**: Counts toward [recycled content](/glossary/recycled-content/) targets under [PPWR](/glossary/ppwr-packaging-waste-regulation/) (Packaging & Packaging Waste Regulation) if mass-balance certified
 - **US**: State-level advanced recycling laws (20+ states) classify as manufacturing, not waste management
 - **Certification**: ISCC PLUS mass balance is the dominant chain-of-custody standard
 - **LCA**: Studies show 30-50% GHG reduction vs. virgin plastic (depends on energy source, displacement assumptions)
 
 ## Related Glossary Terms
 
-- [Chemical Recycling](/glossary/chemical-recycling/) — Broader category including depolymerization, gasification
+- [[Chemical Recycling](/glossary/chemical-recycling/)](/glossary/chemical-recycling/) — Broader category including depolymerization, gasification
 - [Pyrolysis Oil](/glossary/pyrolysis-oil/) — Primary liquid product
-- [Liquefied Waste Plastic (LWP)](/glossary/liquefied-waste-plastic/) — Synonym for upgraded pyrolysis oil feedstock
-- [Hydrothermal Liquefaction (HTL)](/glossary/hydrothermal-liquefaction/) — Water-based variant
+- [[Liquefied Waste Plastic](/glossary/liquefied-waste-plastic/) (LWP)](/glossary/liquefied-waste-plastic/) — Synonym for upgraded pyrolysis oil feedstock
+- [[Hydrothermal Liquefaction](/glossary/hydrothermal-liquefaction/) (HTL)](/glossary/hydrothermal-liquefaction/) — Water-based variant
 - [Pyrolysis](/glossary/pyrolysis/) — Most common thermochemical liquefaction type
 - [Steam Cracker](/glossary/steam-cracker/) — Downstream unit converting naphtha to monomers
 - [Mass Balance](/glossary/mass-balance/) — Certification for circular content allocation

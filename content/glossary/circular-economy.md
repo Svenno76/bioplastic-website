@@ -18,18 +18,18 @@ The circular economy is a systemic alternative to the traditional linear "take-m
 2. **Keep products and materials in use** — materials flow continuously through reuse, repair, remanufacturing, and recycling loops, retaining maximum economic and material value
 3. **Regenerate natural systems** — biological materials are returned safely to the biosphere through composting and biodegradation, rebuilding natural capital
 
-## Why Bioplastics Fit the Circular Economy
+## Why [Bioplastics](/glossary/bioplastics/) Fit the Circular Economy
 
 Bioplastics are uniquely positioned at the intersection of the **technical** and **biological** cycles of the circular economy, because:
 
 **Renewable sourcing aligns with the biological cycle:**
 Bioplastics feedstocks (agricultural residues, food waste, algae) are themselves biological materials flowing within the biosphere. Using waste feedstocks to produce bioplastics is a form of biological-cycle valorisation.
 
-**Biodegradable bioplastics complete the biological loop:**
-Compostable bioplastics PLA, PHA, PBAT, and starch blends return carbon to the soil as CO₂ and biomass through managed composting — closing the organic carbon loop that conventional plastics violently disrupt.
+**[Biodegradable](/glossary/biodegradable/) bioplastics complete the biological loop:**
+[Compostable](/glossary/compostable/) bioplastics [PLA](/glossary/pla/), [PHA](/glossary/pha/), [PBAT](/glossary/pbat/), and starch blends return carbon to the soil as CO₂ and biomass through managed composting — closing the organic carbon loop that conventional plastics violently disrupt.
 
-**Recyclable bio-based bioplastics join the technical loop:**
-Bio-PE and bio-PEF fit into existing mechanical and chemical recycling infrastructure, producing recyclate that displaces virgin fossil feedstock.
+**Recyclable [bio-based](/glossary/bio-based/) bioplastics join the technical loop:**
+[Bio-PE](/glossary/bio-pe/) and bio-[PEF](/glossary/pef/) fit into existing mechanical and [chemical recycling](/glossary/chemical-recycling/) infrastructure, producing recyclate that displaces virgin fossil [feedstock](/glossary/feedstock/).
 
 ## The Butterfly Framework Applied to Bioplastics
 
@@ -43,7 +43,7 @@ The Ellen MacArthur Foundation's "Butterfly Diagram" maps two fundamental materi
 - Nutrient return to soil for next crop cycle
 
 ### Technical Cycle (right wing)
-- Production of durable bio-based bioplastics (bio-PE, bio-PET, PEF)
+- Production of durable bio-based bioplastics (bio-PE, [bio-[PET](/glossary/pet/)](/glossary/bio-pet/), PEF)
 - Use phase in long-life applications (bottles, containers, textiles)
 - Collection and sorting
 - Mechanical or chemical recycling into new bioplastics or other products
@@ -67,7 +67,7 @@ The optimal pathway depends on the bioplastic type and the application:
 
 **Collection and sorting:** Biodegradable bioplastics must be kept separate from conventional plastic recycling streams. PLA contamination in PET recycling, even at 0.1%, can compromise recyclate quality. Effective sorting infrastructure (NIR spectroscopy, digital watermarks) is still being rolled out.
 
-**Composting infrastructure gaps:** Many regions lack sufficient industrial composting capacity. Without access to compost facilities, the end-of-life promise of compostable bioplastics cannot be fulfilled. A compostable product in a landfill provides no circular economy benefit.
+**[Composting infrastructure](/glossary/composting-infrastructure/) gaps:** Many regions lack sufficient industrial composting capacity. Without access to compost facilities, the end-of-life promise of compostable bioplastics cannot be fulfilled. A compostable product in a landfill provides no circular economy benefit.
 
 **Consumer confusion:** "Bioplastic" labelling often leads consumers to believe any bioplastic can be home-composted or will biodegrade if littered. Clear, standardised labelling (e.g. "Industrial composting only" and the Seedling logo) is essential but not yet universally adopted.
 
@@ -79,11 +79,11 @@ The optimal pathway depends on the bioplastic type and the application:
 
 The EU Policy Framework on biobased, biodegradable, and compostable plastics (2022) explicitly links bioplastics to circular economy goals:
 
-- Promoting industrial composting standards (EN 13432)
+- Promoting industrial composting standards ([EN 13432](/glossary/en-13432/))
 - Requiring clearer labelling of bioplastics to guide consumer disposal behaviour
 - Supporting separate collection of biowaste to channel compostable bioplastics into composting "where relevant"
 - Funding research into chemical recycling of bioplastics
-- Reviewing the Packaging and Packaging Waste Regulation (PPWR) for bioplastics-specific provisions
+- Reviewing the Packaging and Packaging Waste Regulation ([PPWR](/glossary/ppwr-packaging-waste-regulation/)) for bioplastics-specific provisions
 
 ## Key Takeaways
 

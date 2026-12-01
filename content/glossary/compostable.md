@@ -11,7 +11,7 @@ sitemap:
 
 ## What Does "Compostable" Mean?
 
-A material is **compostable** when it has been independently certified to biodegrade completely under defined composting conditions — breaking down into water, carbon dioxide, and biomass without leaving harmful residues. Unlike the vague term "[biodegradable](/glossary/biodegradable/)", compostability is a precise, standards-backed claim.
+A material is **compostable** when it has been independently certified to biodegrade completely under defined composting conditions — breaking down into water, carbon dioxide, and biomass without leaving harmful residues. Unlike the vague term "[[biodegradable](/glossary/biodegradable/)](/glossary/biodegradable/)", compostability is a precise, standards-backed claim.
 
 **The key distinction:** All compostable materials are biodegradable, but not all biodegradable materials are compostable. Compostability requires certification against specific standards with strict timeframes and conditions.
 
@@ -44,7 +44,7 @@ To earn compostable certification, a material must pass four tests:
 
 | Certification | Standard | Temperature | Timeframe | Common Products |
 |--------------|----------|-------------|-----------|-----------------|
-| Industrial composting | [EN 13432](/glossary/en-13432/) | 55–68°C | 180 days | Packaging, food service, bags |
+| Industrial composting | [[EN 13432](/glossary/en-13432/)](/glossary/en-13432/) | 55–68°C | 180 days | Packaging, food service, bags |
 | Industrial composting | ASTM D6400 | 55–60°C | 180 days | North American market |
 | Home composting | OK Compost HOME | 20–30°C | 365 days | Limited products |
 | Home composting | ASTM D6868 | 20–30°C | 365 days | Very few certified products |
@@ -52,20 +52,20 @@ To earn compostable certification, a material must pass four tests:
 
 **Important:** Most commercially compostable products are certified for **industrial composting only**. Home compostable certification is significantly harder to achieve, and very few materials qualify.
 
-## Certified Compostable Bioplastics
+## Certified Compostable [Bioplastics](/glossary/bioplastics/)
 
 Not every bioplastic is compostable. Here's how the major materials perform:
 
 | Material | Compostable? | Certification | Notes |
 |----------|-------------|---------------|-------|
-| [PLA](/glossary/pla/) (blended) | Yes (with PBAT) | EN 13432, ASTM D6400 | Pure PLA degrades too slowly alone |
+| [[PLA](/glossary/pla/)](/glossary/pla/) (blended) | Yes (with [PBAT](/glossary/pbat/)) | EN 13432, ASTM D6400 | Pure PLA degrades too slowly alone |
 | [PBAT](/glossary/pbat/) | Yes | EN 13432, ASTM D6400 | Typically used as blending component |
-| [PHA](/glossary/pha/) | Yes | EN 13432, ASTM D6400 | Also marine biodegradable |
+| [[PHA](/glossary/pha/)](/glossary/pha/) | Yes | EN 13432, ASTM D6400 | Also marine biodegradable |
 | Starch/PBAT blends | Yes | EN 13432, ASTM D6400 | Most cost-effective compostable option |
-| [PBS](/glossary/pbs/) | Yes | EN 13432, ASTM D6400 | Better heat resistance than PLA |
-| [PCL](/glossary/pcl/) | Yes | ASTM D6400 | Medical and specialty applications |
-| [Bio-PE](/glossary/bio-pe/) | **No** | Not compostable | Identical to conventional PE — recyclable only |
-| [Bio-PET](/glossary/bio-pet/) | **No** | Not compostable | Identical to conventional PET — recyclable only |
+| [[PBS](/glossary/pbs/)](/glossary/pbs/) | Yes | EN 13432, ASTM D6400 | Better heat resistance than PLA |
+| [[PCL](/glossary/pcl/)](/glossary/pcl/) | Yes | ASTM D6400 | Medical and specialty applications |
+| [[Bio-PE](/glossary/bio-pe/)](/glossary/bio-pe/) | **No** | Not compostable | Identical to conventional PE — recyclable only |
+| [[Bio-[PET](/glossary/pet/)](/glossary/bio-pet/)](/glossary/bio-pet/) | **No** | Not compostable | Identical to conventional PET — recyclable only |
 
 ## Critical Distinctions
 
@@ -76,9 +76,9 @@ Not every bioplastic is compostable. Here's how the major materials perform:
 Most compostable products require **industrial facilities** operating at 55–68°C. Backyard compost bins rarely exceed 40°C, meaning industrially compostable PLA will **not** reliably degrade in home compost.
 
 ### Compostable ≠ Landfill-friendly
-Compostable materials in landfill conditions (anaerobic, low temperature, limited microbial activity) degrade extremely slowly — sometimes no faster than conventional plastic. **Composting infrastructure is essential.**
+Compostable materials in landfill conditions (anaerobic, low temperature, limited microbial activity) degrade extremely slowly — sometimes no faster than conventional plastic. **[Composting infrastructure](/glossary/composting-infrastructure/) is essential.**
 
-### Compostable ≠ Bio-based
+### Compostable ≠ [Bio-based](/glossary/bio-based/)
 [PBAT](/glossary/pbat/) is petroleum-derived but compostable. [Bio-PE](/glossary/bio-pe/) is plant-based but not compostable. These are independent properties.
 
 ## Recognised Certification Marks
@@ -126,6 +126,6 @@ Very little. Landfill conditions (anaerobic, low temperature) do not support the
 - [Biodegradable](/glossary/biodegradable/) — The broader term without defined timeframes
 - [EN 13432](/glossary/en-13432/) — The key European composting standard
 - [Composting Infrastructure](/glossary/composting-infrastructure/) — Facilities needed to process compostable materials
-- [Microbial Degradation](/glossary/microbial-degradation/) — The biological process enabling composting
+- [[Microbial Degradation](/glossary/microbial-degradation/)](/glossary/microbial-degradation/) — The biological process enabling composting
 - [PLA](/glossary/pla/) — The most widely used compostable bioplastic
 - [PBAT](/glossary/pbat/) — The key flexible compostable polymer

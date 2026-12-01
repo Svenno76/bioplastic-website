@@ -80,7 +80,7 @@
 
       <!-- Event Content -->
       <article style="background: white; border-radius: 12px; padding: 2rem;">
-        {{ .Content }}
+        {{ partial "auto-link-content.html" (dict "Content" .Content "Self" .RelPermalink) }}
       </article>
 
       <!-- Other Upcoming Events: reuse the list page's date logic so only

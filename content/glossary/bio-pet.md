@@ -11,9 +11,9 @@ applications: ["Beverage bottles", "Food containers", "Textile fibers", "Packagi
 standards: ["ASTM D6866 (Bio-based Content)", "ISO 16620 (Bio-based Content)", "OK Biobased"]
 ---
 
-## What Is Bio-PET?
+## What Is Bio-[PET](/glossary/pet/)?
 
-Bio-based Polyethylene Terephthalate (Bio-PET) is a renewable version of one of the world's most important plastics — the material behind most beverage bottles, food packaging, and textile fibers. Global PET production exceeds 30 million tonnes annually. Bio-PET maintains PET's exceptional clarity, strength, and barrier properties while substituting renewable feedstocks for fossil fuels.
+[Bio-based](/glossary/bio-based/) Polyethylene Terephthalate (Bio-PET) is a renewable version of one of the world's most important plastics — the material behind most beverage bottles, food packaging, and textile fibers. Global PET production exceeds 30 million tonnes annually. Bio-PET maintains PET's exceptional clarity, strength, and barrier properties while substituting renewable feedstocks for fossil fuels.
 
 Most commercial Bio-PET today is **partially bio-based (30% renewable content)**, with the bio-based portion coming from plant-derived ethylene glycol. Fully bio-based PET is approaching commercial viability.
 
@@ -32,9 +32,9 @@ PET is a copolymer of two monomers:
 
 ### Toward 100% Bio-based PET
 Companies are developing bio-based TPA routes:
-- **Avantium** — 2,5-furandicarboxylic acid (FDCA) as TPA replacement → PEF (polyethylene furanoate), a PET successor
-- **Origin Materials** — Bio-paraxylene from lignocellulosic biomass
-- **Anellotech** — Catalytic pyrolysis of biomass to aromatics
+- **[Avantium](/glossary/avantium/)** — 2,5-furandicarboxylic acid ([FDCA](/glossary/fdca/)) as TPA replacement → [PEF](/glossary/pef/) (polyethylene furanoate), a PET successor
+- **Origin Materials** — Bio-paraxylene from [lignocellulosic biomass](/glossary/lignocellulosic-biomass/)
+- **Anellotech** — Catalytic [pyrolysis](/glossary/pyrolysis/) of biomass to aromatics
 
 ## Bio-PET vs. Conventional PET
 
@@ -44,8 +44,8 @@ Companies are developing bio-based TPA routes:
 | Barrier properties | Identical | Identical | Superior O₂ barrier |
 | Tensile strength | 55–75 MPa | 55–75 MPa | Comparable |
 | Recyclable | Yes (same stream) | Yes | New stream needed |
-| Bio-based content | ~30% | 0% | Up to 100% |
-| Carbon footprint | ~20–30% lower | Baseline | ~50–70% lower |
+| [Bio-based content](/glossary/biobased-content/) | ~30% | 0% | Up to 100% |
+| [Carbon footprint](/glossary/carbon-footprint/) | ~20–30% lower | Baseline | ~50–70% lower |
 
 ## Applications
 
@@ -67,7 +67,7 @@ Companies are developing bio-based TPA routes:
 - No separation required — chemically identical to fossil PET
 - Can be recycled indefinitely with maintained quality
 
-### Not Biodegradable
+### Not [Biodegradable](/glossary/biodegradable/)
 Bio-PET is **not biodegradable**. Like conventional PET, it persists in the environment and should be recycled.
 
 ## Key Brands and Initiatives
@@ -91,15 +91,15 @@ Yes. Bio-PET is chemically identical to conventional PET and can be recycled tog
 No. Bio-PET behaves exactly like conventional PET in the environment. Recycling is the appropriate end-of-life pathway.
 
 **What is PEF and how does it relate to PET?**
-[PEF](/glossary/bioplastics/) (polyethylene furanoate) is a novel bioplastic that can replace PET in many applications. It offers superior barrier properties and can be 100% bio-based. Avantium is building the first commercial PEF plant.
+[PEF](/glossary/[bioplastics](/glossary/bioplastics/)/) (polyethylene furanoate) is a novel bioplastic that can replace PET in many applications. It offers superior barrier properties and can be 100% bio-based. Avantium is building the first commercial PEF plant.
 
 **Why isn't all PET bio-based yet?**
 The terephthalic acid component (70% of PET) has no commercially scalable bio-source yet. Bio-EG is commercially mature; bio-TPA remains in development.
 
 ## Related Terms
 
-- [Bio-PE](/glossary/bio-pe/) — Bio-based polyethylene, fully bio-based and commercially mature
+- [[Bio-PE](/glossary/bio-pe/)](/glossary/bio-pe/) — Bio-based polyethylene, fully bio-based and commercially mature
 - [Bioplastics](/glossary/bioplastics/) — The overarching category
-- [Drop-in Bioplastic](/glossary/drop-in-bioplastic/) — Bio-PET as a drop-in PET replacement
-- [PLA](/glossary/pla/) — A fully bio-based alternative to PET for some applications
-- [Circular Economy](/glossary/circular-economy/) — Recycling-focused end-of-life framework
+- [[Drop-in Bioplastic](/glossary/drop-in-bioplastic/)](/glossary/drop-in-bioplastic/) — Bio-PET as a drop-in PET replacement
+- [[PLA](/glossary/pla/)](/glossary/pla/) — A fully bio-based alternative to PET for some applications
+- [[Circular Economy](/glossary/circular-economy/)](/glossary/circular-economy/) — Recycling-focused end-of-life framework

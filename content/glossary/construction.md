@@ -46,7 +46,7 @@ standards:
 ---
 ## Overview
 
-Bioplastics in building materials: insulation foams (PHA, PLA), piping (Bio-PE), composites (natural fiber reinforced), coatings, adhesives. Driven by green building certifications (LEED, BREEAM, DGNB) and embodied carbon reduction. Still early stage vs packaging/automotive.
+[Bioplastics](/glossary/bioplastics/) in building materials: insulation foams ([PHA](/glossary/pha/), [PLA](/glossary/pla/)), piping ([Bio-PE](/glossary/bio-pe/)), composites (natural fiber reinforced), coatings, adhesives. Driven by green building certifications (LEED, BREEAM, DGNB) and embodied carbon reduction. Still early stage vs packaging/automotive.
 
 ## Key Concepts
 

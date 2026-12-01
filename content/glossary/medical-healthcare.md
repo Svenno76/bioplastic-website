@@ -44,17 +44,17 @@ standards:
 ---
 ## Overview
 
-Biodegradable polymers for sutures, implants, drug delivery, tissue engineering. PLA, PGA, PLGA, PCL, PHA offer biocompatibility and tunable degradation. FDA Class VI, USP Class VI, ISO 10993 biocompatibility required. High-value, low-volume segment.
+[Biodegradable](/glossary/biodegradable/) polymers for sutures, implants, drug delivery, tissue engineering. [PLA](/glossary/pla/), PGA, PLGA, [PCL](/glossary/pcl/), [PHA](/glossary/pha/) offer biocompatibility and tunable degradation. FDA Class VI, USP Class VI, ISO 10993 biocompatibility required. High-value, low-volume segment.
 
 ## Key Concepts
 
-Medical bioplastics enable resorbable implants and controlled drug delivery — high value, strict biocompatibility requirements.
+Medical [bioplastics](/glossary/bioplastics/) enable resorbable implants and controlled drug delivery — high value, strict biocompatibility requirements.
 
 ## Industry Landscape
 
 ### Major Companies & Projects
 
-Corbion, Evonik, DSM, KLS Martin, Zimmer Biomet, DePuy Synthes, Bioretec, Poly-Med, Bezwada Biomedical are actively developing medical & healthcare applications technologies and applications.
+Corbion, [Evonik](/glossary/evonik/), DSM, KLS Martin, Zimmer Biomet, DePuy Synthes, Bioretec, Poly-Med, Bezwada Biomedical are actively developing medical & healthcare applications technologies and applications.
 
 ## Applications
 

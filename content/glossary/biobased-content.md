@@ -36,7 +36,7 @@ standards:
 ---
 ## Overview
 
-Fraction of carbon in a material derived from biomass vs. fossil sources, measured via ¹⁴C analysis (ASTM D6866 / ISO 16620). Distinct from biodegradability — drop-in bioplastics (Bio-PE, Bio-PET) have high bio-based content but are not biodegradable.
+Fraction of carbon in a material derived from biomass vs. fossil sources, measured via ¹⁴C analysis (ASTM D6866 / ISO 16620). Distinct from biodegradability — drop-in [bioplastics](/glossary/bioplastics/) ([Bio-PE](/glossary/bio-pe/), [Bio-[PET](/glossary/pet/)](/glossary/bio-pet/)) have high [bio-based](/glossary/bio-based/) content but are not [biodegradable](/glossary/biodegradable/).
 
 ## Key Concepts
 
@@ -50,7 +50,7 @@ Beta Analytic, TÜV Austria, DIN CERTCO, Vinçotte, SGS, Intertek are actively d
 
 ## Applications
 
-Bio-based product labeling, USDA BioPreferred, Green procurement, Carbon footprint reduction claims
+Bio-based product labeling, USDA BioPreferred, Green procurement, [Carbon footprint](/glossary/carbon-footprint/) reduction claims
 
 ## Standards & Certifications
 

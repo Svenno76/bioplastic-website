@@ -10,7 +10,7 @@ sitemap:
 
 ## Why Composting Infrastructure Matters
 
-Compostable bioplastics only deliver their environmental promise when they reach **appropriate composting facilities**. Without industrial composting infrastructure, a certified compostable bag in a landfill is no better than a conventional plastic bag.
+[Compostable](/glossary/compostable/) [bioplastics](/glossary/bioplastics/) only deliver their environmental promise when they reach **appropriate composting facilities**. Without industrial composting infrastructure, a certified compostable bag in a landfill is no better than a conventional plastic bag.
 
 The composting infrastructure gap is the **single biggest barrier** to realizing the benefits of compostable materials globally.
 
@@ -46,7 +46,7 @@ Small-scale systems for household use:
 
 ## The Composting Process
 
-### Step 1: Feedstock Preparation
+### Step 1: [Feedstock](/glossary/feedstock/) Preparation
 Organic waste (food scraps, garden waste, compostable packaging) is collected, sorted, and shredded.
 
 ### Step 2: Active Composting (3–6 weeks)
@@ -62,7 +62,7 @@ Final compost is screened to remove particles >2mm (including any incompletely d
 
 | Region | Industrial Capacity | Key Standard | Organic Waste Collection |
 |--------|-------------------|--------------|------------------------|
-| European Union | Extensive (~3,500 facilities) | EN 13432 | Mandatory in many countries |
+| European Union | Extensive (~3,500 facilities) | [EN 13432](/glossary/en-13432/) | Mandatory in many countries |
 | United States | Growing (~5,000 facilities) | ASTM D6400 | ~20% of municipalities |
 | China | Rapidly expanding | GB/T standards | Developing programs |
 | India | Limited industrial | IS 17088 | Minimal municipal collection |
@@ -74,7 +74,7 @@ Final compost is screened to remove particles >2mm (including any incompletely d
 | Contamination Source | Impact | Mitigation |
 |---------------------|--------|------------|
 | Non-compostable plastics in compost batches | Reduces compost quality; fragments persist | Better labelling; NIR sorting at facilities |
-| Compostable plastics in recycling streams | Compromises PET and PE recyclate quality | Consumer education; separate collection |
+| Compostable plastics in recycling streams | Compromises [PET](/glossary/pet/) and PE recyclate quality | Consumer education; separate collection |
 | Heavy metals | Accumulates in compost; soil contamination | Limits in EN 13432; testing requirements |
 | PFAS and persistent chemicals | Long-term soil and water contamination | Regulatory pressure to eliminate |
 
@@ -84,7 +84,7 @@ Final compost is screened to remove particles >2mm (including any incompletely d
 An estimated 15,000–20,000 industrial composting facilities operate worldwide, with the majority in Europe and North America.
 
 **Can compostable bioplastics be processed in anaerobic digestion facilities?**
-Yes. Many anaerobic digestion plants accept compostable bioplastics alongside food waste. PHA and starch-based materials break down well; PLA requires longer retention times.
+Yes. Many anaerobic digestion plants accept compostable bioplastics alongside food waste. [PHA](/glossary/pha/) and starch-based materials break down well; [PLA](/glossary/pla/) requires longer retention times.
 
 **Why don't more municipalities collect organic waste?**
 Cost and logistics. Organic waste collection requires additional bins, trucks, and processing capacity. EU regulations are driving mandatory collection by 2025–2030.
@@ -104,6 +104,6 @@ The EU's Waste Framework Directive requires separate biowaste collection, drivin
 ## Related Terms
 
 - [Compostable](/glossary/compostable/) — The material property that depends on this infrastructure
-- [Biodegradable](/glossary/biodegradable/) — The broader decomposition concept
+- [[Biodegradable](/glossary/biodegradable/)](/glossary/biodegradable/) — The broader decomposition concept
 - [EN 13432](/glossary/en-13432/) — The standard defining compostable material requirements
-- [Circular Economy](/glossary/circular-economy/) — The framework integrating composting into material flows
+- [[Circular Economy](/glossary/circular-economy/)](/glossary/circular-economy/) — The framework integrating composting into material flows

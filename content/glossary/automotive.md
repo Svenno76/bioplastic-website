@@ -46,7 +46,7 @@ standards:
 ---
 ## Overview
 
-Growing bioplastics segment for interior parts (seat foams, dashboards, door panels), under-hood components, and structural elements. Driven by OEM sustainability targets, recycled content mandates, and weight reduction for EV range. Key materials: Bio-PA, Bio-PP, PLA blends, PHA.
+Growing [bioplastics](/glossary/bioplastics/) segment for interior parts (seat foams, dashboards, door panels), under-hood components, and structural elements. Driven by OEM sustainability targets, [recycled content](/glossary/recycled-content/) mandates, and weight reduction for EV range. Key materials: Bio-PA, [Bio-PP](/glossary/bio-pp/), [PLA](/glossary/pla/) blends, [PHA](/glossary/pha/).
 
 ## Key Concepts
 
@@ -64,11 +64,11 @@ Seat foams, Dashboard components, Door panels, Under-hood parts, Structural comp
 
 ## Standards & Certifications
 
-ISO 14021, ISO 14040, ELV Directive, PPWR (future)
+ISO 14021, ISO 14040, ELV Directive, [PPWR](/glossary/ppwr-packaging-waste-regulation/) (future)
 
 ## Related Terms
 
-bio-pp, bio-pet, pla, drop-in-bioplastic, mass-balance-approach, carbon-footprint
+bio-pp, [bio-[pet](/glossary/pet/)](/glossary/bio-pet/), pla, drop-in-bioplastic, mass-balance-approach, carbon-footprint
 
 ## Further Reading
 

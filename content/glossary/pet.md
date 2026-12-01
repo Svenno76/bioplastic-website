@@ -27,17 +27,17 @@ Both monomers are today overwhelmingly fossil-derived (PTA from paraxylene, MEG 
 - **Textiles** — polyester fiber is the world's most-produced synthetic fiber.
 - **Engineering plastics** — glass-filled PET grades for automotive and electrical parts.
 
-## Bio-Based and Recycled PET
+## [Bio-Based](/glossary/bio-based/) and Recycled PET
 
-Three sustainable variants matter in the bioplastics context:
+Three sustainable variants matter in the [bioplastics](/glossary/bioplastics/) context:
 
-- **Bio-PET (partially bio-based)** — replaces fossil MEG with plant-derived MEG (30% bio-based carbon), or, in fully bio-based routes under development, also fossil PTA with bio-based paraxylene. See [bio-PET](/glossary/bio-pet/).
-- **rPET (mechanically recycled)** — post-consumer bottles are collected, sorted, washed, and re-granulated; rPET is the most established recycled plastic in food contact. See [rPET](/glossary/rpet-recycled-pet/).
-- **PEF (the furan alternative)** — polyethylene furanoate replaces PET's benzene ring with a plant-derived furan ring, delivering substantially better barrier properties. It is chemically similar enough to be recyclable in the PET stream. See [PEF](/glossary/pef/).
+- **[Bio-PET](/glossary/bio-pet/) (partially bio-based)** — replaces fossil MEG with plant-derived MEG (30% bio-based carbon), or, in fully bio-based routes under development, also fossil PTA with bio-based paraxylene. See [bio-PET](/glossary/bio-pet/).
+- **[rPET](/glossary/rpet-recycled-pet/) (mechanically recycled)** — post-consumer bottles are collected, sorted, washed, and re-granulated; rPET is the most established recycled plastic in food contact. See [rPET](/glossary/rpet-recycled-pet/).
+- **[PEF](/glossary/pef/) (the furan alternative)** — polyethylene furanoate replaces PET's benzene ring with a plant-derived furan ring, delivering substantially better barrier properties. It is chemically similar enough to be recyclable in the PET stream. See [PEF](/glossary/pef/).
 
 ## Recycling and End-of-Life
 
-PET is the most successfully recycled commodity plastic, with well-established bottle deposit and collection systems in many regions. It can be mechanically recycled several times; chemical recycling (glycolysis, methanolysis, enzymatic hydrolysis) is being commercialized to recycle colored, multilayer, and fiber-grade PET that mechanical recycling cannot handle. Under the EU's Packaging and Packaging Waste Regulation, PET beverage bottles must contain at least 25% recycled content from 2025 and 30% from 2030.
+PET is the most successfully recycled commodity plastic, with well-established bottle deposit and collection systems in many regions. It can be mechanically recycled several times; [chemical recycling](/glossary/chemical-recycling/) (glycolysis, methanolysis, enzymatic hydrolysis) is being commercialized to recycle colored, multilayer, and fiber-grade PET that mechanical recycling cannot handle. Under the EU's Packaging and Packaging Waste Regulation, PET beverage bottles must contain at least 25% [recycled content](/glossary/recycled-content/) from 2025 and 30% from 2030.
 
 ## Related Terms
 
@@ -45,4 +45,4 @@ PET is the most successfully recycled commodity plastic, with well-established b
 - [PEF](/glossary/pef/) — the 100% bio-based polyester alternative
 - [rPET](/glossary/rpet-recycled-pet/) — mechanically recycled PET
 - [Recycled content](/glossary/recycled-content/) — the regulatory driver
-- [FDCA](/glossary/fdca/) — PEF's bio-based building block
+- [[FDCA](/glossary/fdca/)](/glossary/fdca/) — PEF's bio-based building block

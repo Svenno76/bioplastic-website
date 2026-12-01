@@ -47,7 +47,7 @@ standards:
 ---
 ## Overview
 
-Non-food plant biomass (agricultural residues, forestry residues, energy crops) composed of cellulose, hemicellulose, and lignin. Key 2G feedstock for bio-based chemicals, fuels, and materials. Avoids food vs fuel conflict. Pretreatment is key technical challenge. Includes corn stover, wheat straw, sugarcane bagasse, wood chips, miscanthus, switchgrass.
+Non-food plant biomass (agricultural residues, forestry residues, energy crops) composed of cellulose, hemicellulose, and lignin. Key 2G [feedstock](/glossary/feedstock/) for [bio-based](/glossary/bio-based/) chemicals, fuels, and materials. Avoids food vs fuel conflict. Pretreatment is key technical challenge. Includes corn stover, wheat straw, sugarcane bagasse, wood chips, miscanthus, switchgrass.
 
 ## Key Concepts
 
@@ -69,10 +69,10 @@ RSB, ISCC, FSC, PEFC, SBP
 
 ## Related Terms
 
-biorefinery, fermentation, sugarcane, corn, hydrothermal-liquefaction, thermochemical-liquefaction, pretreatment
+[biorefinery](/glossary/biorefinery/), [fermentation](/glossary/fermentation/), sugarcane, corn, hydrothermal-liquefaction, thermochemical-liquefaction, pretreatment
 
 ## Further Reading
 
-- Industry reports from Nova-Institute, European Bioplastics, ISCC
+- Industry reports from Nova-Institute, European [Bioplastics](/glossary/bioplastics/), ISCC
 - Peer-reviewed literature in Green Chemistry, ACS Sustainable Chemistry & Engineering
 - Regulatory updates from EU Commission, USDA BioPreferred, FDA

@@ -13,19 +13,19 @@ standards: ["ASTM D6400", "ISO 14855", "FDA approved for medical use"]
 
 ## What Is PCL?
 
-Polycaprolactone (PCL) is a synthetic biodegradable polyester distinguished by its exceptionally low melting point, extreme flexibility, and outstanding compatibility with other polymers. While produced from petroleum in its conventional form, bio-based PCL routes are emerging.
+Polycaprolactone (PCL) is a synthetic [biodegradable](/glossary/biodegradable/) polyester distinguished by its exceptionally low melting point, extreme flexibility, and outstanding compatibility with other polymers. While produced from petroleum in its conventional form, [bio-based](/glossary/bio-based/) PCL routes are emerging.
 
 PCL's unique combination of properties — especially its **58–60°C melting point** and **FDA approval for medical use** — makes it irreplaceable in medical devices, drug delivery, and biomedical 3D printing.
 
 ## Key Properties
 
-| Property | PCL | PLA | PHA |
+| Property | PCL | [PLA](/glossary/pla/) | [PHA](/glossary/pha/) |
 |----------|-----|-----|-----|
 | Melting point | 58–60°C | 150–180°C | 150–180°C |
 | Elongation at break | 400–900% | 3–8% | 5–50% |
 | Tensile strength | 10–25 MPa | 50–70 MPa | 20–40 MPa |
 | Biocompatibility | Excellent (FDA) | Good | Excellent |
-| Compostable | Yes (6–12 months) | Yes (90–180 days) | Yes (60–90 days) |
+| [Compostable](/glossary/compostable/) | Yes (6–12 months) | Yes (90–180 days) | Yes (60–90 days) |
 
 ## Primary Applications
 
@@ -47,7 +47,7 @@ PCL's unique combination of properties — especially its **58–60°C melting p
 
 ### Polymer Blending
 - Flexibility modifier for brittle PLA
-- Impact modifier for rigid bioplastics
+- Impact modifier for rigid [bioplastics](/glossary/bioplastics/)
 - Compatibiliser in immiscible polymer blends
 
 ## Frequently Asked Questions
@@ -56,7 +56,7 @@ PCL's unique combination of properties — especially its **58–60°C melting p
 Yes. PCL biodegrades over 6–24 months in soil and industrial compost. Slower than PLA in compost but reliable across diverse environments.
 
 **Is PCL made from petroleum?**
-Conventionally yes. Bio-based routes from fermentation-derived caprolactone are under development and approaching commercial production.
+Conventionally yes. Bio-based routes from [fermentation](/glossary/fermentation/)-derived caprolactone are under development and approaching commercial production.
 
 **Why is PCL ideal for medical devices?**
 It has FDA approval, excellent biocompatibility, non-toxic degradation products (hydroxycaproic acid), and its degradation rate can be tuned from months to 2+ years through molecular weight selection and blending.
@@ -71,5 +71,5 @@ Low mechanical strength and low heat resistance (softens at body temperature) ma
 
 - [PLA](/glossary/pla/) — The most widely used bioplastic; PCL is commonly blended with PLA to improve flexibility
 - [PHA](/glossary/pha/) — A biodegradable polymer with broader environmental degradation than PCL
-- [Bioplastic Blends](/glossary/bioplastic-blends/) — PCL's primary role as a blending component
+- [[Bioplastic Blends](/glossary/bioplastic-blends/)](/glossary/bioplastic-blends/) — PCL's primary role as a blending component
 - [Biodegradable](/glossary/biodegradable/) — The property PCL shares with other compostable bioplastics

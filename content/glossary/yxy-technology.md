@@ -14,15 +14,15 @@ summary: "Avantium's proprietary catalytic process for converting plant-based su
 
 ## Overview
 
-**YXY® Technology** is Avantium's patented catalytic process for producing **FDCA (2,5-furandicarboxylic acid)** from plant-based sugars. FDCA is the key monomer building block for **PEF (polyethylene furanoate)** — Avantium's flagship biopolymer marketed under the **releaf®** brand.
+**YXY® Technology** is [Avantium](/glossary/avantium/)'s patented catalytic process for producing **[FDCA](/glossary/fdca/) (2,5-furandicarboxylic acid)** from plant-based sugars. FDCA is the key monomer building block for **[PEF](/glossary/pef/) (polyethylene furanoate)** — Avantium's flagship biopolymer marketed under the **[[releaf](/glossary/releaf/)®](/glossary/releaf/)** brand.
 
 The technology name derives from the chemical transformation: **Xylose → (Y) → FDCA** (where Y represents the catalytic conversion steps).
 
 ## Process Chemistry
 
-### Feedstock
+### [Feedstock](/glossary/feedstock/)
 - **Primary**: Fructose from starch crops (corn, wheat, potatoes)
-- **Future**: 2nd-generation sugars from lignocellulosic biomass (agricultural residues, forestry waste)
+- **Future**: 2nd-generation sugars from [lignocellulosic biomass](/glossary/lignocellulosic-biomass/) (agricultural residues, forestry waste)
 - **Sustainability**: Renewable, non-food competing feedstocks under development
 
 ### Reaction Steps
@@ -64,13 +64,13 @@ The technology name derives from the chemical transformation: **Xylose → (Y) �
 | **Selectivity** | >90% to FDCA | ~65-75% to TPA |
 | **Energy** | Lower temperature | High-temp oxidation |
 | **Byproducts** | Minimal | Significant |
-| **Carbon footprint** | ~70% lower | Baseline |
+| **[Carbon footprint](/glossary/carbon-footprint/)** | ~70% lower | Baseline |
 
 ## Applications Enabled
 
 YXY® Technology enables production of:
 1. **FDCA** — Monomer for PEF (polyethylene furanoate)
-2. **PEF (releaf®)** — 100% bio-based PET alternative with superior barriers
+2. **PEF (releaf®)** — 100% [bio-based](/glossary/bio-based/) [PET](/glossary/pet/) alternative with superior barriers
 3. **Polyesters** — PBF, PTF, and other furanic polyesters
 4. **Coatings & Resins** — Furanic building blocks for specialty applications
 5. **Plasticizers** — Bio-based alternatives to phthalates
@@ -90,14 +90,14 @@ YXY® Technology enables production of:
 
 ### Circularity
 - **FDCA/PEF recyclable** in existing PET streams (RecyClass validated)
-- **Chemical recycling** feasible via depolymerization
+- **[Chemical recycling](/glossary/chemical-recycling/)** feasible via [depolymerization](/glossary/depolymerization/)
 - **No persistent microplastics** — designed for recycling
 
 ## Related Terms
 
 - [Avantium](/companies/avantium/) — Developer and commercializer
 - [FDCA](/glossary/fdca/) — Monomer produced by YXY®
-- [PEF](/glossary/bioplastics/) — Polymer made from FDCA
+- [PEF](/glossary/[bioplastics](/glossary/bioplastics/)/) — Polymer made from FDCA
 - [releaf®](/companies/releaf/) — Commercial brand for PEF
 - [Bioplastics](/glossary/bioplastics/) — Material category
 - [Catalytic Process](/glossary/chemical-recycling/) — Process type

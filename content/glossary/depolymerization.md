@@ -35,7 +35,7 @@ standards:
 ---
 ## Overview
 
-Chemical recycling process that breaks polymers back into their original monomers through solvolysis (glycolysis, methanolysis, hydrolysis) or enzymatic action. Enables true circularity for condensation polymers like PET, PA, and PU.
+[Chemical recycling](/glossary/chemical-recycling/) process that breaks polymers back into their original monomers through solvolysis (glycolysis, methanolysis, hydrolysis) or enzymatic action. Enables true circularity for condensation polymers like [PET](/glossary/pet/), PA, and PU.
 
 ## Key Concepts
 
@@ -53,14 +53,14 @@ PET bottles, Polyester textiles, Polyamides, Polyurethanes
 
 ## Standards & Certifications
 
-ISCC PLUS, RSB, FDA Food Contact
+[ISCC PLUS](/glossary/iscc-plus/), RSB, FDA Food Contact
 
 ## Related Terms
 
-chemical-recycling, enzymatic-recycling, circular-economy, bio-pet
+chemical-recycling, enzymatic-recycling, circular-economy, [bio-pet](/glossary/bio-pet/)
 
 ## Further Reading
 
-- Industry reports from Nova-Institute, European Bioplastics, ISCC
+- Industry reports from Nova-Institute, European [Bioplastics](/glossary/bioplastics/), ISCC
 - Peer-reviewed literature in Green Chemistry, ACS Sustainable Chemistry & Engineering
 - Regulatory updates from EU Commission, USDA BioPreferred, FDA
