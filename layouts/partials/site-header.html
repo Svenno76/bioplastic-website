@@ -1,7 +1,7 @@
 <header class="site-header" style="background: #fcfcfa !important; border-bottom: 1px solid #dfe8df !important; box-shadow: none !important;">
   <div class="site-branding">
-    <a href="/" class="site-title" style="color: #102f28 !important;">
-      Bioplastics Portal
+    <a href="/" class="site-title" style="color: #102f28 !important;"{{ if eq .Kind "home" }} aria-current="page"{{ end }}>
+      {{ if eq .Kind "home" }}<h1 class="site-title-text">Bioplastics Portal</h1>{{ else }}<span class="site-title-text">Bioplastics Portal</span>{{ end }}
     </a>
     <button class="hamburger-menu" aria-label="Toggle navigation menu" onclick="toggleMobileMenu()">
       <span></span>
