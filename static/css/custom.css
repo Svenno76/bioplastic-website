@@ -255,6 +255,19 @@ a.cta-button:hover {
   transform: none;
 }
 
+/* h1 wordmark inside fixed header: kill inherited heading margins/size so it
+   renders like the old span and cannot overflow above the fixed header box */
+.site-title h1.site-title-text,
+h1.site-title-text {
+  margin: 0 !important;
+  padding: 0;
+  font-size: 1.7rem !important;
+  font-weight: 700 !important;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--color-ink-deep) !important;
+}
+
 /* Navigation: BPN pill style */
 .site-navigation {
   display: flex;
