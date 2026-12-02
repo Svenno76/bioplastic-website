@@ -66,9 +66,12 @@
       <div class="bpp-news-main">
 
     <!-- Posts Counter -->
-    <div id="posts-counter" style="margin-bottom: 1.5rem; padding: 0.25rem 0; color: var(--color-text-muted); font-size: 0.9rem;">
+    <div id="posts-counter" style="margin-bottom: 0.75rem; padding: 0.25rem 0; color: var(--color-text-muted); font-size: 0.9rem;">
       <span id="visible-count" style="font-weight: 600; color: var(--color-ink);">{{ len $regular }}</span> of <span id="total-count" style="font-weight: 600; color: var(--color-ink);">{{ len $regular }}</span> posts
     </div>
+
+    <!-- "Showing:" active-filter line (hidden until a filter is set) -->
+    <div id="showing-line" style="display: none; align-items: center; gap: 0.5rem; margin-bottom: 1rem;"></div>
 
     <!-- News List Grid — ALL posts rendered up-front, cards carry their full text for client-side search -->
     <div class="news-list" id="news-list">
@@ -223,22 +226,37 @@ function applyFilters() {
   // Update counter and status
   visibleCount.textContent = filteredCards.length;
 
-  if (filterStatus) {
-    let statusText = [];
-    if (currentCompanyFilter !== 'all') {
-      statusText.push(`Company: "${currentCompanyFilter}"`);
-    }
+  // "Showing:" line above the grid (visible only when a filter is active)
+  const showingLine = document.getElementById('showing-line');
+  if (showingLine) {
+    let parts = [];
     if (currentCategoryFilter !== 'all') {
-      statusText.push(`Category: "${currentCategoryFilter}"`);
+      parts.push({ label: 'Showing: ' + (currentCategoryFilter.charAt(0).toUpperCase() + currentCategoryFilter.slice(1)), type: 'category' });
     }
-    if (currentCompanyTypeFilter !== 'all') {
-      statusText.push(`Type: "${currentCompanyTypeFilter}"`);
+    if (currentCompanyFilter !== 'all') {
+      parts.push({ label: 'Showing: Company "' + currentCompanyFilter + '"', type: 'company' });
     }
-    filterStatus.textContent = statusText.length === 0 ? 'All categories' : statusText.join(' + ');
+    if (parts.length > 0) {
+      showingLine.innerHTML = parts.map(p =>
+        '<span class="bpp-showing-part">' + p.label +
+        ' <button type="button" class="bpp-showing-clear" aria-label="Clear filter" onclick="clearFilter(\'' + p.type + '\')">✕</button></span>'
+      ).join(' ');
+      showingLine.style.display = 'flex';
+    } else {
+      showingLine.style.display = 'none';
+    }
   }
 
   // Show/hide no results
   noResults.style.display = filteredCards.length === 0 ? 'block' : 'none';
+}
+
+function clearFilter(type) {
+  if (type === 'category') { currentCategoryFilter = 'all'; }
+  if (type === 'company') { currentCompanyFilter = 'all'; }
+  if (type === 'company_type') { currentCompanyTypeFilter = 'all'; }
+  currentPage = 1;
+  applyFilters();
 }
 
 function renderPage() {

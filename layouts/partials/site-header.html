@@ -13,8 +13,58 @@
         <a href="{{ .URL }}" style="color: #184e3b !important;">{{ .Name }}</a>
       {{ end }}
     </nav>
+    <div class="bpp-header-search">
+      <input type="search" id="bpp-site-search" placeholder="Search the portal..."
+             autocomplete="off" aria-label="Search the portal"
+             oninput="bppSearchInput(this.value)">
+      <div id="bpp-search-results" class="bpp-search-results" style="display: none;"></div>
+    </div>
   </div>
 </header>
+
+<script>
+  let bppSearchTimer = null;
+  let bppSearchIndex = null;
+
+  function bppSearchInput(q) {
+    clearTimeout(bppSearchTimer);
+    const box = document.getElementById('bpp-search-results');
+    if (q.trim().length < 2) { box.style.display = 'none'; return; }
+    bppSearchTimer = setTimeout(() => bppSearch(q.trim(), box), 220);
+  }
+
+  function bppSearch(q, box) {
+    if (!bppSearchIndex) {
+      fetch('/index.json').then(r => r.json()).then(data => {
+        bppSearchIndex = data;
+        bppSearch(q, box);
+      });
+      return;
+    }
+    const needle = q.toLowerCase();
+    const hits = bppSearchIndex.filter(p =>
+      (p.title && p.title.toLowerCase().includes(needle)) ||
+      (p.summary && p.summary.toLowerCase().includes(needle))
+    ).slice(0, 8);
+    if (hits.length === 0) {
+      box.innerHTML = '<div class="bpp-search-none">No results for "' + q + '"</div>';
+    } else {
+      box.innerHTML = hits.map(h =>
+        '<a class="bpp-search-hit" href="' + h.url + '">' +
+        '<span class="bpp-search-hit-section">' + (h.section || '') + '</span>' +
+        '<span class="bpp-search-hit-title">' + h.title + '</span></a>'
+      ).join('');
+    }
+    box.style.display = 'block';
+  }
+
+  // Close on outside click
+  document.addEventListener('click', (e) => {
+    const wrap = document.querySelector('.bpp-header-search');
+    const box = document.getElementById('bpp-search-results');
+    if (wrap && box && !wrap.contains(e.target)) { box.style.display = 'none'; }
+  });
+</script>
 
 <script>
   function toggleMobileMenu() {

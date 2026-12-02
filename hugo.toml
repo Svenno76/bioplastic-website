@@ -68,3 +68,7 @@ ignoreFiles = ["^database/"]
    name = "About"
    url = "/about/"
    weight = 60
+
+# Site-wide search index (header search) - /index.json via built-in JSON output
+[outputs]
+  home = ["HTML", "JSON"]
