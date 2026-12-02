@@ -61,7 +61,6 @@
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Green Consumer Goods)\b` `$1<a href="/glossary/consumer-goods/" class="glossary-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Product Carbon Footprint \(PCF\))\b` `$1<a href="/glossary/carbon-footprint/" class="glossary-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Carbon Footprint)\b` `$1<a href="/glossary/carbon-footprint/" class="glossary-link">$2</a>` | safeHTML }}
-{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Carbon Footprint)\b` `$1<a href="/glossary/carbon-footprint/" class="glossary-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(GHG Emissions)\b` `$1<a href="/glossary/carbon-footprint/" class="glossary-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(FDCA \(Furandicarboxylic Acid\))\b` `$1<a href="/glossary/fdca/" class="glossary-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Molecular Recycling)\b` `$1<a href="/glossary/depolymerization/" class="glossary-link">$2</a>` | safeHTML }}
@@ -71,7 +70,6 @@
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Bio-Based Aniline)\b` `$1<a href="/glossary/bio-based-aniline/" class="glossary-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Thermochemical Liquefaction)\b` `$1<a href="/glossary/thermochemical-liquefaction/" class="glossary-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Feedstock Recycling)\b` `$1<a href="/glossary/chemical-recycling/" class="glossary-link">$2</a>` | safeHTML }}
-{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Molecular Recycling)\b` `$1<a href="/glossary/chemical-recycling/" class="glossary-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Chemical Recycling)\b` `$1<a href="/glossary/chemical-recycling/" class="glossary-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Advanced Recycling)\b` `$1<a href="/glossary/chemical-recycling/" class="glossary-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(PLA \(Polylactic Acid\))\b` `$1<a href="/glossary/pla/" class="glossary-link">$2</a>` | safeHTML }}
@@ -136,18 +134,19 @@
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Bioplastics)\b` `$1<a href="/glossary/bioplastics/" class="glossary-link">$2</a>` | safeHTML }}
 
 {{/* ===== COMPANIES (longest first) ===== */}}
-{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Northeast Forestry University and Shenyang University of Chemical Technology)\b` `$1<a href="/companies/northeast-forestry-university-and-shenyang-university-of-chemical-technology/" class="company-link">$2</a>` | safeHTML }}
+{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Northeast Forestry University and Shenyang University of Chemical Technology)\b` `$1<a href="/companies/northeast-forestry-university/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Empa \(Swiss Federal Laboratories for Materials Science and Technology\))\b` `$1<a href="/companies/empa/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Stellenbosch University - Department of Chemistry and Polymer Science)\b` `$1<a href="/companies/stellenbosch-university-polymer-science/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(ISC3 \(International Sustainable Chemistry Collaborative Centre\))\b` `$1<a href="/companies/isc3/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(CSIR - Council for Scientific and Industrial Research)\b` `$1<a href="/companies/csir-south-africa/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Fraunhofer IPMS \(Institute for Photonic Microsystems\))\b` `$1<a href="/companies/fraunhofer-ipms/" class="company-link">$2</a>` | safeHTML }}
+{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Fraunhofer IPMS)\b` `$1<a href="/companies/fraunhofer-ipms/" class="company-link">$2</a>` | safeHTML }}
+{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Zeopore)\b` `$1<a href="/companies/zeopore/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Exxtend \(ExxonMobil Advanced Recycling Technology\))\b` `$1<a href="/companies/exxtend/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Centre for Science & Technology Innovations \(CSTI\))\b` `$1<a href="/companies/csti-nairobi/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(RIKEN Center for Emergent Matter Science \(CEMS\))\b` `$1<a href="/companies/riken-center-for-emergent-matter-science-cems/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(ERT Bioplastics \(Earth Renewable Technologies\))\b` `$1<a href="/companies/ert-earth-renewable-technologies/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(NTCP \(National Test Centre Circular Plastics\))\b` `$1<a href="/companies/ntcp-national-test-centre-circular-plastics/" class="company-link">$2</a>` | safeHTML }}
-{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Renaissance BioScience and Biome Bioplastics)\b` `$1<a href="/companies/renaissance-bioscience-and-biome-bioplastics/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Shenyang University of Chemical Technology)\b` `$1<a href="/companies/shenyang-university-of-chemical-technology/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Total Corbion PLA / TotalEnergies Corbion)\b` `$1<a href="/companies/total-corbion-pla/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Towards Chemical and Materials Consulting)\b` `$1<a href="/companies/eu-commission-towards-chemical-and-materials-consulting/" class="company-link">$2</a>` | safeHTML }}
@@ -162,14 +161,14 @@
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(European Bioplastics \(EUBP\))\b` `$1<a href="/companies/european-bioplastics-eubp/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Futamura Chemical Company)\b` `$1<a href="/companies/futamura/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(LyondellBasell Industries)\b` `$1<a href="/companies/lyondellbasell/" class="company-link">$2</a>` | safeHTML }}
-{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(The Pew Charitable Trusts)\b` `$1<a href="/companies/the-pew-charitable-trusts/" class="company-link">$2</a>` | safeHTML }}
+{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Pew Charitable Trusts)\b` `$1<a href="https://www.pewtrusts.org/" class="ext-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(ACI Compounding Solutions)\b` `$1<a href="/companies/aci-compounding-solutions/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Blue Ocean Closures \(BOC\))\b` `$1<a href="/companies/blue-ocean-closures-boc/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Jiangsu Supla Bioplastics)\b` `$1<a href="/companies/jiangsu-supla-bioplastics/" class="company-link">$2</a>` | safeHTML }}
-{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Copersucar International)\b` `$1<a href="/companies/copersucar-international/" class="company-link">$2</a>` | safeHTML }}
+{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Copersucar)\b` `$1<a href="/companies/copersucar-international/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Orinko Advanced Plastics)\b` `$1<a href="/companies/orinko-advanced-plastics/" class="company-link">$2</a>` | safeHTML }}
-{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Raizen Sugarcane Company)\b` `$1<a href="/companies/raizen-sugarcane-company/" class="company-link">$2</a>` | safeHTML }}
-{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Shine Bridge Global Inc\.)\b` `$1<a href="/companies/shine-bridge-global/" class="company-link">$2</a>` | safeHTML }}
+{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Raizen)\b` `$1<a href="/companies/raizen/" class="company-link">$2</a>` | safeHTML }}
+{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Shine Bridge Global Inc\.?)\b` `$1<a href="/companies/shine-bridge-global/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Aduro Clean Technologies)\b` `$1<a href="/companies/aduro-clean-technologies/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Eastman Chemical Company)\b` `$1<a href="/companies/eastman/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Asahi Kasei Corporation)\b` `$1<a href="/companies/asahi-kasei/" class="company-link">$2</a>` | safeHTML }}
@@ -229,7 +228,7 @@
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Roquette Frères)\b` `$1<a href="/companies/roquette-frères/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(PTT MCC Biochem)\b` `$1<a href="/companies/ptt-mcc-biochem/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(RWDC Industries)\b` `$1<a href="/companies/rwdc-industries/" class="company-link">$2</a>` | safeHTML }}
-{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(FKuR Kunststoff)\b` `$1<a href="/companies/fkur-kunststoff/" class="company-link">$2</a>` | safeHTML }}
+{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(FKuR Kunststoff)\b` `$1<a href="/companies/fkur-specialty/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(UCY Polymers CZ)\b` `$1<a href="/companies/ucy-polymers-cz/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Entec Polymers)\b` `$1<a href="/companies/entec-polymers/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Power2Polymers)\b` `$1<a href="/companies/power2polymers/" class="company-link">$2</a>` | safeHTML }}
@@ -256,7 +255,7 @@
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Carbon Cell)\b` `$1<a href="/companies/carbon-cell/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Teknor Apex)\b` `$1<a href="/companies/teknor-apex/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(BBCA Group)\b` `$1<a href="/companies/bbca-group/" class="company-link">$2</a>` | safeHTML }}
-{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Lenzing AG)\b` `$1<a href="/companies/lenzing-ag/" class="company-link">$2</a>` | safeHTML }}
+{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Lenzing AG)\b` `$1<a href="/companies/lenzing-group/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(ExxonMobil)\b` `$1<a href="/companies/exxonmobil/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Promateris)\b` `$1<a href="/companies/promateris/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Genomatica)\b` `$1<a href="/companies/genomatica/" class="company-link">$2</a>` | safeHTML }}
@@ -343,7 +342,7 @@
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(FKuR)\b` `$1<a href="/companies/fkur-specialty/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(TIPA)\b` `$1<a href="/companies/tipa/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(Sway)\b` `$1<a href="/companies/sway/" class="company-link">$2</a>` | safeHTML }}
-{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(UPM)\b` `$1<a href="/companies/upm/" class="company-link">$2</a>` | safeHTML }}
+{{ $content = $content | replaceRE `(^|[\s>])(?i)\b(UPM)\b` `$1<a href="/companies/upm-biochemicals/" class="company-link">$2</a>` | safeHTML }}
 {{ $content = $content | replaceRE `(^|[\s>])(?i)\b(C2C)\b` `$1<a href="/companies/c2c/" class="company-link">$2</a>` | safeHTML }}
 
 {{/* Output the processed content */}}

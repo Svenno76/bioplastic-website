@@ -183,7 +183,8 @@
   }
   {{ if .Params.certifications }},
   "hasCertification": [
-    {{ range $i, $cert := .Params.certifications }}
+    {{ $certs := cond (reflect.IsSlice .Params.certifications) .Params.certifications (slice .Params.certifications) }}
+    {{ range $i, $cert := $certs }}
     {{ if $i }},{{ end }}
     {
       "@type": "Certification",
