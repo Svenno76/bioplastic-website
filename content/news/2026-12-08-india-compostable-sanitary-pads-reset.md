@@ -3,7 +3,7 @@ title: "India's Sanitary Pad Industry Faces a Compostable Reset After Supreme Co
 date: 2026-12-08T16:30:00+01:00
 draft: false
 summary: "India's Supreme Court has replaced its order for oxo-biodegradable school pads with a mandate for compostable products certified to ISO 17088 and IS 5405 — a materials-engineering challenge for a hygiene industry built on polyethylene, polypropylene and superabsorbent polymers."
-tags: ["Compostable", "Sanitary Pads", "India", "ISO 17088", "IS 5405", "Regulation", "PLA", "PBAT", "Bio-SAP"]
+tags: ["Compostable", "PLA", "PBAT", "Bioplastics"]
 category: "Regulatory & Policy"
 company: ["HLL Lifecare", "Saathi"]
 source: "Supreme Court of India"
