@@ -40,7 +40,7 @@ The same week the market data landed, [European Bioplastics]({{< relref "/compan
 
 Three markers will tell us whether the 2031 projection is a forecast or an aspiration. First, whether the 80,000 tonnes of announced European PLA — the first firm European PLA production — actually reaches final investment decisions, given that the continent's last flagship PLA producer, [Corbion]({{< relref "/companies/corbion.md" >}}), walked away from the polymer business in early 2026. Second, whether European PHA additions hold their announced schedules; an eighteenfold increase has many steps where projects can stall. Third, whether EU policy converts the wake-up call into demand-side instruments before the next edition of this report — because capital, as the relocated bio-polyolefin projects already demonstrated, has other options.
 
-The 7.17 million tonne headline will be quoted all year. The 44 percent utilisation rate, the 31 percent Chinese overcapacity, and the relocated European projects are the numbers that actually describe the market. Read the fine print before you quote the headline.
+The 7.17 million tonne headline will be quoted all year. The 44 percent utilisation rate, the 31 percent Chinese overcapacity, and the relocated European projects are the numbers that actually describe the market.
 
 ---
 
