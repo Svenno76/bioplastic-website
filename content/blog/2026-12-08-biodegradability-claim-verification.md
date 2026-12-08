@@ -3,7 +3,7 @@ title: "How to Read a Biodegradability Claim (Before You Believe It)"
 date: 2026-12-08T22:00:00+01:00
 draft: false
 author: "Bioplastics Portal Editorial Team"
-summary: "A percentage without a curve, an environment without a standard, a certificate name without a scope: a new industry guide shows how weak biodegradability claims are built - and how to check one."
+summary: "Missing curves, missing controls, no named environment: what the new EUBP biodegradation guide teaches buyers to check before believing a claim."
 tags: ["Biodegradable", "Compostable", "EN 13432", "Microbial Degradation"]
 featured_image: "/images/blog/biodegradability-claim-hero.jpg"
 sitemap:
