@@ -2,18 +2,18 @@
 title: "EREMA VOLEX Degassing Cuts VOC Content in Recyclates by Up to 65 Percent"
 date: 2026-11-11T09:00:00+01:00
 draft: false
-summary: "A technical article in Plastics Insight details how EREMA's VOLEX degassing technology removes up to 65 percent of volatile organic compounds from post-consumer recyclates at unchanged throughput, opening premium thin-wall packaging and technical applications to recycled material."
+summary: "EREMA's VOLEX degassing technology removes up to 65 percent of volatile organic compounds from post-consumer recyclates at unchanged throughput, opening premium thin-wall packaging and technical applications to recycled material."
 tags: ["Recycled Content", "Circular Economy", "Packaging"]
 category: "Technology"
 company: ["EREMA"]
-source: "Plastics Insights / EREMA"
+source: "EREMA"
 source_url: "https://www.erema.com/en/public-relations-news/high-speed-degassing-for-premium-recyclates--3276/"
 featured_image: "/images/news/erema-volex-high-speed-degassing.jpg"
 sitemap:
   priority: 0.7
 ---
 
-EREMA's VOLEX degassing technology reduces the content of volatile organic compounds in recyclates by up to 65 percent, depending on the material stream, while holding throughput constant. The figures come from a technical article published in the November 2026 issue of the trade magazine Plastics Insight and written by Sophie Pachner, who heads the development and innovation team at the Austrian plastics recycling machinery maker.
+EREMA's VOLEX degassing technology reduces the content of volatile organic compounds in recyclates by up to 65 percent, depending on the material stream, while holding throughput constant. The figures come from a technical article by Sophie Pachner, who heads the development and innovation team at the Austrian plastics recycling machinery maker, published in the company's newsroom.
 
 ## Regulation pushes quality up
 
