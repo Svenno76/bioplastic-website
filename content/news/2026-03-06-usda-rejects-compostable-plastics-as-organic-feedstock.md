@@ -17,7 +17,7 @@ company:
 company_type:
 - Testing / Certification Company
 - Bioplastic Producer
-source: Bioplastics News
+source: USDA
 ---
 
 

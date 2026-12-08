@@ -13,7 +13,7 @@ company:
 - Technip Energies
 - Ecovyst
 company_type: Technology Company
-source: World Bio Market Insights
+source: Technip Energies
 ---
 
 

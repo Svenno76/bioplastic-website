@@ -14,7 +14,7 @@ company:
 company_type:
 - Bioplastic Producer
 - Technology Company
-source: World Bio Market Insights
+source: ZymoChem
 ---
 
 

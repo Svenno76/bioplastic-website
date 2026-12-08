@@ -14,7 +14,7 @@ company:
 company_type:
 - Technology Company
 - Additive Producer
-source: PR Newswire
+source: "Avid Organics"
 ---
 
 

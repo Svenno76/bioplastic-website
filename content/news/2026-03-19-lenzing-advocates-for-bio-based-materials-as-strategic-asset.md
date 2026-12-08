@@ -15,7 +15,7 @@ company:
 - Lenzing
 company_type:
 - Bioplastic Producer
-source: World Bio Market Insights
+source: Lenzing
 ---
 
 

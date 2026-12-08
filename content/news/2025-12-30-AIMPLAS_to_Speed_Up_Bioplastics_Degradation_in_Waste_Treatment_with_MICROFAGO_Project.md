@@ -17,7 +17,7 @@ company:
 - Evolving Therapeutics
 - Girsa
 company_type: Research Institute
-source: World Bio Market Insights
+source: AIMPLAS
 contact: None
 ---
 

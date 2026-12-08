@@ -7,8 +7,8 @@ tags: ["Bio-based"]
 
 category: Technology
 company: ["Covestro"]
-source: "Covestro / FAPU"
-source_url: "https://www.fapu.de/en/2026/06/covestro-takes-bio-based-aniline-production-process-to-next-level-as-eu-funded-project-kicks-off/"
+source: "Covestro"
+source_url: "https://www.covestro.com/press"
 featured_image: "/images/covestro-bio4purconti-aniline.jpg"
 sitemap:
   priority: 0.7
@@ -28,4 +28,4 @@ The project carries a total budget of EUR 8.4 million, with EUR 7 million in EU 
 
 As one of the world's leading aniline producers with an annual capacity exceeding one million tonnes, Covestro is uniquely positioned to drive the transformation toward more sustainable aniline production. The continuous fermentation breakthrough, if successfully demonstrated, could establish a new paradigm for bio-based chemical manufacturing at scale, with implications extending well beyond the polyurethane sector.
 
-Source: Covestro press release / FAPU, June 2026
+Source: Covestro press release, June 2026

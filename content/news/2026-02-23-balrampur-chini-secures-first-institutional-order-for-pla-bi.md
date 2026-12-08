@@ -15,7 +15,7 @@ company:
 - Lucknow Cantonment Board
 company_type:
 - Bioplastic Producer
-source: ChiniMandi
+source: Balrampur Chini Mills Ltd.
 ---
 
 

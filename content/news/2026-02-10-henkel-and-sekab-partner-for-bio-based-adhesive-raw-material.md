@@ -17,7 +17,7 @@ company:
 company_type:
 - Compounder
 - Technology Company
-source: World Bio Market Insights
+source: Henkel
 ---
 
 

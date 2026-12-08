@@ -9,7 +9,7 @@ tags: []
 category: Product Launch
 company: Carbon Cell
 company_type: Bioplastic Producer
-source: Dezeen
+source: Carbon Cell
 ---
 
 

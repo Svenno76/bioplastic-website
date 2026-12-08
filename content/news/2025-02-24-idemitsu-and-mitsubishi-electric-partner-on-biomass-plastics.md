@@ -16,7 +16,7 @@ company:
 company_type:
 - Bioplastic Producer
 - Technology Company
-source: Bioplastics News
+source: Idemitsu Kosan
 ---
 
 

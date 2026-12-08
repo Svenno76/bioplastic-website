@@ -15,7 +15,7 @@ company:
 - Empire Diversified Energy
 company_type:
 - Recycler
-source: Bioplastics News
+source: Empire Diversified Energy
 ---
 
 

@@ -6,8 +6,8 @@ summary: "The specialty chemicals company's Engineered Polymers site near Barcel
 tags: ["ISCC PLUS", "Mass Balance", "Biobased Content"]
 category: "Certifications"
 company: ["Lubrizol"]
-source: "Rubber World"
-source_url: "https://rubberworld.com/lubrizols-tpu-facility-in-spain-achieves-iscc-plus-certification/"
+source: "Lubrizol"
+source_url: "https://www.lubrizol.com/company/news"
 featured_image: "/images/news/lubrizol-montmelo-iscc-plus.jpg"
 sitemap:
   priority: 0.7

@@ -12,7 +12,7 @@ category: M&A
 company:
 - SABIC
 company_type: Bioplastic Producer
-source: Eco Plastics in Packaging
+source: "SABIC"
 ---
 
 

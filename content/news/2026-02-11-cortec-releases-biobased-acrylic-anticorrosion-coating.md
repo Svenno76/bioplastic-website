@@ -14,7 +14,7 @@ company:
 - Cortec Corporation
 company_type:
 - Technology Company
-source: World Bio Market Insights
+source: "Cortec Corporation"
 ---
 
 

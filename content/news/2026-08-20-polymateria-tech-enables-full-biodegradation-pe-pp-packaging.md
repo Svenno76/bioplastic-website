@@ -7,8 +7,8 @@ tags: ["Polypropylene", "Packaging", "Circular Economy"]
 
 category: Technology
 company: ["Polymateria", "Imperial College London", "SIRIM"]
-source: "Packaging Insights"
-source_url: "https://www.packaginginsights.com/news/polymateria-pe-pp-biodegradation-tech.html"
+source: "Polymateria"
+source_url: "https://polymateria.com/news/"
 featured_image: "/images/news/polymateria-biodegradation-hero-new.png"
 sitemap:
   priority: 0.7
@@ -38,4 +38,4 @@ Last year, Malaysia's Federal Government tightened its packaging waste import la
 
 Polymateria's biotransformation technology offers a new pathway for polyolefin packaging — which accounts for a substantial share of global plastic production — to biodegrade safely in the open environment when waste management systems fail. As regulatory pressure mounts on plastic packaging worldwide, technologies that address end-of-life leakage without requiring perfect collection infrastructure may play an increasingly important role in the transition to a circular plastics economy.
 
-Source: Packaging Insights article "Polymateria tech enables 'full' biodegradation of PE and PP packaging," August 14, 2026, by Milana Nikolova.
+Source: Polymateria press release, August 14, 2026.

@@ -13,7 +13,7 @@ company:
 - Plantsea
 company_type:
 - Bioplastic Producer
-source: Renewable Carbon News
+source: "PlantSea"
 ---
 
 

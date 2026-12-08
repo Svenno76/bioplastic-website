@@ -6,8 +6,8 @@ summary: "The US chemical recycling company has bought Pryme's development busin
 tags: ["Chemical Recycling", "Pyrolysis", "Circular Economy"]
 category: "M&A"
 company: ["Alterra", "Pryme"]
-source: "PR Newswire"
-source_url: "https://www.prnewswire.com/news-releases/alterra-acquires-prymes-development-business-and-secures-new-capital-to-accelerate-european-expansion-302948535.html"
+source: "Alterra"
+source_url: "https://www.alterra360.com/category/news/"
 featured_image: "/images/news/alterra-pryme-amsterdam-expansion.jpg"
 sitemap:
   priority: 0.7

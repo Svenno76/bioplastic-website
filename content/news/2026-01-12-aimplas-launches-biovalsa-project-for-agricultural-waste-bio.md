@@ -11,7 +11,7 @@ category: Product Launch
 company:
 - AIMPLAS
 company_type: Research Institute
-source: Packaging Insights
+source: "AIMPLAS"
 ---
 
 

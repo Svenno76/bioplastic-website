@@ -7,7 +7,7 @@ tags: ["Bio-based", "Textiles"]
 
 category: Investment & Funding
 company: ["Mariva Materials"]
-source: "Mariva Materials / Duurzaam Beleggen"
+source: "Mariva Materials"
 source_url: "https://www.duurzaam-beleggen.nl/2026/06/11/mariva-materials-b-v-welcomes-future-tech-ventures-and-vp-capital-as-new-investors-to-accelerate-next-generation-bio-based-performance-fibres/"
 featured_image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1024&q=80"
 sitemap:
@@ -43,4 +43,4 @@ Future Tech Ventures is a venture capital firm backing visionary founders buildi
 **About VP Capital**  
 VP Capital is an investment firm with a focus on bio-based and circular solutions, supporting technologies that enable the transition towards a more sustainable economy.
 
-**Source:** Mariva Materials press release / Duurzaam Beleggen, 11 June 2026
+**Source:** Mariva Materials press release, 11 June 2026

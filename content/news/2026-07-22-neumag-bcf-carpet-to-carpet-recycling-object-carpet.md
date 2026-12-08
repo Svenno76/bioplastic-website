@@ -7,8 +7,8 @@ tags: ["Textiles", "Circular Economy"]
 
 category: Technology
 company: ["Barmag", "Object Carpet", "Institute for Textile Technology Augsburg", "Next Generation Recyclingmaschinen (NGR)"]
-source: "BARMAG / Textile World"
-source_url: "https://www.textileworld.com/textile-world/breaking-news/2026/06/neumag-bcf-technology-demonstrates-the-potential-for-carpet-to-carpet-recycling/"
+source: "BARMAG"
+source_url: "https://www.barmag.com/en/media/press-releases/"
 featured_image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1024&q=80"
 sitemap:
   priority: 0.7
@@ -30,4 +30,4 @@ Barmag, a subsidiary of the Rieter Group, views the Neumag BCF platform as a key
 
 The achievement aligns with the EU's Circular Economy Action Plan and the forthcoming Ecodesign for Sustainable Products Regulation, which will set mandatory requirements for product recyclability and recycled content. Carpet-to-carpet recycling addresses a significant waste stream: the European carpet industry generates an estimated 1.6 million tonnes of post-consumer carpet waste annually, the majority of which is currently landfilled or incinerated.
 
-Source: BARMAG press release via Textile World, June 2026; bioplastics MAGAZINE, July 2026.
+Source: BARMAG press release, June 2026.

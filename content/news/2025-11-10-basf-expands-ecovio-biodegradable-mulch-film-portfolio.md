@@ -11,7 +11,7 @@ tags: []
 category: Product Launch
 company: BASF
 company_type: Bioplastic Producer
-source: Perplexity Rev2
+source: BASF
 ---
 
 

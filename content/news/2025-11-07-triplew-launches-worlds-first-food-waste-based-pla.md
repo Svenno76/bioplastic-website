@@ -11,7 +11,7 @@ tags: []
 category: Product Launch
 company: TripleW
 company_type: Technology Company
-source: Perplexity Rev2
+source: TripleW
 ---
 
 

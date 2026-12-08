@@ -13,7 +13,7 @@ category: Policy & Regulation
 company:
 - European Commission
 company_type: Government Body
-source: SGS Regulatory News
+source: "European Commission"
 featured_image: /images/news/eu-regulation-2025-2269-recycled-plastic-labeling.jpg
 sitemap:
   priority: 0.7

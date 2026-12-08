@@ -11,7 +11,7 @@ tags: []
 category: M&A
 company: Teknor Apex
 company_type: Compounder
-source: Perplexity Rev2
+source: Teknor Apex
 ---
 
 

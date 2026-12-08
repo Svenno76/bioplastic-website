@@ -7,8 +7,8 @@ tags: ["Chemical Recycling"]
 
 category: Technology
 company: ["Tokyo Metropolitan University", "Osaka Research Institute of Industrial Science and Technology", "University of Shiga Prefecture"]
-source: "EurekAlert! / Tokyo Metropolitan University"
-source_url: "https://www.eurekalert.org/news-releases/1134534"
+source: "Tokyo Metropolitan University"
+source_url: "https://www.tmu.ac.jp/english/"
 featured_image: "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1024&q=80"
 sitemap:
   priority: 0.7
@@ -30,4 +30,4 @@ The use of inedible biorenewables addresses a critical sustainability concern. B
 
 Industry observers note that the ADMET polymerisation route, while established in academic research, presents both opportunities and challenges for commercial translation. The molybdenum-alkylidene catalyst system used in the laboratory demonstrates high activity, but catalyst cost and removal at industrial scale will require optimisation. Several chemical companies are reportedly evaluating the technology for potential licensing.
 
-Source: EurekAlert! / Tokyo Metropolitan University press release, July 2026; JACS Au, 6 July 2026.
+Source: Tokyo Metropolitan University press release, July 2026; JACS Au, 6 July 2026.

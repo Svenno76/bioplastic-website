@@ -14,7 +14,7 @@ tags:
 - bioplastics
 category: Product Launch
 company: PLASTICS Industry Association
-source: plasticsindustry.org
+source: "Plastics Industry Association"
 source_url: https://www.plasticsindustry.org/newsroom/plastics-announces-2026-plastic-sustainability-innovation-award-winners/
 ---
 

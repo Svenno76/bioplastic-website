@@ -13,7 +13,7 @@ company:
 company_type:
 - Additive Producer
 - Bioplastic Producer
-source: Roquette Corporate News
+source: "Roquette"
 ---
 
 

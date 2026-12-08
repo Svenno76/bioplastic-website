@@ -13,7 +13,7 @@ category: Product Launch
 company:
 - RIKEN Center for Emergent Matter Science
 company_type: Research Institute
-source: World Bio Market Insights
+source: RIKEN Center for Emergent Matter Science
 ---
 
 

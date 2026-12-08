@@ -6,8 +6,8 @@ summary: "The EU-funded WaterProof project, coordinated by Avantium, has ended i
 tags: ["CO2 Feedstock", "Chemical Recycling", "Fermentation"]
 category: "Technology"
 company: ["Avantium", "Carbeau"]
-source: "Renewable Carbon News"
-source_url: "https://renewable-carbon.eu/news/from-volta-technology-to-carbeau-advancing-electrochemical-co2-conversion/"
+source: "Carbeau"
+source_url: "https://www.avantium.com/news"
 featured_image: "/images/news/avantium-waterproof-co2-formic-acid.jpg"
 sitemap:
   priority: 0.7
@@ -19,7 +19,7 @@ Coordinated by Avantium, the project ran from 2022 to 30 November 2026 and broug
 
 ## From Volta to Carbeau
 
-The electrochemical conversion technology at the heart of the project was developed by Avantium's Volta Technology team, which was spun out into the independent company Carbeau during the project with 35.2 million euros in funding from a consortium of strategic and financial investors. Writing in an interview with Renewable Carbon News, Carbeau's chief technology officer Julia Krasovic described the decisive step as moving from proving the electrochemistry to engineering an integrated process: conversion, acidification and downstream processing now work together as one system, with the accompanying realities of scale-up, controls, utilities and safety.
+The electrochemical conversion technology at the heart of the project was developed by Avantium's Volta Technology team, which was spun out into the independent company Carbeau during the project with 35.2 million euros in funding from a consortium of strategic and financial investors. Carbeau's chief technology officer Julia Krasovic described the decisive step as moving from proving the electrochemistry to engineering an integrated process: conversion, acidification and downstream processing now work together as one system, with the accompanying realities of scale-up, controls, utilities and safety.
 
 That integration matters because, as Krasovic noted, the electrolyser cannot be optimised in isolation. The electrochemical step directly shapes downstream separation, product quality, energy use and, ultimately, cost. The project also delivered a more stable catalyst capable of running at higher production rates, developed by Avantium and Carbeau, while Spain's TECNALIA optimised the conversion of formate into the final formic acid product.
 

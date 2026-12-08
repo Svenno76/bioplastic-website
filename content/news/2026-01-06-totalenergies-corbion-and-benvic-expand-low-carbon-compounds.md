@@ -12,7 +12,7 @@ company:
 - TotalEnergies Corbion
 - Benvic
 company_type: Bioplastic Producer
-source: Perplexity Rev2
+source: "TotalEnergies Corbion"
 ---
 
 

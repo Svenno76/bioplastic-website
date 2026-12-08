@@ -9,7 +9,7 @@ tags: []
 category: Product Launch
 company: Blue Ocean Closures
 company_type: Technology Company
-source: bioplastics MAGAZINE
+source: Blue Ocean Closures
 ---
 
 

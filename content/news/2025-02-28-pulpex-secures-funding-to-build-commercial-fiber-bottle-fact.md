@@ -17,7 +17,7 @@ company:
 company_type:
 - Technology Company
 - Bioplastic Producer
-source: Bioplastics News
+source: Pulpex
 ---
 
 

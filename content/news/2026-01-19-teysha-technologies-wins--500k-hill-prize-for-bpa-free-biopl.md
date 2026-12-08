@@ -12,7 +12,7 @@ category: Certifications
 company:
 - Teysha Technologies
 company_type: Technology Company
-source: Envirotec Magazine
+source: "Teysha Technologies"
 ---
 
 
