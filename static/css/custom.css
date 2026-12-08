@@ -404,6 +404,7 @@ header .white {
 /* ===== NEWS ARTICLE TYPOGRAPHY ===== */
 .news-content p {
   margin: 0 0 1.5rem 0;
+  font-size: 1.125rem; /* match wrapper (li inherits 18px, p was overridden to 16.8px by bare p rule) */
 }
 
 .news-content h2 {
