@@ -15,7 +15,7 @@ company:
 - Tetra Pak
 company_type:
 - Technology Company
-source: FDI Forum
+source: "Tetra Pak"
 ---
 
 

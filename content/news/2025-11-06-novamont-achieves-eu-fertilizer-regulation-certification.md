@@ -11,7 +11,7 @@ tags: []
 category: Certifications
 company: Novamont
 company_type: Bioplastic Producer
-source: Perplexity Rev2
+source: Novamont
 ---
 
 

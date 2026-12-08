@@ -6,8 +6,8 @@ summary: "The Valencia plastics technology centre will develop biodegradable mic
 tags: ["Biodegradable", "Agriculture Films", "Bioplastics"]
 category: "Partnerships"
 company: ["AIMPLAS"]
-source: "Plastech"
-source_url: "https://www.plastech.pl/en/news/aimplas-joins-green-project-on-biodegradable-fertiliser-22977"
+source: "AIMPLAS"
+source_url: "https://www.aimplas.net/news"
 featured_image: "/images/news/aimplas-green-biodegradable-fertiliser.jpg"
 sitemap:
   priority: 0.7

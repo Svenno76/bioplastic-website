@@ -9,7 +9,7 @@ tags: []
 category: Investment & Funding
 company:
 - Zerocircle
-source: Perplexity Rev2
+source: Zerocircle
 ---
 
 

@@ -16,7 +16,7 @@ company:
 - Novonesis
 company_type:
 - Technology Company
-source: World Bio Market Insights
+source: Novonesis
 ---
 
 

@@ -13,7 +13,7 @@ company:
 company_type:
 - Additive Producer
 - Compounder
-source: Plastech
+source: "HIPPO Packaging"
 ---
 
 

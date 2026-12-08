@@ -34,4 +34,4 @@ As the chemical industry faces increasing pressure to reduce its reliance on fos
 
 Sources:
 1. BioBTX, "Zeopore en BioBTX verhogen de opbrengst van circulaire aromaten uit afvalplastics dankzij doorbraak in katalysator- en processynergie," July 2026. https://biobtx.com/zeopore-en-biobtx-verhogen-de-opbrengst-van-circulaire-aromaten-uit-afvalplastics-dankzij-doorbraak-in-katalysator-en-processynergie/
-2. Renewable Carbon News, "BlueAlp and BioBTX Partner to Advance Circular Aromatics from Plastic Waste," July 2026. https://renewable-carbon.eu/news/bluealp-and-biobtx-partner-to-advance-circular-aromatics-from-plastic-waste/
+2. BlueAlp and BioBTX joint press release, "BlueAlp and BioBTX Partner to Advance Circular Aromatics from Plastic Waste," July 2026.

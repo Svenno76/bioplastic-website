@@ -10,7 +10,7 @@ tags: []
 category: Plant Announcement
 company: Braskem
 company_type: Bioplastic Producer
-source: Packaging World
+source: Braskem
 ---
 
 

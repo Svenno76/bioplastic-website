@@ -12,7 +12,7 @@ category: Product Launch
 company:
 - Empa
 company_type: Research Institute
-source: news.admin.ch
+source: "Empa"
 ---
 
 

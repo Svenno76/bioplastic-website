@@ -6,8 +6,8 @@ summary: "India's largest sugar producer says its 3,080-crore, 80,000-tonne-per-
 tags: ["PLA", "Sugarcane", "Bioplastics"]
 category: "Plant Announcement"
 company: ["Balrampur Chini Mills Limited"]
-source: "Bioenergy Business"
-source_url: "https://bioenergybusiness.com/balrampur-chini-mills-targets-q4-fy27-commercial-operations-for-%E2%82%B93080-crore-pla-plant-in-uttar-pradesh/"
+source: "Balrampur Chini Mills"
+source_url: "https://www.balrampurbioyug.com/media/press-releases"
 featured_image: "/images/news/balrampur-pla-plant-q4-fy27.jpg"
 sitemap:
   priority: 0.7

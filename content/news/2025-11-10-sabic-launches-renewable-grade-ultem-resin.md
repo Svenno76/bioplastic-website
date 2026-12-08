@@ -11,7 +11,7 @@ tags: []
 category: Product Launch
 company: SABIC
 company_type: Bioplastic Producer
-source: Perplexity Rev2
+source: SABIC
 ---
 
 

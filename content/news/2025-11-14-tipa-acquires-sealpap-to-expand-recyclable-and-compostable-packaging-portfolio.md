@@ -9,7 +9,7 @@ tags: []
 category: M&A
 company: TIPA
 company_type: Bioplastic Producer
-source: SPNEWS.com
+source: "TIPA"
 ---
 
 

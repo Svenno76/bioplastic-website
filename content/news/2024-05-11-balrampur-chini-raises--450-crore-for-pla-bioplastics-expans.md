@@ -13,7 +13,7 @@ company:
 - Balrampur Chini Mills Ltd
 company_type:
 - Bioplastic Producer
-source: ChiniMandi
+source: "Balrampur Chini Mills"
 ---
 
 

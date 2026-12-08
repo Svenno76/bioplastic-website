@@ -16,7 +16,7 @@ company:
 company_type:
 - Bioplastic Producer
 - Compounder
-source: World Bio Market Insights
+source: AkzoNobel
 ---
 
 

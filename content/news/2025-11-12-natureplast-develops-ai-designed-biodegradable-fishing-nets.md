@@ -11,7 +11,7 @@ tags: []
 category: Product Launch
 company: NaturePlast
 company_type: Bioplastic Producer
-source: Perplexity Rev2
+source: NaturePlast
 ---
 
 

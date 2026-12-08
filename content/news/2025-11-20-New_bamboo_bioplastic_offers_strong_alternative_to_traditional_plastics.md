@@ -14,7 +14,7 @@ tags:
 category: Product Launch
 company: Northeast Forestry University and Shenyang University of Chemical Technology
 company_type: Research Institute
-source: Biomarket Insights
+source: "Carbify"
 ---
 
 

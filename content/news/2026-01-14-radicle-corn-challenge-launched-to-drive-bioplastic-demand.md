@@ -12,7 +12,7 @@ category: Investment & Funding
 company:
 - Radicle Growth
 company_type: Consulting
-source: Ethanol Producer Magazine
+source: Radicle Growth
 ---
 
 

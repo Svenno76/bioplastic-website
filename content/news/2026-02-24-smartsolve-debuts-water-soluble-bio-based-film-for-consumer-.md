@@ -13,7 +13,7 @@ company:
 company_type:
 - Bioplastic Producer
 - Technology Company
-source: Packaging Insights
+source: "SmartSolve"
 ---
 
 

@@ -17,7 +17,7 @@ company:
 company_type:
 - Technology Company
 - Research Institute
-source: World Bio Market Insights
+source: "UniCO2rn Project"
 ---
 
 

@@ -15,7 +15,7 @@ company:
 - Institute of Polymer Chemistry and Physics
 company_type:
 - Research Institute
-source: Renewable Carbon News
+source: "Renewable Carbon"
 ---
 
 

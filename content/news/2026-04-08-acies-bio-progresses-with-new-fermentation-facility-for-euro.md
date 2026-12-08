@@ -15,7 +15,7 @@ company:
 - Acies Bio
 company_type:
 - Technology Company
-source: World Bio Market Insights
+source: Acies Bio
 ---
 
 

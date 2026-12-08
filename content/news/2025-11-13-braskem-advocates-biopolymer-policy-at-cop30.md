@@ -11,7 +11,7 @@ tags: []
 category: Partnerships
 company: Braskem
 company_type: Bioplastic Producer
-source: Perplexity Rev2
+source: Braskem
 ---
 
 

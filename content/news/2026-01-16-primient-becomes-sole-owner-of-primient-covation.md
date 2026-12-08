@@ -12,7 +12,7 @@ category: M&A
 company:
 - Primient
 company_type: Bioplastic Producer
-source: World Bio Market Insights
+source: Primient
 ---
 
 

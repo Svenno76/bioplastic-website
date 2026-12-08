@@ -11,7 +11,7 @@ category: Investment & Funding
 company:
 - BIOWEG
 company_type: Technology Company
-source: Axeleo Capital
+source: "BIOWEG"
 ---
 
 

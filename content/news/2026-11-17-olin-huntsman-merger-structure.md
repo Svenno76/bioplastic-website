@@ -6,7 +6,7 @@ summary: "The merged OlinHuntsman Corporation will operate through four division
 tags: ["Feedstock", "Bio-based"]
 category: "M&A"
 company: ["Olin", "Huntsman"]
-source: "Olin / Huntsman (PR Newswire)"
+source: "Olin / Huntsman"
 source_url: "https://www.huntsman.com/news/media-releases/detail/637/olin-and-huntsman-announce-business-structure-for"
 featured_image: "/images/news/olin-huntsman-merger-structure.jpg"
 sitemap:

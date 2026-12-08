@@ -10,7 +10,7 @@ tags: []
 category: Financial Results
 company:
 - Notpla
-source: Perplexity Rev2
+source: Notpla
 ---
 
 

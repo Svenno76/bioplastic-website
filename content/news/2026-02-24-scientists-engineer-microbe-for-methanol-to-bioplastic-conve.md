@@ -16,7 +16,7 @@ company:
 company_type:
 - University
 - Research Institute
-source: World Bio Market Insights
+source: KAIST
 ---
 
 

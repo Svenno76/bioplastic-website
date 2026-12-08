@@ -16,7 +16,7 @@ company:
 company_type:
 - Additive Producer
 - Technology Company
-source: World Bio Market Insights
+source: Octarine Bio
 ---
 
 

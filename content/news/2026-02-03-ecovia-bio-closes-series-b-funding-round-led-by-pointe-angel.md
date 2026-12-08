@@ -15,7 +15,7 @@ company:
 company_type:
 - Bioplastic Producer
 - Technology Company
-source: PR Newswire
+source: "Ecovia Bio"
 featured_image: "/images/news/ecovia-bio-series-b-funding-2026-02-hero.jpg"
 image_credit: "AI-generated illustration of biotechnology startup laboratory"
 image_source_url: ""
@@ -40,4 +40,4 @@ The backing by Pointe Angels underscores the financial sector's growing appetite
 ---
 
 Sources:
-1. PR Newswire, "Ecovia Bio Closes Series B Funding Round Led by Pointe Angels," February 3, 2026. https://www.prnewswire.com/news-releases/ecovia-bio-closes-series-b-funding-round-led-by-pointe-angels-302046000.html
+1. Ecovia Bio press release, "Ecovia Bio Closes Series B Funding Round Led by Pointe Angels," February 3, 2026.

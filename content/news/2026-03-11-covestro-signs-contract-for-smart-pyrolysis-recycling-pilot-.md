@@ -18,7 +18,7 @@ company:
 company_type:
 - Technology Company
 - Research Institute
-source: bioplastics MAGAZINE
+source: Covestro
 ---
 
 

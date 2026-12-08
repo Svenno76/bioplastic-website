@@ -13,7 +13,7 @@ company:
 - Prairie Band Ag
 company_type:
 - Bioplastic Producer
-source: KCUR
+source: "Prairie Band Potawatomi Nation"
 ---
 
 

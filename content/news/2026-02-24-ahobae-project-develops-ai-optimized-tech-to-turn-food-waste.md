@@ -14,7 +14,7 @@ company:
 - TECNALIA
 company_type:
 - Research Institute
-source: Basque Press
+source: "AHOBAE Project"
 ---
 
 

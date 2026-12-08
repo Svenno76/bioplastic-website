@@ -14,7 +14,7 @@ company:
 company_type:
 - Technology Company
 - Bioplastic Producer
-source: World Bio Market Insights
+source: Modern Meadow
 ---
 
 

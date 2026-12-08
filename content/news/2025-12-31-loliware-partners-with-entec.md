@@ -10,7 +10,7 @@ category: Partnerships
 company:
 - Loliware
 - Entec Polymers
-source: Perplexity Rev2
+source: Loliware
 ---
 
 

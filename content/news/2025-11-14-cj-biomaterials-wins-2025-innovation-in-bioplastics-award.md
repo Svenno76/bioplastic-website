@@ -11,7 +11,7 @@ tags: []
 category: Certifications
 company: CJ Biomaterials
 company_type: Bioplastic Producer
-source: Perplexity Rev2
+source: CJ Biomaterials
 ---
 
 

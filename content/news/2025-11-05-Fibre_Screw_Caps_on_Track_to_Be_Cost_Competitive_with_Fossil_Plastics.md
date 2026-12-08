@@ -15,7 +15,7 @@ tags:
 category: Product Launch
 company: Blue Ocean Closures (BOC)
 company_type: Technology Company
-source: bioplastics MAGAZINE
+source: Blue Ocean Closures (BOC)
 ---
 
 

@@ -10,7 +10,7 @@ tags: []
 category: Product Launch
 company:
 - AIMPLAS
-source: Perplexity Rev2
+source: AIMPLAS
 ---
 
 

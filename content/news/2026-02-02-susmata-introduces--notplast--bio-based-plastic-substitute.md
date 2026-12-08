@@ -14,7 +14,7 @@ company:
 - SUSMATA
 company_type:
 - Bioplastic Producer
-source: World Bio Market Insights
+source: SUSMATA
 ---
 
 

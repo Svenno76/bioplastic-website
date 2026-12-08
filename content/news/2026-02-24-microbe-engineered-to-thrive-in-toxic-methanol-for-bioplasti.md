@@ -16,7 +16,7 @@ company:
 company_type:
 - Research Institute
 - University
-source: World Bio Market Insights
+source: South Korean Research Team
 ---
 
 

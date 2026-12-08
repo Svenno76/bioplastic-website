@@ -7,7 +7,7 @@ tags: ["PET", "Chemical Recycling"]
 
 category: Plant Announcement
 company: ["IMG Group", "Evertis", "Selenis", "Renascis", "Renewis"]
-source: "IMG Group / Recycling Today"
+source: "IMG Group"
 source_url: "https://www.recyclingtoday.com/news/img-group-launches-everbio-innovation-hub-for-circular-polymers/"
 featured_image: "/images/img-group-everbio-hub-portugal.jpg"
 sitemap:
@@ -32,4 +32,4 @@ Evertis specializes in PET-based packaging films for food, medical and consumer 
 
 The Portalegre site has been IMG Group's industrial anchor in Portugal for decades. The Everbio hub repurposes and expands existing infrastructure rather than greenfield development, reducing capital intensity and time-to-market for new circular technologies.
 
-Source: Recycling Today / IMG Group press release, June 2026
+Source: IMG Group press release, June 2026

@@ -47,4 +47,4 @@ The €15 million investment includes financing from **C2 Capital Partners**. Th
 
 ---
 
-*Source: IMG Group press release via Recycling Today, June 18, 2026*
+*Source: IMG Group press release, June 18, 2026*

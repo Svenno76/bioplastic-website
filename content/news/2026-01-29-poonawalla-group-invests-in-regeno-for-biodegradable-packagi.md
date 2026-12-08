@@ -16,7 +16,7 @@ company:
 - Regeno
 company_type:
 - Bioplastic Producer
-source: ET Edge Insights
+source: "Regeno"
 ---
 
 

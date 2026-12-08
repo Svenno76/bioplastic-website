@@ -7,8 +7,8 @@ tags: ["Bio-PE", "Packaging", "Sugarcane"]
 
 category: Partnerships
 company: ["Braskem", "Toyota Tsusho"]
-source: "Packaging Insights"
-source_url: "https://www.packaginginsights.com/news/braskem-toyota-bio-based-pe-japan.html"
+source: "Braskem"
+source_url: "https://www.braskem.com/europe/news"
 featured_image: "/images/news/braskem-toyota-tsusho-bio-pe-japan.jpg"
 sitemap:
   priority: 0.7

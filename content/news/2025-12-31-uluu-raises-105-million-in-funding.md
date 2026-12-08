@@ -10,7 +10,7 @@ category: Investment & Funding
 company:
 - Uluu
 company_type: Bioplastic Producer
-source: Perplexity Rev2
+source: Uluu
 ---
 
 

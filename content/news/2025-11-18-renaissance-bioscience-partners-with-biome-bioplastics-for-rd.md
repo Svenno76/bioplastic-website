@@ -11,7 +11,7 @@ tags:
 - bioplastics
 category: Partnerships
 company: Renaissance BioScience and Biome Bioplastics
-source: Perplexity Rev2
+source: Renaissance BioScience and Biome Bioplastics
 ---
 
 

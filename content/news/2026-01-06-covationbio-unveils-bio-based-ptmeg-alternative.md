@@ -9,7 +9,7 @@ tags: []
 category: Product Launch
 company:
 - CovationBio
-source: Perplexity Rev2
+source: CovationBio
 ---
 
 

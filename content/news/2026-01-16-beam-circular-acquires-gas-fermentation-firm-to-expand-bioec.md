@@ -14,7 +14,7 @@ category: M&A
 company:
 - BEAM Circular
 company_type: Bioplastic Producer
-source: World Bio Market Insights
+source: BEAM Circular
 ---
 
 

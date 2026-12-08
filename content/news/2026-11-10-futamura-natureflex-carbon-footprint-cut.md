@@ -5,8 +5,8 @@ draft: false
 summary: "A verified life cycle assessment by ERM shows Futamura has cut the carbon footprint of its NatureFlex cellulose films by roughly a quarter since 2019."
 tags: ["Carbon Footprint", "Life Cycle Assessment", "Packaging"]
 category: Product Launch
-source: "Futamura / Packaging MEA"
-source_url: "https://www.packagingmea.com/futamura-reports-24-reduction-in-cellulose-film-carbon-footprint/"
+source: "Futamura"
+source_url: "https://www.futamuragroup.com/news"
 featured_image: "/images/news/futamura-natureflex-carbon-footprint.jpg"
 ---
 

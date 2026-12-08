@@ -17,7 +17,7 @@ company:
 company_type:
 - Bioplastic Producer
 - Recycler
-source: PETplanet Insider
+source: "UCY Technologies"
 ---
 
 

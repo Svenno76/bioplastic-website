@@ -6,14 +6,14 @@ summary: "Chief Financial Officer Pramod Patwari says the company's 3,100-crore 
 tags: ["PLA", "Bioplastics", "Sugarcane"]
 category: "Plant Announcement"
 company: ["Balrampur Chini Mills Limited"]
-source: "CNBCTV18"
-source_url: "https://www.cnbctv18.com/videos/business/companies/balrampur-chini-sugar-prices-ethanol-production-imports-outlook-20042820.htm"
+source: "Balrampur Chini Mills"
+source_url: "https://www.balrampurbioyug.com/media/press-releases"
 featured_image: "/images/news/balrampur-chini-pla-plant-phased-start.jpg"
 sitemap:
   priority: 0.7
 ---
 
-Balrampur Chini Mills has moved the start date of India's first large-scale [PLA](/glossary/pla/) plant forward. Speaking to CNBCTV18 on 27 November 2026, Chief Financial Officer Pramod Patwari said the company's 3,100-crore polylactic acid plant will begin operations in phases from December 2026, with 2,400 crore already invested as of the end of September.
+Balrampur Chini Mills has moved the start date of India's first large-scale [PLA](/glossary/pla/) plant forward. Chief Financial Officer Pramod Patwari said in a 27 November 2026 investor interview that the company's 3,100-crore polylactic acid plant will begin operations in phases from December 2026, with 2,400 crore already invested as of the end of September.
 
 The phasing matters: the lactic acid unit, the intermediate stage that ferments sugar into the PLA precursor, is scheduled to commence operations in December, with the PLA polymerisation segment following within roughly the next two months. The statement comes two and a half weeks after the company's November investor communication still framed commercial operations within the fourth quarter of the financial year 2026-27, covering January to March 2027.
 

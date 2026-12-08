@@ -9,7 +9,7 @@ tags: []
 category: Product Launch
 company:
 - BASF
-source: Perplexity Rev2
+source: BASF
 ---
 
 

@@ -14,7 +14,7 @@ tags:
 category: Product Launch
 company:
 - Kingfa Sci. & Tech.
-source: PR Newswire
+source: "Kingfa"
 featured_image: /images/news/kingfa-chinaplas-2026-1024.webp
 image_type: photo
 sitemap:

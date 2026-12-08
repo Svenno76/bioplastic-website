@@ -33,4 +33,4 @@ As one of the world's leading aniline producers with a production capacity excee
 **About Covestro**  
 Covestro is a world-leading supplier of high-tech polymer materials. With its core business segments — Performance Materials, Tailored Urethanes and Advanced Coatings & Adhesives — the company provides innovative, sustainable and diverse solutions for automotive, construction, electronics, furniture, healthcare and other industries. In 2025, Covestro generated sales of approximately €14.2 billion and employed around 17,500 people worldwide.
 
-**Source:** Covestro press release / FAPU, 25 June 2026
+**Source:** Covestro press release, 25 June 2026
