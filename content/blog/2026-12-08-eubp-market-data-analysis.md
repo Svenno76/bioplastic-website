@@ -1,6 +1,6 @@
 ---
 title: "What EUBP's 2026 Market Data Actually Says: 7.17 Million Tonnes and a European Problem"
-date: 2026-12-08T15:55:00+01:00
+date: 2026-12-08T14:00:00+01:00
 draft: false
 author: "Bioplastics Portal Editorial Team"
 summary: "European Bioplastics' annual update puts global bioplastics capacity at 7.17 million tonnes with 35 percent growth projected by 2031 — but the fine print shows the growth moving to Asia. A closer read of the 2026 market data."
