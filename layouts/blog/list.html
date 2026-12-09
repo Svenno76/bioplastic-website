@@ -4,7 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   {{ partial "head-seo.html" . }}
+  {{ range .Site.Params.custom_css }}
+  <link rel="stylesheet" href="/{{ . }}">
+  {{ end }}
   <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
     .bpp-blog-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -71,13 +75,18 @@
     <div style="max-width: 1350px; margin: 0 auto; padding: 1rem;">
       <section style="padding: 0 1rem;">
 
-        <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5rem; margin-bottom: 0.5rem; padding-bottom: 1.25rem; border-bottom: 2px solid var(--color-primary-light);">
-          <div>
-            <h1 style="font-size: 2rem; color: var(--color-ink); margin-bottom: 0.25rem; font-family: Georgia, serif;">Blog</h1>
-            <p style="color: var(--color-text-muted);">Insights and perspectives on bioplastics innovation and industry trends.</p>
-          </div>
-          <span id="posts-counter" style="font-family: var(--font-ui); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-text-muted); white-space: nowrap; padding-bottom: 0.5rem;"><span id="visible-count">{{ len .Pages }}</span> {{ if eq (len .Pages) 1 }}post{{ else }}posts{{ end }}</span>
+            <!-- Page Header (BPN section-head: title + status slot on 2px green rule — matches news/list.html) -->
+    <header style="margin-bottom: 1.5rem; padding-bottom: 1.25rem; border-bottom: 2px solid var(--color-primary-light);">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5rem;">
+        <div>
+          <h1 style="font-size: 2.2rem; color: var(--color-ink); margin-bottom: 0.5rem; font-weight: 700; letter-spacing: -0.02em; font-family: Georgia, serif;">{{ .Title }}</h1>
+          {{ with .Params.description }}
+          <p style="font-size: 1.05rem; color: var(--color-text-muted); line-height: 1.5; max-width: 60rem; margin-bottom: 1rem;">{{ . }}</p>
+          {{ end }}
         </div>
+        <span style="font-family: var(--font-ui); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-text-muted); white-space: nowrap; padding-bottom: 0.25rem;"><span id="visible-count">{{ len .Pages }}</span> {{ if eq (len .Pages) 1 }}post{{ else }}posts{{ end }} · updated weekly</span>
+      </div>
+    </header>
 
         <div class="bpp-blog-grid" id="blog-list">
           {{ range .Pages.ByDate.Reverse }}
