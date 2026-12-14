@@ -13,7 +13,7 @@ image: "/images/sven-cammerer.jpg"
 
 ## About the Author
 
-**Sven Cammerer** is the creator, editor, and maintainer of Bioplastics Portal. Based in Zurich, Switzerland, he is **Head of Digital Marketing & CRM at Sulzer Chemtech** with a background in chemical engineering and 20+ years of experience in plant construction and the polymer industry. Sven holds a **Dipl.-Ing. in Verfahrenstechnik** (Chemical Engineering) from TU Hamburg-Harburg and an **MBA from the University of St. Gallen**. He previously led the **Polymer Business at Sulzer Chemtech AG** and worked in the **M&A department of Sulzer AG** — giving him deep insight into the industrial and commercial dimensions of the bioplastics value chain.
+**Sven Cammerer** is the creator, editor, and maintainer of Bioplastics Portal. Based in Zurich, Switzerland, he has been working in M&A, Head of the Polymer Business, and since a few years in Digital Marketing and CRM. He is a chemical engineer by education with a MBA from HSG (Hochschule St. Gallen, Switzerland) is **Head of Digital Marketing & CRM at Sulzer Chemtech** with a background in chemical engineering and 20+ years of experience in plant construction and the polymer industry. Sven holds a **Dipl.-Ing. in Verfahrenstechnik** (Chemical Engineering) from TU Hamburg-Harburg and an **MBA from the University of St. Gallen**. For further information, please check out his [Linkedin Profile](https://www.linkedin.com/in/sven-cammerer-making-sales-successful/)
 
 Sven is the author of *Get Cited or Get Left Behind*, a practical guide to Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) — helping content creators and businesses ensure their expertise is visible in AI-powered search results. His work bridges the gap between technical bioplastics knowledge and modern digital visibility strategies.
 
@@ -38,8 +38,8 @@ All information on this site is gathered from publicly available sources includi
 Content is reviewed for accuracy and updated regularly as new information becomes available. If you spot an error or have updated information about a listed company, please contact sven1976@protonmail.com.
 
 ## Connect
-- **LinkedIn**: [Sven Cammerer](https://www.linkedin.com/in/sven-cammerer-digital-marketing) — Head of Digital Marketing & CRM at Sulzer Chemtech
-- **X/Twitter**: [@bioplasticsp](https://x.com/bioplasticsp?s=11&t=4DXQRh2WehuOWNmO_Z6wuA) — Bioplastics news and insights
+- **LinkedIn**: [Sven Cammerer](https://www.linkedin.com/in/sven-cammerer-digital-marketing) 
+- **X/Twitter**: [@bioplasticsp](https://x.com/bioplasticsp?s=11&t=4DXQRh2WehuOWNmO_Z6wuA)
 
 ## Technical
 
