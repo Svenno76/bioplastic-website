@@ -24,6 +24,10 @@ Sven is the author of *Get Cited or Get Left Behind*, a practical guide to Answe
 - **Technical writing** — Translating complex material science into accessible, accurate content
 - **Marketing & CRM** — Digital marketing strategy for industrial B2B companies
 
+## Contributors
+
+- **Dr Geoff Isaac** is a Research Fellow at the University of Technology Sydney and author of *Rethinking Plastics in Product Design* (Bloomsbury Academic, 2025). He contributed the guest analysis [Microplastics: What's wrong with the Plastics Research Council's reassuring story?](/blog/2026-12-15-microplastics-prc-report-rebuttal/).
+
 ## What We Cover
 
 - **Company Profiles** — Detailed profiles of bioplastics producers, converters, compounders, and additive manufacturers worldwide
