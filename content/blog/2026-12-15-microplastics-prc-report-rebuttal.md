@@ -11,6 +11,8 @@ sitemap:
   priority: 0.7
 ---
 
+*Geoff Isaac, Research Fellow, University of Technology Sydney.*
+
 An international group of scientists and researchers has challenged the Plastics Research Council's report on microplastics, identifying missing studies, methodological inconsistencies and conclusions that appear stronger than the available evidence justifies.
 
 The debate over the potential health impacts of microplastics and nanoplastics is becoming increasingly important for the plastics industry and consumers alike. Yet it is also becoming increasingly polarised, with some commentators dismissing concerns as alarmist and others presenting emerging research as definitive proof of harm.
@@ -156,6 +158,6 @@ You are invited to add your name to our letter and demand that the PRC accuratel
 
 ---
 
-This is a summary of an open letter authored by Dr Geoff Isaac (Research Fellow, University of Technology Sydney) and co-signed by eleven researchers and advocates, published on LinkedIn: [PRC Microplastics Report — Rebuttal](https://www.linkedin.com/feed/update/urn:li:activity:null/). The Plastics Research Council's Microplastics Report (September 2026, v1.0) is available via [plasticsresearchcouncil.com](https://plasticsresearchcouncil.com).
+This is a summary of an open letter authored by Dr Geoff Isaac (Research Fellow, University of Technology Sydney) and co-signed by eleven researchers and advocates, published on LinkedIn: *PRC Microplastics Report — Rebuttal*. The Plastics Research Council's Microplastics Report (September 2026, v1.0) is available via [plasticsresearchcouncil.com](https://plasticsresearchcouncil.com).
 
 About the author: Dr Geoff Isaac is a Research Fellow at the University of Technology Sydney and author of *Rethinking Plastics in Product Design* (Bloomsbury Academic, 2025).
