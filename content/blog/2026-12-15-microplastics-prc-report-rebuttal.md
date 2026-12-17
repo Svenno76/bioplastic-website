@@ -19,7 +19,7 @@ The debate over the potential health impacts of microplastics and nanoplastics i
 
 Neither position adequately reflects the current state of scientific knowledge.
 
-In September 2026, the Plastics Research Council (PRC), founded by plastics industry consultant Dr Chris DeArmitt, published its Microplastics Evidence Review. The report describes itself as a 'comprehensive synthesis' of 1,661 evidence records and concludes that current environmental exposure levels are substantially below doses associated with adverse effects in laboratory studies.
+In September 2026, the Plastics Research Council (PRC), founded by plastics industry consultant Dr Chris DeArmitt, published its [Microplastics Evidence Review](https://plasticsresearchcouncil.com/microplastics-evidence-review/). The report describes itself as a 'comprehensive synthesis' of 1,661 evidence records and concludes that current environmental exposure levels are substantially below doses associated with adverse effects in laboratory studies.
 
 However, an international group of researchers and scientists has identified significant shortcomings in the review. The submission identifies significant errors or inconsistencies and important studies missing from its evidence base.
 
@@ -52,13 +52,13 @@ The PRC report gives considerable attention to methodological limitations in stu
 
 However, these limitations should not result in relevant findings being dismissed.
 
-For example, a 2024 study published in the New England Journal of Medicine by Marfella and colleagues examined micro/nanoplastics in human carotid artery plaques.
+For example, a 2024 study published in the New England Journal of Medicine by [Marfella](https://www.nejm.org/doi/10.1056/NEJMoa2309822) and colleagues examined micro/nanoplastics in human carotid artery plaques.
 
 The researchers reported that patients with detectable plastic-associated material in their plaques experienced a substantially higher subsequent risk of myocardial infarction, stroke or death than those without detectable material. The adjusted hazard ratio was 4.53.
 
 The study does not establish that microplastics caused these outcomes. Nevertheless, it is an important human observational finding that warrants further investigation.
 
-More recently, Paolisso et al. (2026) examined micro- and nanoplastics in patients with ST-elevation myocardial infarction (STEMI). Their small study identified associations with inflammatory biomarkers, although smoking was the only independent predictor of microplastic presence.
+More recently, [Paolisso et al.](https://academic.oup.com/eurheartj/article/47/39/5860/8725569) (2026) examined micro- and nanoplastics in patients with ST-elevation myocardial infarction (STEMI). Their small study identified associations with inflammatory biomarkers, although smoking was the only independent predictor of microplastic presence.
 
 These findings are not conclusive, but they add to a growing body of research investigating possible relationships between microplastics, inflammation and cardiovascular health.
 
@@ -118,7 +118,7 @@ Research published after its August 2026 cut-off includes further investigations
 
 There have also been developments in the regulatory response.
 
-In the United States, the Department of Health and Human Services announced its STOMP research programme in April 2026, while the Environmental Protection Agency included microplastics in its draft Sixth Contaminant Candidate List.
+In the United States, the Department of Health and Human Services announced its [STOMP](https://arpa-h.gov/explore-funding/programs/stomp) research programme in April 2026, while the Environmental Protection Agency included microplastics in its draft [Sixth Contaminant Candidate List](https://www.epa.gov/ccl/draft-contaminant-candidate-list-6-ccl-6).
 
 These initiatives reflect growing recognition that substantial questions remain about the measurement, distribution and potential health consequences of microplastics.
 
@@ -154,10 +154,10 @@ For an industry facing increasing scrutiny over its environmental and health imp
 
 The most likely near-term outcome, if we are lucky, is a revised version. But that depends on whether we can get their attention, and this is where you come in!
 
-You are invited to add your name to our letter and demand that the PRC accurately represent the most relevant findings from science in its report.
+You are invited to add your name to [our letter](https://www.linkedin.com/pulse/prc-microplastics-report-rebuttal-geoff-isaac-vcoic) and demand that the PRC accurately represent the most relevant findings from science in its report.
 
 ---
 
-This is a summary of an open letter authored by Dr Geoff Isaac (Research Fellow, University of Technology Sydney) and co-signed by eleven researchers and advocates, published on LinkedIn: *PRC Microplastics Report — Rebuttal*. The Plastics Research Council's Microplastics Report (September 2026, v1.0) is available via [plasticsresearchcouncil.com](https://plasticsresearchcouncil.com).
+This is a summary of an open letter authored by Dr Geoff Isaac (Research Fellow, University of Technology Sydney) and co-signed by eleven researchers and advocates, published on LinkedIn: *[PRC Microplastics Report — Rebuttal](https://www.linkedin.com/pulse/prc-microplastics-report-rebuttal-geoff-isaac-vcoic)*. The Plastics Research Council's Microplastics Report (September 2026, v1.0) is available via [plasticsresearchcouncil.com](https://plasticsresearchcouncil.com).
 
 About the author: Dr Geoff Isaac is a Research Fellow at the University of Technology Sydney and author of *Rethinking Plastics in Product Design* (Bloomsbury Academic, 2025).
