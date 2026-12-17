@@ -1,6 +1,6 @@
 ---
 title: "Bought High, Sold Low: What Ingevity's $480 Million Round Trip on PCL Tells Us About the Polycaprolactone Market"
-date: 2026-12-17T15:00:00+01:00
+date: 2026-12-17T12:00:00+00:00
 draft: false
 summary: "Seven years after paying $652.5 million for Perstorp's caprolactone business, Ingevity is selling it for $170 million plus up to $30 million in earn-outs — roughly a quarter of the purchase price. The story behind the numbers says more about the PCL market than any market report."
 tags: ["PCL", "Polycaprolactone", "Capa", "Ingevity", "Perstorp", "M&A", "Biodegradable", "Market Analysis"]
