@@ -1,6 +1,6 @@
 ---
 title: "Microplastics: What's wrong with the Plastics Research Council's reassuring story?"
-date: 2026-12-15T12:30:00+01:00
+date: 2026-12-17T12:00:00+01:00
 draft: false
 author: "Dr Geoff Isaac, Research Fellow, University of Technology Sydney"
 summary: "An international group of scientists challenges the Plastics Research Council's microplastics report: missing studies, methodological inconsistencies and conclusions stronger than the evidence justifies."
