@@ -56,4 +56,4 @@ Commercialisation remains the unsolved step. The team says it's working on it; t
 
 ---
 
-_Sources: Hong et al., ["Supramolecular plastics from carbon dioxide," Science 394, 1330–1336 (2026)](https://doi.org/10.1126/science.aeg3072), DOI 10.1126/science.aeg3072; RIKEN press release (18 Dec 2026); EurekAlert release; Ars Technica coverage by Jacek Krywko; Phys.org coverage. Published 20 December 2026._
+_Sources: Hong et al., ["Supramolecular plastics from carbon dioxide," Science 394, 1330–1336 (2026)](https://doi.org/10.1126/science.aeg3072), DOI 10.1126/science.aeg3072; [RIKEN press release](https://www.riken.jp/en/news_pubs/research_news/pr/2026/20261218_1/index.html) (18 Dec 2026); EurekAlert release; Ars Technica coverage by Jacek Krywko; Phys.org coverage. Published 20 December 2026._
