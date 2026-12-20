@@ -12,7 +12,7 @@ sitemap:
   priority: 0.6
 ---
 
-The idea is as old as modern polymer chemistry's greatest hits: instead of pumping carbon dioxide into the atmosphere to make and dispose of plastics, run the process in reverse and build plastics out of CO2 itself. Shohei Inoue demonstrated the first CO2-based polycarbonate in 1969 — and in the 57 years since, CO2 has remained a niche ingredient in a plastics industry that mostly ignored it. A new Science paper from Takuzo Aida's group at the RIKEN Center for Emergent Matter Science and the University of Tokyo may change that calculus. Published on 17 December 2026, the study reports supramolecular plastics that form within **seconds** at room temperature, need no catalyst, heat or pressure, and can pull CO2 straight out of ordinary air.
+The idea is as old as modern polymer chemistry's greatest hits: instead of pumping carbon dioxide into the atmosphere to make and dispose of plastics, run the process in reverse and build plastics out of CO2 itself. Shohei Inoue demonstrated the first CO2-based polycarbonate in 1969 — and in the 57 years since, CO2 has remained a niche ingredient in a plastics industry that mostly ignored it. A new [Science paper](https://www.science.org/doi/10.1126/science.aeg3072) from Takuzo Aida's group at the RIKEN Center for Emergent Matter Science and the University of Tokyo may change that calculus. Published on 17 December 2026, the study reports supramolecular plastics that form within **seconds** at room temperature, need no catalyst, heat or pressure, and can pull CO2 straight out of ordinary air.
 
 ## The chemistry: salt bridges, not covalent bonds
 
@@ -56,4 +56,4 @@ Commercialisation remains the unsolved step. The team says it's working on it; t
 
 ---
 
-_Sources: Hong et al., "Supramolecular plastics from carbon dioxide," Science 394, 1330–1336 (2026), DOI 10.1126/science.aeg3072; RIKEN press release (18 Dec 2026); EurekAlert release; Ars Technica coverage by Jacek Krywko; Phys.org coverage. Published 20 December 2026._
+_Sources: Hong et al., ["Supramolecular plastics from carbon dioxide," Science 394, 1330–1336 (2026)](https://doi.org/10.1126/science.aeg3072), DOI 10.1126/science.aeg3072; RIKEN press release (18 Dec 2026); EurekAlert release; Ars Technica coverage by Jacek Krywko; Phys.org coverage. Published 20 December 2026._
